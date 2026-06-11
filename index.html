@@ -1,0 +1,1393 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isochronic Passage Chart for Travellers — 2026</title>
+<meta name="description" content="How far can you travel in a day? An interactive successor to the 1881 isochronic passage chart: door-to-door travel time from ten world cities, computed from real flight schedules, rail timetables and road data — drawn as a Victorian hand-tinted lithograph.">
+<meta property="og:title" content="Isochronic Passage Chart for Travellers — 2026">
+<meta property="og:url" content="https://isochronic-passage-chart.netlify.app/">
+<meta property="og:description" content="Door-to-door travel time from ten world cities, computed from real schedules and drawn as an 1881 hand-tinted lithograph. What took forty days in 1881 now takes forty hours.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://isochronic-passage-chart.netlify.app/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://isochronic-passage-chart.netlify.app/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f0e7cd; --paper-deep:#e6dab8; --paper-edge:#dccfa9;
+  --ink:#3b3226; --ink-soft:rgba(59,50,38,.62); --ink-faint:rgba(59,50,38,.34);
+  --rule:rgba(59,50,38,.5);
+  --accent:#7d2e1d;
+  --serif:'EB Garamond', Georgia, 'Times New Roman', serif;
+  --display:'Playfair Display', Georgia, serif;
+}
+*{box-sizing:border-box; margin:0; padding:0}
+html,body{height:100%}
+body{
+  background:var(--paper-deep);
+  background-image:radial-gradient(ellipse at 50% 38%, #f1e8cf 0%, #e9ddbc 62%, #ddcfa6 100%);
+  color:var(--ink); font-family:var(--serif); overflow:hidden;
+  display:flex; flex-direction:column; height:100vh; user-select:none;
+}
+/* ---------- header: city tabs ---------- */
+header{
+  flex:0 0 auto; display:flex; align-items:baseline; justify-content:center; gap:.25rem;
+  padding:14px 16px 6px; flex-wrap:wrap;
+}
+.tab{
+  font-family:var(--serif); font-size:13.5px; letter-spacing:.22em; cursor:pointer;
+  color:var(--ink-soft); background:none; border:none; padding:3px 9px 5px;
+  text-transform:uppercase; position:relative; transition:color .25s;
+}
+.tab:hover{color:var(--ink)}
+.tab[aria-pressed="true"]{color:var(--ink)}
+.tab[aria-pressed="true"]::after{
+  content:""; position:absolute; left:8px; right:8px; bottom:0; height:3px;
+  border-top:1px solid var(--ink); border-bottom:1px solid var(--ink);
+}
+.tab-sep{color:var(--ink-faint); font-size:13px; padding:0 4px; align-self:center}
+.tab.era{font-style:normal; color:#6e3324}
+.tab.era[aria-pressed="true"]{color:var(--accent)}
+.tab.era[aria-pressed="true"]::after{border-color:var(--accent)}
+/* ---------- stage ---------- */
+main{flex:1 1 auto; position:relative; min-height:0}
+canvas{position:absolute; inset:0; width:100%; height:100%; display:block}
+#fx{cursor:crosshair}
+/* ---------- legend ---------- */
+#legend{
+  flex:0 0 auto; display:flex; align-items:center; justify-content:center; gap:0 14px;
+  flex-wrap:wrap; padding:7px 18px 2px; font-size:13px;
+}
+#legend .cap{font-style:italic; color:var(--ink-soft); margin-right:6px; letter-spacing:.02em}
+#legend .modesw{display:inline-flex; align-items:stretch; margin-left:16px; border:1px solid rgba(59,50,38,.65); box-shadow:1px 2px 6px rgba(50,38,20,.15); background:var(--paper)}
+#legend .modesw button{
+  display:flex; flex-direction:column; align-items:center; gap:2px; cursor:pointer;
+  font-family:var(--serif); font-variant:all-small-caps; letter-spacing:.1em; font-size:13.5px;
+  color:var(--ink-soft); background:none; border:none; border-right:1px solid rgba(59,50,38,.35);
+  padding:4px 12px 3px; transition:background .15s, color .15s;
+}
+#legend .modesw button:last-child{border-right:none}
+#legend .modesw button:hover{color:var(--accent); background:rgba(125,46,29,.05)}
+#legend .modesw button.cur{color:var(--ink); background:rgba(59,50,38,.09); font-weight:600}
+#legend .modesw .strip{width:54px; height:9px; border:1px solid rgba(59,50,38,.55); pointer-events:none}
+#legend .modesw button.cur .strip{box-shadow:0 0 0 1.5px var(--accent)}
+#legend .modesw .swcap{
+  display:flex; align-items:center; padding:0 9px; font-style:italic; font-size:12.5px;
+  color:var(--ink-soft); border-right:1px solid rgba(59,50,38,.35); background:rgba(59,50,38,.04);
+}
+.key{display:inline-flex; align-items:center; gap:6px; white-space:nowrap}
+.key .sw{
+  width:26px; height:11px; display:inline-block;
+  border:1px solid rgba(59,50,38,.55); box-shadow:inset 0 0 0 1px rgba(240,231,205,.5);
+}
+.key .lab{letter-spacing:.05em; font-variant:all-small-caps; font-size:14px; color:var(--ink)}
+/* ---------- footer ---------- */
+footer{
+  flex:0 0 auto; display:flex; justify-content:space-between; align-items:baseline;
+  padding:3px 26px 10px; font-size:12.5px; color:var(--ink-soft); gap:18px;
+}
+footer .pub{font-style:italic; letter-spacing:.04em}
+footer a{color:var(--ink); text-decoration:none; border-bottom:1px dotted var(--rule); cursor:pointer}
+footer a:hover{color:var(--accent); border-color:var(--accent)}
+footer .eng{font-size:11.5px; letter-spacing:.06em; font-style:italic; color:var(--ink-faint)}
+/* ---------- readout card ---------- */
+#readout{
+  position:absolute; z-index:30; width:300px; pointer-events:none;
+  background:linear-gradient(160deg,#f4ecd4,#ecdfc0);
+  border:1px solid rgba(59,50,38,.65); box-shadow:0 1px 0 #fff6 inset, 3px 4px 14px rgba(50,38,20,.28);
+  padding:11px 14px 9px; opacity:0; transition:opacity .14s;
+}
+#readout.on{opacity:1}
+#readout::before{
+  content:""; position:absolute; inset:3px; border:1px solid rgba(59,50,38,.28); pointer-events:none;
+}
+#readout .place{font-variant:all-small-caps; font-size:17px; letter-spacing:.08em; line-height:1.1}
+#readout .geo{font-size:11.5px; font-style:italic; color:var(--ink-soft); margin-top:1px}
+#readout .total{font-family:var(--display); font-size:26px; font-weight:600; margin:.28rem 0 .1rem}
+#readout .band{font-size:12px; font-variant:all-small-caps; letter-spacing:.1em; color:var(--ink-soft)}
+#readout hr{border:none; border-top:1px solid rgba(59,50,38,.35); margin:7px 0 6px}
+#readout .legs{font-size:12.8px; line-height:1.5}
+#readout .leg{display:flex; justify-content:space-between; gap:8px}
+#readout .leg .l{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+#readout .leg .t{white-space:nowrap; font-variant-numeric:tabular-nums}
+#readout .leg.fly .l, #readout .leg.rail .l{font-weight:600}
+#readout .foot{font-size:10.8px; font-style:italic; color:var(--ink-faint); margin-top:6px}
+#readout.pinned{pointer-events:auto; box-shadow:0 1px 0 #fff6 inset, 5px 7px 22px rgba(50,38,20,.4)}
+#readout .sub{font-size:10.6px; font-style:italic; color:var(--ink-faint); margin:-2px 0 3px 12px}
+/* ---------- progress ---------- */
+#progress{
+  position:absolute; inset:0; z-index:40; display:flex; align-items:center; justify-content:center;
+  background:rgba(238,228,200,.6); backdrop-filter:blur(1.5px) sepia(.2);
+  opacity:0; pointer-events:none; transition:opacity .2s;
+}
+#progress.on{opacity:1; pointer-events:auto}
+#progress .card{
+  background:var(--paper); border:1px solid rgba(59,50,38,.6); padding:22px 34px 20px;
+  box-shadow:4px 6px 20px rgba(50,38,20,.25); text-align:center; min-width:380px;
+}
+#progress .card::before{content:""; position:absolute; }
+#progress h3{font-family:var(--display); font-weight:600; letter-spacing:.3em; font-size:13px; text-transform:uppercase}
+#progress p{font-style:italic; font-size:14px; color:var(--ink-soft); margin:6px 0 12px}
+#progress .barwrap{height:5px; border:1px solid rgba(59,50,38,.55); padding:1px; background:#efe5c9}
+#progress .bar{height:100%; width:0%; background:var(--ink); transition:width .15s}
+/* ---------- methodology overlay ---------- */
+#metho{
+  position:fixed; inset:0; z-index:60; overflow-y:auto; display:none;
+  background:rgba(40,32,20,.45);
+}
+#metho.on{display:block}
+#metho .page{
+  max-width:760px; margin:4vh auto 6vh; background:var(--paper); color:var(--ink);
+  border:1px solid rgba(59,50,38,.7); box-shadow:0 18px 60px rgba(20,14,4,.5);
+  padding:54px 64px 60px; position:relative; user-select:text;
+}
+#metho .page::before{content:""; position:absolute; inset:10px; border:1px solid rgba(59,50,38,.3); pointer-events:none}
+#metho .close{
+  position:absolute; top:16px; right:20px; font-size:22px; line-height:1; cursor:pointer;
+  background:none; border:none; color:var(--ink-soft); z-index:2;
+}
+#metho .close:hover{color:var(--accent)}
+#metho h2{
+  font-family:var(--display); font-size:21px; font-weight:600; letter-spacing:.24em;
+  text-align:center; text-transform:uppercase; margin-bottom:4px;
+}
+#metho .sub{text-align:center; font-style:italic; color:var(--ink-soft); font-size:14.5px; margin-bottom:26px}
+#metho h4{
+  font-variant:all-small-caps; letter-spacing:.18em; font-size:16px; margin:24px 0 6px;
+  border-bottom:1px solid rgba(59,50,38,.35); padding-bottom:3px;
+}
+#metho p, #metho li{font-size:14.8px; line-height:1.62; margin-bottom:8px; text-align:justify}
+#metho ul{padding-left:20px}
+#metho .src li{font-size:12.8px; line-height:1.45; margin-bottom:3px; text-align:left; word-break:break-word}
+#metho a{color:#5a3d22}
+#metho .note{font-style:italic; color:var(--ink-soft)}
+@media (max-width:900px){ #metho .page{padding:40px 26px} }
+</style>
+</head>
+<body>
+<noscript><div style="padding:3rem;font-family:Georgia,serif;text-align:center">This chart is computed in your browser and needs JavaScript enabled.</div></noscript>
+<header id="tabs" role="tablist" aria-label="Origin city"></header>
+<main id="stage">
+  <canvas id="scene"></canvas>
+  <canvas id="fx"></canvas>
+  <div id="progress"><div class="card">
+    <h3>Preparing the plate</h3>
+    <p id="progress-label">computing passage times…</p>
+    <div class="barwrap"><div class="bar" id="progress-bar"></div></div>
+  </div></div>
+</main>
+<div id="legend"></div>
+<footer>
+  <span class="pub" id="credit-left">Published from current timetables, June MMXXVI.</span>
+  <span><a id="metho-link">On the construction of this chart</a></span>
+  <span class="eng">After H.&hairsp;Sharbau del. · E.&hairsp;Weller lith., 1881</span>
+</footer>
+<aside id="readout"></aside>
+<div id="metho"><div class="page">
+  <button class="close" id="metho-close" aria-label="close">×</button>
+  <div id="metho-body"></div>
+</div></div>
+
+<script src="vendor/d3.v7.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="data/world.js?v=5"></script>
+<script src="data/airports.js?v=5"></script>
+<script src="data/places.js?v=5"></script>
+<script src="data/cities.js?v=5"></script>
+<script src="data/model.js?v=7"></script>
+<script src="data/sources.js?v=7"></script>
+<script src="engine.js?v=7"></script>
+<script>
+'use strict';
+/* ============================================================ constants */
+const GRID = { W:1440, H:544, cell:0.25, latTop:78, latBot:-58 };
+const VIEW = { latTop:75, latBot:-56 };            // plate extent, as Galton clipped his
+const BAND_MIN = [60,120,240,480,720,1080,1440,2160,2880];
+const BAND_LABELS = ['within 1 hour','1–2 hours','2–4 hours','4–8 hours','8–12 hours',
+                     '12–18 hours','18–24 hours','24–36 hours','36–48 hours','beyond 48 hours'];
+const RAMP = ['#69936c','#85a472','#aab97a','#d3c886','#ecd794',
+              '#f0cda6','#eec0a4','#a9c0b5','#8cb0a9','#c2966e'];
+const RAMP_1881 = ['#69936c','#e6d28b','#efc3ad','#93b6b0','#c2966e'];
+const COL = {
+  paper:'#f0e7cd', land:'#ede2c3', sea:'#e1d4b0', seaDeep:'#dccfa9',
+  ink:'#3b3226', coast:'#46392a', wash:0.60
+};
+const EDITION = 'eighth edition';  // bump with material model/data changes
+let renderMode = 'wash';           // 'wash' | 'relief' | 'night' (modern editorial)
+// midnight ramp: luminous near-origin gold cooling to deep night blue
+const NIGHT_RAMP = ['#fff3c4','#ffd97a','#f7b955','#e89a4b','#cf7a4e',
+                    '#a85f63','#744970','#4a4379','#2b3668','#1b2547'];
+const NIGHT = {
+  sea: [13, 17, 22], land: [23, 29, 36],
+  grat: 'rgba(168,182,196,.13)', coast: 'rgba(208,218,228,.45)',
+  border: 'rgba(168,182,196,.10)', contour: 'rgba(255,236,190,.20)',
+  label: 'rgba(212,220,228,.88)', labelSoft: 'rgba(212,220,228,.55)',
+  ocean: 'rgba(176,190,204,.26)', origin: '#ffd479'
+};
+// hypsometric stops for the relief mode: hours → vintage physical-map tints
+const RELIEF_STOPS = [
+  [0.00, [122, 158, 106]],   // lowland green — near
+  [0.22, [165, 178, 117]],
+  [0.40, [209, 195, 130]],   // tan plains
+  [0.58, [199, 158, 103]],   // sienna uplands
+  [0.76, [163, 122, 90]],    // brown mountains
+  [0.90, [196, 178, 160]],   // high barrens
+  [1.00, [238, 233, 222]]    // snowcap — the far ends of the earth
+];
+const RELIEF_CAP = 3600;           // minutes at the snowline (60 h)
+function reliefElev(min) { return Math.pow(Math.min(min, RELIEF_CAP) / RELIEF_CAP, 0.55); }
+function reliefColor(e) {
+  for (let s = 1; s < RELIEF_STOPS.length; s++) {
+    if (e <= RELIEF_STOPS[s][0]) {
+      const [e0, c0] = RELIEF_STOPS[s - 1], [e1, c1] = RELIEF_STOPS[s];
+      const f = (e - e0) / (e1 - e0);
+      return [c0[0] + (c1[0] - c0[0]) * f, c0[1] + (c1[1] - c0[1]) * f, c0[2] + (c1[2] - c0[2]) * f];
+    }
+  }
+  return RELIEF_STOPS[RELIEF_STOPS.length - 1][1];
+}
+function reliefColorCSS(min) { const c = reliefColor(reliefElev(min)); return `rgb(${c.map(Math.round).join(',')})`; }
+const MODEL = window.ATLAS_MODEL, AIR = window.ATLAS_AIRPORTS,
+      CITIES = window.ATLAS_CITIES.cities, PLACES = window.ATLAS_PLACES,
+      SOURCES = window.ATLAS_SOURCES, E = window.ENGINE;
+const FIT = MODEL.aviation.fit;
+const routeTable = E.buildRouteTable(CITIES);
+
+/* ============================================================ static grid */
+const N = GRID.W * GRID.H;
+let landMask, speedGrid, coastDist, isoGrid;     // typed arrays per cell
+let landFeature, countryFeatures, borderMesh;
+
+function gridProj() {                              // degrees â†’ grid pixels, antimeridian-safe
+  const { W, latTop } = GRID;
+  const k = W / (2 * Math.PI);                     // equirect: 0.25° per cell on both axes
+  return d3.geoEquirectangular()
+    .scale(k)
+    .translate([W / 2, k * latTop * Math.PI / 180])
+    .precision(0.2);
+}
+function buildStaticGrid() {
+  const { W, H } = GRID;
+  landFeature = topojson.feature(window.ATLAS_WORLD.land, window.ATLAS_WORLD.land.objects.land);
+  const cobj = window.ATLAS_WORLD.countries;
+  countryFeatures = topojson.feature(cobj, cobj.objects.countries).features;
+  borderMesh = topojson.mesh(cobj, cobj.objects.countries, (a, b) => a !== b);
+
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d', { willReadFrequently: true });
+  const path = d3.geoPath(gridProj(), ctx);
+
+  // land mask (1:50m)
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = '#fff'; ctx.beginPath(); path(landFeature); ctx.fill();
+  let img = ctx.getImageData(0, 0, W, H).data;
+  landMask = new Uint8Array(N);
+  for (let i = 0; i < N; i++) landMask[i] = img[i * 4 + 3] > 110 ? 1 : 0;
+
+  // country index raster (1:110m). Codes spaced ×4 so coastline antialiasing
+  // can't blend one country's code into another's; blends decode to 0 and the
+  // dilation pass fills them from pure interior cells.
+  ctx.clearRect(0, 0, W, H);
+  for (let f = 0; f < countryFeatures.length; f++) {
+    const code = (f + 1) * 4;
+    ctx.fillStyle = ctx.strokeStyle = `rgb(${code & 255},${code >> 8},0)`;
+    ctx.lineWidth = 1.4;
+    ctx.beginPath(); path(countryFeatures[f]); ctx.fill(); ctx.stroke();
+  }
+  img = ctx.getImageData(0, 0, W, H).data;
+  const cIdx = new Int16Array(N);
+  for (let i = 0; i < N; i++) {
+    const code = img[i * 4] + (img[i * 4 + 1] << 8);
+    cIdx[i] = (code > 0 && code % 4 === 0 && code / 4 <= countryFeatures.length && img[i * 4 + 3] > 200) ? code / 4 : 0;
+  }
+  // dilate country ids onto coastal land cells the 110m raster missed
+  for (let pass = 0; pass < 6; pass++) {
+    const nxt = cIdx.slice();
+    for (let i = 0; i < N; i++) {
+      if (!landMask[i] || cIdx[i]) continue;
+      const r = (i / GRID.W) | 0, c = i % GRID.W;
+      for (let dr = -1; dr <= 1 && !nxt[i]; dr++) for (let dc = -1; dc <= 1; dc++) {
+        const nr = r + dr, nc = (c + dc + GRID.W) % GRID.W;
+        if (nr < 0 || nr >= GRID.H) continue;
+        const v = cIdx[nr * GRID.W + nc];
+        if (v) { nxt[i] = v; break; }
+      }
+    }
+    cIdx.set(nxt);
+  }
+  // iso + speed per cell
+  const isoByIdx = ['']; for (const f of countryFeatures) isoByIdx.push(MODEL.num2a2[String(f.id)] || '');
+  isoGrid = new Array(N);
+  speedGrid = new Float32Array(N);
+  const SP = MODEL.friction.speedByIso, DEF = MODEL.friction.defaultKmh;
+  for (let i = 0; i < N; i++) {
+    if (!landMask[i]) { speedGrid[i] = 0; continue; }
+    const iso = isoByIdx[cIdx[i]] || '';
+    isoGrid[i] = iso;
+    // Greenland has no roads between settlements: overland means expedition
+    // pace. Everywhere on land is reachable — Galton coloured his whole world
+    // too — the hover says honestly HOW.
+    speedGrid[i] = iso === 'GL' ? 4.8 : (SP[iso] || DEF);
+  }
+  // Closed frontiers, June 2026: the land borders of Russia/Belarus with the
+  // EU, Norway and Ukraine are shut — no overland crossing. A one-cell wall on
+  // the Russian/Belarusian side; Caucasus, Kazakh, Mongolian and Chinese
+  // crossings stay open, as in life.
+  {
+    const BLOC = new Set(['RU', 'BY']), CLOSED = new Set(['FI', 'EE', 'LV', 'LT', 'PL', 'NO', 'UA']);
+    const near = (i, set, rad) => {
+      const r = (i / GRID.W) | 0, c = i % GRID.W;
+      for (let dr = -rad; dr <= rad; dr++) {
+        const nr = r + dr; if (nr < 0 || nr >= GRID.H) continue;
+        for (let dc = -rad; dc <= rad; dc++) {
+          const j = nr * GRID.W + ((c + dc + GRID.W) % GRID.W);
+          if (landMask[j] && set.has(isoGrid[j])) return true;
+        }
+      }
+      return false;
+    };
+    const wall = [];
+    for (let i = 0; i < N; i++) {
+      if (!landMask[i]) continue;
+      const iso = isoGrid[i] || '';
+      // RU/BY cells within 2 cells of a closed neighbour: walled.
+      if (BLOC.has(iso)) { if (near(i, CLOSED, 2)) wall.push(i); continue; }
+      // raster-junk cells (misdecoded iso) bridging both sides: plugged.
+      if (!CLOSED.has(iso) && near(i, BLOC, 1) && near(i, CLOSED, 1)) wall.push(i);
+    }
+    for (const i of wall) speedGrid[i] = 0;
+  }
+  const zones = [...MODEL.friction.terrainZones,
+    { name: 'Svalbard', kmh: 4.8, box: { latMin: 76, latMax: 81, lonMin: 9, lonMax: 34 } }];
+  // Terrain provinces as smoothed ellipses inscribed in their researched boxes,
+  // so slow zones blend into surrounding country speeds instead of printing as rectangles.
+  for (const z of zones) {
+    const b = z.box;
+    const cLat = (b.latMin + b.latMax) / 2, cLon = (b.lonMin + b.lonMax) / 2;
+    const rLat = (b.latMax - b.latMin) / 2, rLon = (b.lonMax - b.lonMin) / 2;
+    const r0 = Math.max(0, Math.floor((GRID.latTop - b.latMax) / GRID.cell)),
+          r1 = Math.min(GRID.H - 1, Math.floor((GRID.latTop - b.latMin) / GRID.cell)),
+          c0 = Math.max(0, Math.floor((b.lonMin + 180) / GRID.cell)),
+          c1 = Math.min(GRID.W - 1, Math.floor((b.lonMax + 180) / GRID.cell));
+    for (let r = r0; r <= r1; r++) for (let c = c0; c <= c1; c++) {
+      const i = r * GRID.W + c;
+      if (!landMask[i]) continue;
+      const lat = GRID.latTop - (r + 0.5) * GRID.cell, lon = -180 + (c + 0.5) * GRID.cell;
+      const d = ((lat - cLat) / rLat) ** 2 + ((lon - cLon) / rLon) ** 2;   // 0 centre â†’ 1 edge
+      if (d >= 1) continue;
+      const f = d < 0.45 ? 0 : (d - 0.45) / 0.55;                          // smooth shoulder
+      const v = z.kmh + (speedGrid[i] - z.kmh) * f * f;
+      speedGrid[i] = Math.min(speedGrid[i], v);
+    }
+  }
+  // coast distance (cells), BFS from sea — used to suppress coast-hugging contour strokes
+  coastDist = new Int16Array(N).fill(9999);
+  let frontier = [];
+  for (let i = 0; i < N; i++) if (!landMask[i]) { coastDist[i] = 0; frontier.push(i); }
+  let d = 0;
+  while (frontier.length && d < 6) {
+    const nxt = []; d++;
+    for (const i of frontier) {
+      const r = (i / GRID.W) | 0, c = i % GRID.W;
+      for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) {
+        const nr = r + dr; if (nr < 0 || nr >= GRID.H) continue;
+        const j = nr * GRID.W + (c + dc + GRID.W) % GRID.W;
+        if (coastDist[j] > d) { coastDist[j] = d; nxt.push(j); }
+      }
+    }
+    frontier = nxt;
+  }
+}
+
+/* ============================================================ layout & projection */
+const stage = document.getElementById('stage');
+const sceneCv = document.getElementById('scene'), fxCv = document.getElementById('fx');
+const dpr = Math.min(1.75, window.devicePixelRatio || 1);
+let L = null;          // layout: plate + map rects (css px)
+function layout() {
+  // hidden/zero-size guards: fall back to window metrics
+  const sw = stage.clientWidth > 50 ? stage.clientWidth : Math.max(700, innerWidth || 1200);
+  const sh = stage.clientHeight > 50 ? stage.clientHeight : Math.max(420, (innerHeight || 800) - 160);
+  const aspect = (mercY(VIEW.latTop) - mercY(VIEW.latBot)) / (2 * Math.PI); // ≈ .53
+  const padX = 30, padTop = 8, padBot = 8;
+  let mapW = sw - padX * 2 - 24, mapH = mapW * aspect;
+  const maxH = sh - padTop - padBot - 26;
+  if (mapH > maxH) { mapH = maxH; mapW = mapH / aspect; }
+  const mapX = (sw - mapW) / 2, mapY = padTop + (maxH - mapH) / 2 + 10;
+  L = { sw, sh, mapX, mapY, mapW, mapH, s: mapW / (2 * Math.PI) };
+  for (const cv of [sceneCv, fxCv]) {
+    cv.width = Math.round(sw * dpr); cv.height = Math.round(sh * dpr);
+  }
+}
+function mercY(latDeg) { return Math.log(Math.tan(Math.PI / 4 + latDeg * Math.PI / 360)); }
+function makeProjection(rotLon) {
+  const ty = L.mapY + L.s * mercY(VIEW.latTop);
+  return d3.geoMercator()
+    .rotate([-rotLon, 0])
+    .scale(L.s)
+    .translate([L.mapX + L.mapW / 2, ty])
+    .clipExtent([[L.mapX, L.mapY], [L.mapX + L.mapW, L.mapY + L.mapH]])
+    .precision(0.25);
+}
+function invert(px, py, rotLon) {   // css px â†’ [lon, lat] | null
+  if (px < L.mapX || px > L.mapX + L.mapW || py < L.mapY || py > L.mapY + L.mapH) return null;
+  let lon = (px - (L.mapX + L.mapW / 2)) / L.s * 180 / Math.PI + rotLon;
+  lon = ((lon + 540) % 360) - 180;
+  const ty = L.mapY + L.s * mercY(VIEW.latTop);
+  const lat = (2 * Math.atan(Math.exp((ty - py) / L.s)) - Math.PI / 2) * 180 / Math.PI;
+  return [lon, lat];
+}
+
+/* ============================================================ scene rendering */
+const hex2rgb = h => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const RAMP_RGB = RAMP.map(hex2rgb), RAMP1881_RGB = RAMP_1881.map(hex2rgb), NIGHT_RGB = NIGHT_RAMP.map(hex2rgb);
+const LAND_RGB = hex2rgb(COL.land), SEA_RGB = hex2rgb(COL.sea), PAPER_RGB = hex2rgb(COL.paper);
+function bandOf(min) {
+  for (let b = 0; b < BAND_MIN.length; b++) if (min <= BAND_MIN[b]) return b;
+  return BAND_MIN.length; // beyond 48 h
+}
+let noiseTab = new Float32Array(8192);
+for (let i = 0; i < 8192; i++) noiseTab[i] = Math.random() * 2 - 1;
+
+let galtonImg = null;
+function ensureGaltonImg() {
+  return new Promise(res => {
+    if (galtonImg && galtonImg.complete) return res();
+    galtonImg = new Image();
+    galtonImg.onload = () => res();
+    galtonImg.onerror = () => { galtonImg = null; res(); };
+    galtonImg.src = 'assets/galton-1881.jpg';
+  });
+}
+function drawOriginal(ctx) {
+  // opaque paper base — keeps repeated reveal composites idempotent
+  ctx.fillStyle = '#ece2c6';
+  ctx.fillRect(0, 0, L.sw, L.sh);
+  drawGrain(ctx);
+  if (!galtonImg || !galtonImg.complete || !galtonImg.naturalWidth) {
+    ctx.fillStyle = COL.ink; ctx.font = '15px "EB Garamond", serif'; ctx.textAlign = 'center';
+    ctx.fillText('The plate could not be fetched — assets/galton-1881.jpg', L.mapX + L.mapW / 2, L.mapY + L.mapH / 2);
+    return;
+  }
+  const pad = 14, capH = 46;
+  const availW = L.mapW - pad * 2, availH = L.mapH - pad * 2 - capH;
+  const ia = galtonImg.naturalWidth / galtonImg.naturalHeight;
+  let w = availW, h = w / ia;
+  if (h > availH) { h = availH; w = h * ia; }
+  const x = L.mapX + (L.mapW - w) / 2, y = L.mapY + pad + Math.max(0, (availH - h) / 2);
+  ctx.save();
+  ctx.shadowColor = 'rgba(50,38,20,.35)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 4;
+  ctx.fillStyle = '#f6efd9'; ctx.fillRect(x - 6, y - 6, w + 12, h + 12);
+  ctx.restore();
+  ctx.drawImage(galtonImg, x, y, w, h);
+  ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(59,50,38,.7)'; ctx.strokeRect(x - 6.5, y - 6.5, w + 13, h + 13);
+  ctx.fillStyle = COL.ink; ctx.textAlign = 'center';
+  ctx.font = `600 13px "Playfair Display", serif`; ctx.letterSpacing = '0.22em';
+  ctx.fillText('THE ISOCHRONIC PASSAGE CHART OF 1881, AS PUBLISHED', L.mapX + L.mapW / 2, y + h + 28);
+  ctx.letterSpacing = '0px';
+  ctx.font = 'italic 12px "EB Garamond", serif'; ctx.fillStyle = 'rgba(59,50,38,.75)';
+  ctx.fillText('Francis Galton, F.R.S. — Princeton University Library scan, public domain. Compare with the plates of 2026.', L.mapX + L.mapW / 2, y + h + 44);
+}
+
+function renderScene(ctx, state) {
+  const { rotLon } = state;
+  const k = dpr;
+  ctx.save();
+  ctx.scale(k, k);
+  ctx.clearRect(0, 0, L.sw, L.sh);
+
+  if (state.original) {
+    drawOriginal(ctx);
+    drawPlateFrame(ctx, 0);
+    ctx.restore();
+    return;
+  }
+
+  /* margin paper */
+  ctx.fillStyle = 'rgba(0,0,0,0)';
+  /* plate interior: pixel wash pass */
+  drawWashes(ctx, state);
+
+  const proj = makeProjection(rotLon);
+  const path = d3.geoPath(proj, ctx);
+  const night = !state.raster1881 && renderMode === 'night';
+
+  /* graticule */
+  ctx.save();
+  ctx.beginPath(); ctx.rect(L.mapX, L.mapY, L.mapW, L.mapH); ctx.clip();
+  const grat = d3.geoGraticule().step([20, 20]);
+  ctx.beginPath(); path(grat()); ctx.lineWidth = 0.55;
+  ctx.strokeStyle = night ? NIGHT.grat : 'rgba(59,50,38,.30)'; ctx.stroke();
+
+  /* band key lines (contours) */
+  if (state.contours) {
+    if (night) {
+      ctx.save();
+      ctx.lineWidth = 0.8; ctx.strokeStyle = NIGHT.contour;
+      ctx.shadowColor = 'rgba(255,222,150,.30)'; ctx.shadowBlur = 5;
+      drawContours(ctx, proj, state.contours);
+      ctx.restore();
+    } else {
+      ctx.lineWidth = 0.9; ctx.strokeStyle = 'rgba(64,52,36,.50)';
+      drawContours(ctx, proj, state.contours);
+    }
+  }
+
+  /* country borders, faint */
+  ctx.beginPath(); path(borderMesh);
+  ctx.lineWidth = 0.5; ctx.strokeStyle = night ? NIGHT.border : 'rgba(59,50,38,.26)';
+  ctx.setLineDash([2.5, 2]); ctx.stroke(); ctx.setLineDash([]);
+
+  /* coastline */
+  ctx.beginPath(); path(landFeature);
+  ctx.lineWidth = night ? 0.7 : 0.85; ctx.strokeStyle = night ? NIGHT.coast : COL.coast;
+  ctx.globalAlpha = night ? .6 : .8; ctx.stroke(); ctx.globalAlpha = 1;
+
+  drawLabels(ctx, proj, state);
+  ctx.restore();
+
+  drawPlateFrame(ctx, rotLon);
+  drawTitleBlock(ctx, state);
+  if (!night) drawGrain(ctx);
+  ctx.restore();
+}
+
+function drawWashes(ctx, state) {
+  const { rotLon, time, raster1881 } = state;
+  // computed at reduced resolution, upscaled with smoothing: soft hand-tint edges
+  const q = dpr * 0.55;
+  const x0 = Math.round(L.mapX * q), y0 = Math.round(L.mapY * q),
+        w = Math.round(L.mapW * q), h = Math.round(L.mapH * q);
+  const img = new ImageData(w, h);
+  const d = img.data;
+  const s = L.s * q, cx = (L.mapX + L.mapW / 2) * q, tyP = (L.mapY * q) + s * mercY(VIEW.latTop);
+  const { W, H, cell, latTop } = GRID;
+  const wash = COL.wash;
+  for (let py = 0; py < h; py++) {
+    const lat = (2 * Math.atan(Math.exp((tyP - (y0 + py)) / s)) - Math.PI / 2) * 180 / Math.PI;
+    const row = Math.floor((latTop - lat) / cell);
+    const rowOk = row >= 0 && row < H;
+    for (let px = 0; px < w; px++) {
+      let lon = ((x0 + px) - cx) / s * 180 / Math.PI + rotLon;
+      lon = ((lon % 360) + 540) % 360 - 180;
+      const col = Math.floor((lon + 180) / cell) % W;
+      const i = rowOk ? row * W + col : -1;
+      const o = (py * w + px) * 4;
+      const nz = noiseTab[(px * 7 + py * 13) & 8191];
+      const night = !raster1881 && renderMode === 'night';
+      let r, g, b;
+      if (i < 0 || !landMask[i]) {            // sea
+        const SR = night ? NIGHT.sea : SEA_RGB;
+        const nzs = night ? nz * 1.5 : nz * 3;
+        r = SR[0] + nzs; g = SR[1] + nzs; b = SR[2] + nzs;
+        if (raster1881) {                      // 1881: ocean corridors tinted
+          const bd = raster1881[i < 0 ? 0 : i];
+          if (i >= 0 && bd !== 255) {
+            const c2 = RAMP1881_RGB[bd], a = .34;
+            r = r * (1 - a) + c2[0] * a; g = g * (1 - a) + c2[1] * a; b = b * (1 - a) + c2[2] * a;
+          }
+        } else if (i >= 0 && time && isFinite(time[i])) {
+          // harbour towns whose cell rasterises as sea (Nuuk, Malé, atolls):
+          // paint the air-served dot so islands aren't silently blank
+          const c2 = (night ? NIGHT_RGB : RAMP_RGB)[bandOf(time[i])], a = night ? .8 : .5;
+          r = r * (1 - a) + c2[0] * a; g = g * (1 - a) + c2[1] * a; b = b * (1 - a) + c2[2] * a;
+        }
+      } else if (night) {                      // land, midnight editorial
+        if (time && isFinite(time[i])) {
+          const c2 = NIGHT_RGB[bandOf(time[i])];
+          const a = 0.88 + nz * 0.04;
+          r = NIGHT.land[0] * (1 - a) + c2[0] * a;
+          g = NIGHT.land[1] * (1 - a) + c2[1] * a;
+          b = NIGHT.land[2] * (1 - a) + c2[2] * a;
+        } else { r = NIGHT.land[0]; g = NIGHT.land[1]; b = NIGHT.land[2]; }
+        r += nz * 2; g += nz * 2; b += nz * 2;
+      } else if (!raster1881 && time && renderMode === 'relief') {   // land, time as terrain
+        const t = time[i];
+        if (isFinite(t)) {
+          const c2 = reliefColor(reliefElev(t));
+          // hillshade from the time-field gradient (±2 cells for smooth normals), NW light
+          const cE = (col + 2) % W, cW2 = (col - 2 + W) % W;
+          const rN = Math.max(0, row - 2), rS = Math.min(H - 1, row + 2);
+          const tE = time[row * W + cE], tW = time[row * W + cW2],
+                tN = time[rN * W + col], tS = time[rS * W + col];
+          let shade = 1;
+          if (isFinite(tE) && isFinite(tW) && isFinite(tN) && isFinite(tS)) {
+            const gx = (tE - tW) / 2, gy = (tS - tN) / 2;
+            shade = 1 + ((-gx - gy) / RELIEF_CAP) * 9;          // NW light
+            shade = Math.max(0.74, Math.min(1.2, shade));
+          }
+          r = c2[0] * shade + nz * 5; g = c2[1] * shade + nz * 5; b = c2[2] * shade + nz * 5;
+        } else { r = LAND_RGB[0]; g = LAND_RGB[1]; b = LAND_RGB[2]; }
+      } else {                                 // land
+        r = LAND_RGB[0]; g = LAND_RGB[1]; b = LAND_RGB[2];
+        let bd = -1;
+        if (raster1881) { const v = raster1881[i]; bd = v === 255 ? -1 : v; }
+        else if (time) { const t = time[i]; if (isFinite(t)) bd = bandOf(t); }
+        if (bd >= 0) {
+          const c2 = raster1881 ? RAMP1881_RGB[bd] : RAMP_RGB[bd];
+          const a = wash + nz * 0.05;
+          r = r * (1 - a) + c2[0] * a; g = g * (1 - a) + c2[1] * a; b = b * (1 - a) + c2[2] * a;
+        }
+        r += nz * 5; g += nz * 5; b += nz * 5;
+      }
+      d[o] = r; d[o + 1] = g; d[o + 2] = b; d[o + 3] = 255;
+    }
+  }
+  // upscale through a temp canvas with smoothing for the soft wash look
+  const tmp = drawWashes._tmp || (drawWashes._tmp = document.createElement('canvas'));
+  tmp.width = w; tmp.height = h;
+  tmp.getContext('2d').putImageData(img, 0, 0);
+  ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(tmp, x0 / q, y0 / q, w / q, h / q);
+}
+
+function buildContours(time, raster1881) {
+  const { W, H } = GRID;
+  const vals = new Float64Array(W * H);
+  if (raster1881) {
+    for (let i = 0; i < W * H; i++) {
+      const v = raster1881[i];
+      vals[i] = (!landMask[i] || v === 255) ? NaN : v + 0.5;
+    }
+    return { thresholds: [1, 2, 3, 4], vals };
+  }
+  for (let i = 0; i < W * H; i++) {
+    const t = time[i];
+    vals[i] = (!landMask[i] || !isFinite(t)) ? NaN : t;
+  }
+  return { thresholds: BAND_MIN, vals };
+}
+function computeContours(state) {
+  const { thresholds, vals } = buildContours(state.time, state.raster1881);
+  const gen = d3.contours().size([GRID.W, GRID.H]).smooth(true);
+  state.contours = thresholds.map(t => gen.contour(vals, t));
+}
+function drawContours(ctx, proj, contours) {
+  const { cell, latTop } = GRID;
+  for (const c of contours) {
+    ctx.beginPath();
+    for (const poly of c.coordinates) for (const ring of poly) {
+      let pen = false, lx = 0, ly = 0;
+      for (let i = 0; i < ring.length; i++) {
+        const gx = ring[i][0], gy = ring[i][1];
+        const gi = Math.min(GRID.H - 1, gy | 0) * GRID.W + (Math.min(GRID.W - 1, gx | 0));
+        if (coastDist[gi] <= 1) { pen = false; continue; }   // suppress coast-hugging strokes
+        let lon = -180 + gx * cell; const lat = latTop - gy * cell;
+        const p = proj([lon, lat]);
+        if (!p) { pen = false; continue; }
+        if (pen && Math.abs(p[0] - lx) > L.mapW / 2) pen = false;  // seam jump â†’ pen up
+        if (!pen) { ctx.moveTo(p[0], p[1]); pen = true; }
+        else ctx.lineTo(p[0], p[1]);
+        lx = p[0]; ly = p[1];
+      }
+    }
+    ctx.stroke();
+  }
+}
+
+/* ---------- labels ---------- */
+const OCEANS = [
+  { n: 'PACIFIC OCEAN', lon: -152, lat: 6 }, { n: 'ATLANTIC OCEAN', lon: -36, lat: 16 },
+  { n: 'INDIAN OCEAN', lon: 80, lat: -22 }, { n: 'PACIFIC OCEAN', lon: 168, lat: -32 }
+];
+function drawLabels(ctx, proj, state) {
+  const night = !state.raster1881 && renderMode === 'night';
+  const occ = [];
+  const collide = (x, y, w, h) => {
+    for (const o of occ) if (x < o.x + o.w && x + w > o.x && y < o.y + o.h && y + h > o.y) return true;
+    occ.push({ x, y, w, h }); return false;
+  };
+  if (night) occ.push({ x: L.mapX + 10, y: L.mapY + 10, w: 400, h: 78 });   // reserve title area
+  ctx.textBaseline = 'middle';
+  // ocean names
+  ctx.font = night
+    ? `500 ${Math.max(11, L.mapW * .009)}px "Archivo", sans-serif`
+    : `italic 500 ${Math.max(12, L.mapW * .011)}px "EB Garamond", serif`;
+  ctx.letterSpacing = '0.42em';
+  ctx.fillStyle = night ? NIGHT.ocean : 'rgba(59,50,38,.42)';
+  ctx.textAlign = 'center';
+  for (const o of OCEANS) {
+    const p = proj([o.lon, o.lat]); if (!p) continue;
+    if (p[0] < L.mapX + 60 || p[0] > L.mapX + L.mapW - 60) continue;
+    ctx.fillText(o.n, p[0], p[1]);
+    collide(p[0] - 90, p[1] - 10, 180, 20);
+  }
+  ctx.letterSpacing = '0px';
+  // origin city marks
+  const oc = state.city;
+  const originCol = night ? NIGHT.origin : '#7d2e1d';
+  const cityCol = night ? NIGHT.label : 'rgba(59,50,38,.9)';
+  for (const c of CITIES) {
+    const p = proj([c.center.lon, c.center.lat]); if (!p) continue;
+    const isOrigin = oc && c.id === oc.id;
+    ctx.fillStyle = isOrigin ? originCol : cityCol;
+    ctx.beginPath(); ctx.arc(p[0], p[1], isOrigin ? 3.4 : 2.1, 0, 7); ctx.fill();
+    if (isOrigin) {
+      ctx.lineWidth = .9; ctx.strokeStyle = originCol;
+      ctx.beginPath(); ctx.arc(p[0], p[1], 7, 0, 7); ctx.stroke();
+      ctx.beginPath(); ctx.arc(p[0], p[1], 11.5, 0, 7); ctx.globalAlpha = .45; ctx.stroke(); ctx.globalAlpha = 1;
+    }
+    ctx.font = night
+      ? `${isOrigin ? '600 ' : '500 '}${isOrigin ? 12 : 10.5}px "Archivo", sans-serif`
+      : `${isOrigin ? '600 ' : ''}${isOrigin ? 13.5 : 12}px "EB Garamond", serif`;
+    ctx.textAlign = 'left';
+    const label = c.name.toUpperCase();
+    const w = ctx.measureText(label).width;
+    if (!collide(p[0] + 6, p[1] - 16, w + 4, 14)) {
+      ctx.fillStyle = isOrigin ? (night ? NIGHT.origin : '#6e2a1a') : (night ? NIGHT.label : 'rgba(59,50,38,.95)');
+      ctx.fillText(label, p[0] + 7, p[1] - 9);
+    }
+  }
+  // gazetteer
+  ctx.textAlign = 'left';
+  const maxLabels = L.mapW > 1100 ? 150 : 95;
+  let drawn = 0;
+  for (let i = 0; i < PLACES.length && drawn < maxLabels; i++) {
+    const [name, lat, lon, pop, , cap] = PLACES[i];
+    if (pop < 750000 && !cap) continue;
+    const p = proj([lon, lat]); if (!p) continue;
+    if (p[0] < L.mapX + 8 || p[0] > L.mapX + L.mapW - 8 || p[1] < L.mapY + 8 || p[1] > L.mapY + L.mapH - 8) continue;
+    ctx.font = night
+      ? `${pop > 6e6 ? '500 10' : '400 9.5'}px "Archivo", sans-serif`
+      : `${pop > 6e6 ? 11.5 : 10.5}px "EB Garamond", serif`;
+    const w = ctx.measureText(name).width;
+    if (collide(p[0] - 2, p[1] - 7, w + 9, 13)) continue;
+    ctx.fillStyle = night ? NIGHT.labelSoft : 'rgba(59,50,38,.62)';
+    ctx.beginPath(); ctx.arc(p[0], p[1], 1.1, 0, 7); ctx.fill();
+    ctx.fillStyle = night ? NIGHT.labelSoft : 'rgba(59,50,38,.72)';
+    ctx.fillText(name, p[0] + 4, p[1] - 1);
+    drawn++;
+  }
+}
+
+/* ---------- plate frame, title, grain ---------- */
+function drawPlateFrame(ctx, rotLon) {
+  const { mapX, mapY, mapW, mapH } = L;
+  ctx.strokeStyle = COL.ink;
+  ctx.lineWidth = 1.6; ctx.strokeRect(mapX - 5, mapY - 5, mapW + 10, mapH + 10);
+  ctx.lineWidth = .7;  ctx.strokeRect(mapX - 1.5, mapY - 1.5, mapW + 3, mapH + 3);
+  // longitude ticks & labels every 20°
+  ctx.font = '10px "EB Garamond", serif'; ctx.fillStyle = 'rgba(59,50,38,.75)';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  for (let lon = -180; lon < 180; lon += 20) {
+    let x = (((lon - rotLon + 540) % 360) - 180) / 360 * mapW + mapX + mapW / 2;
+    if (x < mapX + 4 || x > mapX + mapW - 4) continue;
+    ctx.beginPath(); ctx.moveTo(x, mapY - 5); ctx.lineTo(x, mapY - 1.5);
+    ctx.moveTo(x, mapY + mapH + 1.5); ctx.lineTo(x, mapY + mapH + 5); ctx.stroke();
+    const lab = lon === 0 ? '0' : `${Math.abs(lon)}°${lon < 0 ? 'W' : 'E'}`;
+    ctx.fillText(lab, x, mapY - 8);
+    ctx.fillText(lab, x, mapY + mapH + 13.5);
+  }
+  // latitude ticks every 20°
+  ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+  const ty = mapY + L.s * mercY(VIEW.latTop);
+  for (let lat = -40; lat <= 70; lat += 20) {
+    const y = ty - L.s * mercY(lat);
+    if (y < mapY + 4 || y > mapY + mapH - 4) continue;
+    ctx.beginPath(); ctx.moveTo(mapX - 5, y); ctx.lineTo(mapX - 1.5, y);
+    ctx.moveTo(mapX + mapW + 1.5, y); ctx.lineTo(mapX + mapW + 5, y); ctx.stroke();
+    ctx.fillText(`${Math.abs(lat)}°`, mapX - 8, y);
+    ctx.textAlign = 'left'; ctx.fillText(`${Math.abs(lat)}°`, mapX + mapW + 8, y); ctx.textAlign = 'right';
+  }
+  ctx.textBaseline = 'alphabetic';
+}
+
+function wrapText(ctx, text, maxW) {
+  const words = text.split(' '); const lines = []; let cur = '';
+  for (const w of words) {
+    const t = cur ? cur + ' ' + w : w;
+    if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t;
+  }
+  if (cur) lines.push(cur);
+  return lines;
+}
+function drawTitleBlock(ctx, state) {
+  const is1881 = !!state.raster1881;
+  if (!is1881 && renderMode === 'night') {        // modern editorial title, top-left
+    const x = L.mapX + 26, y = L.mapY + 34;
+    ctx.save();
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = 'rgba(232,237,242,.95)';
+    ctx.font = `600 ${Math.max(15, L.mapW * .013)}px "Archivo", sans-serif`;
+    ctx.letterSpacing = '0.18em';
+    ctx.fillText(`TRAVEL TIME FROM ${state.city.name.toUpperCase()}`, x, y);
+    ctx.letterSpacing = '0.04em';
+    ctx.font = `400 ${Math.max(10.5, L.mapW * .008)}px "Archivo", sans-serif`;
+    ctx.fillStyle = 'rgba(212,220,228,.6)';
+    ctx.fillText('door to door, favourable connexions — June 2026 · based on the 1881 original', x, y + 20);
+    ctx.fillStyle = NIGHT.origin;
+    ctx.fillRect(x, y + 30, 44, 2);
+    ctx.restore();
+    return;
+  }
+  const cityName = is1881 ? 'LONDON' : state.city.name.toUpperCase();
+  const x = L.mapX + Math.max(20, L.mapW * .022);
+  let y = L.mapY + L.mapH - Math.max(108, L.mapH * .26);
+  const boxW = Math.min(360, Math.max(218, L.mapW * .23));
+
+  const para = is1881
+    ? 'shewing the shortest number of days’ journey from London by the quickest through routes and using such further conveyances as are available without unreasonable cost. It is supposed that local preparations have been made and that other circumstances are favourable.'
+    : `shewing the shortest number of hours’ journey from ${state.city.name} by the quickest through routes — road, rail and scheduled air — using such conveyances as are available without unreasonable cost. It is supposed that local preparations have been made and that other circumstances are favourable.`;
+
+  ctx.save();
+  // parchment panel
+  const small = boxW < 280;
+  const paraFs = small ? 10.5 : 12.5, paraLh = small ? 13 : 15.5;
+  ctx.font = `${paraFs}px "EB Garamond", serif`;
+  const paraLines = wrapText(ctx, para, boxW - 30);
+  const boxH = (small ? 68 : 86) + paraLines.length * paraLh + 20;
+  y = Math.min(y, L.mapY + L.mapH - boxH - 14);
+  ctx.globalAlpha = .9;
+  ctx.fillStyle = COL.paper;
+  ctx.fillRect(x, y, boxW, boxH);
+  ctx.globalAlpha = 1;
+  ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(59,50,38,.7)'; ctx.strokeRect(x, y, boxW, boxH);
+  ctx.lineWidth = .6; ctx.strokeRect(x + 3.5, y + 3.5, boxW - 7, boxH - 7);
+
+  ctx.fillStyle = COL.ink; ctx.textAlign = 'center';
+  const cx = x + boxW / 2;
+  const t1 = small ? 24 : 30, t2 = small ? 40 : 50, tr = small ? 49 : 60.5, tp = small ? 62 : 76;
+  ctx.font = `700 ${boxW * .062}px "Playfair Display", serif`;
+  ctx.letterSpacing = '0.16em';
+  ctx.fillText('ISOCHRONIC PASSAGE CHART', cx, y + t1);
+  ctx.font = `600 ${boxW * .040}px "Playfair Display", serif`;
+  ctx.letterSpacing = '0.30em';
+  ctx.fillText(is1881 ? 'FOR TRAVELLERS' : 'FOR TRAVELLERS · MMXXVI', cx, y + t2);
+  ctx.letterSpacing = '0px';
+  // rule with diamond
+  ctx.beginPath(); ctx.moveTo(cx - 56, y + tr); ctx.lineTo(cx + 56, y + tr);
+  ctx.strokeStyle = 'rgba(59,50,38,.65)'; ctx.lineWidth = .8; ctx.stroke();
+  ctx.fillRect(cx - 1.6, y + tr - 1.6, 3.2, 3.2);
+
+  ctx.font = `italic ${paraFs}px "EB Garamond", serif`;
+  let yy = y + tp;
+  for (const ln of paraLines) { ctx.fillText(ln, cx, yy); yy += paraLh; }
+  ctx.font = `500 ${small ? 10.5 : 12}px "EB Garamond", serif`;
+  ctx.letterSpacing = '0.08em';
+  ctx.fillText(is1881 ? 'By Francis Galton, F.R.S. — 1881' : 'Based on the 1881 original', cx, yy + 6);
+  ctx.letterSpacing = '0px';
+  ctx.restore();
+}
+
+function drawGrain(ctx) {
+  // sparse paper speckle over the plate
+  const { mapX, mapY, mapW, mapH } = L;
+  ctx.save();
+  ctx.globalAlpha = .05; ctx.fillStyle = '#4a3a22';
+  const rnd = mulberry(7);
+  for (let i = 0; i < mapW * mapH / 900; i++) {
+    ctx.fillRect(mapX + rnd() * mapW, mapY + rnd() * mapH, rnd() < .5 ? 1 : .6, .8);
+  }
+  ctx.globalAlpha = .07; ctx.fillStyle = '#fffbe8';
+  for (let i = 0; i < mapW * mapH / 1800; i++) ctx.fillRect(mapX + rnd() * mapW, mapY + rnd() * mapH, .8, .8);
+  // vignette
+  const g = ctx.createRadialGradient(mapX + mapW / 2, mapY + mapH / 2, Math.min(mapW, mapH) * .42,
+                                     mapX + mapW / 2, mapY + mapH / 2, Math.max(mapW, mapH) * .72);
+  g.addColorStop(0, 'rgba(80,60,30,0)'); g.addColorStop(1, 'rgba(80,60,30,.10)');
+  ctx.globalAlpha = 1; ctx.fillStyle = g; ctx.fillRect(mapX, mapY, mapW, mapH);
+  ctx.restore();
+}
+function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+/* ============================================================ computation */
+const cache = new Map();           // id -> state {city, time, src, seedList, contours, rotLon, raster1881?}
+let current = null;
+let workerSrc = null;
+function makeWorker() {
+  if (!workerSrc) {
+    workerSrc = `const gridDijkstra=${E.gridDijkstra.toString()};
+      onmessage=e=>{ const r=gridDijkstra(e.data, p=>postMessage({p}));
+        postMessage({done:1,time:r.time,src:r.src},[r.time.buffer,r.src.buffer]); };`;
+  }
+  return new Worker(URL.createObjectURL(new Blob([workerSrc], { type: 'text/javascript' })));
+}
+
+const progress = document.getElementById('progress'),
+      progressBar = document.getElementById('progress-bar'),
+      progressLabel = document.getElementById('progress-label');
+function showProgress(label) { progressLabel.textContent = label; progressBar.style.width = '3%'; progress.classList.add('on'); }
+function setProgress(f) { progressBar.style.width = `${Math.round(3 + f * 95)}%`; }
+function hideProgress() { progress.classList.remove('on'); }
+
+async function computeCity(city) {
+  const seedsAir = E.airSeeds(city, routeTable, MODEL, AIR);
+  const seedList = [{ lat: city.center.lat, lon: city.center.lon, min: 0, legs: [], name: city.name, kind: 'origin' }];
+  for (const s of E.railSeeds(city)) seedList.push({ ...s, kind: 'rail', name: s.legs[s.legs.length - 1].label });
+  for (const [iata, v] of Object.entries(seedsAir)) {
+    if (iata[0] === '~') {       // sea passage pseudo-seed with its own coords
+      seedList.push({ lat: v.lat, lon: v.lon, min: v.min, legs: v.legs, kind: 'sea', name: v.place });
+      continue;
+    }
+    const A = AIR[iata];
+    seedList.push({ lat: A.la, lon: A.lo, min: v.min + 12, legs: v.legs, kind: 'air', name: `${iata} — ${A.n}` }); // +12 kerb-to-road
+  }
+  // ride the researched rail network onward from any reached airport
+  if (MODEL.railNet) {
+    const originRail = city.rail && city.rail.accessMin != null ? {
+      lat: city.center.lat, lon: city.center.lon, min: city.rail.accessMin + 25,
+      legs: [
+        { k: 'access', label: `to ${(city.rail.stationName || 'the station').split('/')[0].trim()}`, min: city.rail.accessMin },
+        { k: 'checkin', label: 'station buffer', min: 25 }
+      ]
+    } : null;
+    for (const s of E.railNetSeeds(seedsAir, MODEL.railNet, AIR, originRail)) seedList.push(s);
+  }
+  const plain = seedList.map(s => ({ lat: s.lat, lon: s.lon, min: s.min }));
+  const opt = { W: GRID.W, H: GRID.H, latTop: GRID.latTop, cellDeg: GRID.cell,
+                speed: speedGrid, seeds: plain,
+                circuity: MODEL.friction.circuity, walkKmh: MODEL.friction.walkingKmh };
+  const res = await new Promise((resolve) => {
+    let w;
+    try { w = makeWorker(); } catch (e) { resolve(E.gridDijkstra(opt, setProgress)); return; }
+    w.onerror = () => { w.terminate(); resolve(E.gridDijkstra(opt, setProgress)); };
+    w.onmessage = ev => {
+      if (ev.data.p != null) setProgress(ev.data.p);
+      else if (ev.data.done) { w.terminate(); resolve({ time: ev.data.time, src: ev.data.src }); }
+    };
+    w.postMessage(opt);
+  });
+  return { city, time: res.time, src: res.src, seedList, rotLon: city.center.lon };
+}
+
+/* ============================================================ UI: tabs, legend, select */
+const TAB_ORDER = ['nyc','phl','lon','par','tyo','sin','lax','syd','dxb','sao'];
+const tabsEl = document.getElementById('tabs');
+function buildTabs() {
+  tabsEl.innerHTML = '';
+  for (const id of TAB_ORDER) {
+    const c = CITIES.find(x => x.id === id);
+    const b = document.createElement('button');
+    b.className = 'tab'; b.role = 'tab'; b.textContent = c.name; b.dataset.id = id;
+    b.addEventListener('click', () => select(id));
+    tabsEl.appendChild(b);
+  }
+  const sep = document.createElement('span'); sep.className = 'tab-sep'; sep.textContent = '—'; tabsEl.appendChild(sep);
+  const o = document.createElement('button');
+  o.className = 'tab era'; o.textContent = 'The original, 1881'; o.dataset.id = 'orig';
+  o.addEventListener('click', () => select('orig'));
+  tabsEl.appendChild(o);
+}
+function legendHTML(is1881, isOriginal) {
+  if (isOriginal) {
+    return `<span class="cap">Explanation of colours, as printed.</span>` +
+      MODEL.galton.bands.map((b, i) =>
+        `<span class="key"><span class="sw" style="background:${RAMP_1881[i]}"></span><span class="lab">${b.label}</span></span>`).join('') +
+      `<span class="cap" style="margin-left:10px">Princeton University Library scan — public domain.</span>`;
+  }
+  const items = is1881
+    ? MODEL.galton.bands.map((b, i) => ({ c: RAMP_1881[i], l: b.label }))
+    : BAND_LABELS.map((l, i) => ({
+        c: renderMode === 'relief' ? reliefColorCSS(BAND_MIN[i] ?? 4000)
+          : renderMode === 'night' ? NIGHT_RAMP[i] : RAMP[i], l
+      }));
+  let html = `<span class="cap">Explanation of colours.</span>` + items.map(it =>
+    `<span class="key"><span class="sw" style="background:${it.c}"></span><span class="lab">${it.l}</span></span>`
+  ).join('');
+  if (!is1881) {
+    const strip = cols => `background:linear-gradient(90deg, ${cols.join(', ')})`;
+    const reliefCols = [0, 120, 360, 900, 1800, 2880, 4000].map(reliefColorCSS);
+    const seg = (m, label, cols) =>
+      `<button data-m="${m}" class="${renderMode === m ? 'cur' : ''}" title="${label} rendering">
+         <span class="strip" style="${strip(cols)}"></span><span>${label}</span>
+       </button>`;
+    html += `<span class="modesw" role="group" aria-label="tinting">
+      <span class="swcap">tinting</span>
+      ${seg('wash', 'washes', RAMP)}
+      ${seg('relief', 'relief', reliefCols)}
+      ${seg('night', 'midnight', NIGHT_RAMP)}
+    </span>`;
+  }
+  return html;
+}
+legendElClick: {
+  document.getElementById('legend').addEventListener('click', e => {
+    const btn = e.target && e.target.closest && e.target.closest('[data-m]');
+    const m = btn && btn.dataset.m;
+    if (!m || m === renderMode) return;
+    renderMode = m;
+    if (current && !current.raster1881 && !current.original) {
+      renderScene(sceneCv.getContext('2d'), current);
+      legendEl.innerHTML = legendHTML(false);
+    }
+  });
+}
+const legendEl = document.getElementById('legend');
+
+async function select(id) {
+  for (const b of tabsEl.querySelectorAll('.tab')) b.setAttribute('aria-pressed', b.dataset.id === id);
+  location.hash = id;
+  hideReadout();
+  let state = cache.get(id);
+  if (!state) {
+    if (id === 'orig') {
+      showProgress('fetching the original plate');
+      await frame();
+      await ensureGaltonImg();
+      state = { original: true, rotLon: 0, city: null, time: null, src: null, seedList: null };
+    } else {
+      const city = CITIES.find(c => c.id === id);
+      showProgress(`computing passage times from ${city.name}`);
+      await frame();
+      state = await computeCity(city);
+      computeContours(state);
+    }
+    cache.set(id, state);
+  }
+  legendEl.innerHTML = legendHTML(!!state.raster1881, !!state.original);
+  document.getElementById('credit-left').textContent = state.original
+    ? 'The plate as published: lithographed by E. Weller, drawn by H. Sharbau, for the Proceedings of the Royal Geographical Society, 1881.'
+    : state.raster1881
+    ? 'Published for the Proceedings of the Royal Geographical Society, 1881 — redrawn 2026.'
+    : `Drawn from current timetables and published travel data, June MMXXVI — ${EDITION}.`;
+  hideProgress();
+  current = state;          // hover usable immediately; reveal is decorative
+  await reveal(state);
+}
+// two rAFs so overlays paint before heavy work — but raced with a timeout,
+// because rAF never fires in a hidden tab
+const frame = () => Promise.race([
+  new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))),
+  new Promise(r => setTimeout(r, 150))
+]);
+
+/* reveal: wash spreads from the origin */
+let revealToken = 0;
+async function reveal(state) {
+  // a hidden tab can measure 0×0 at boot — re-layout if the canvas is stale
+  if (sceneCv.width < 10 || Math.abs(sceneCv.width - Math.round(stage.clientWidth * dpr)) > 2) layout();
+  const tok = ++revealToken;
+  const buf = document.createElement('canvas');
+  buf.width = sceneCv.width; buf.height = sceneCv.height;
+  renderScene(buf.getContext('2d'), state);
+  const ctx = sceneCv.getContext('2d');
+  const paintFull = () => { ctx.save(); ctx.scale(dpr, dpr); ctx.drawImage(buf, 0, 0, L.sw, L.sh); ctx.restore(); };
+  if (document.hidden) { paintFull(); return; }   // rAF is suspended in hidden tabs
+  const proj = makeProjection(state.rotLon);
+  const p0 = (state.city && proj([state.city.center.lon, state.city.center.lat])) || [L.mapX + L.mapW / 2, L.mapY + L.mapH / 2];
+  const maxR = Math.hypot(L.mapW, L.mapH) * 1.05;
+  const t0 = performance.now(), DUR = 900;
+  return new Promise(res => {
+    let done = false;
+    const finish = () => { if (!done) { done = true; paintFull(); res(); } };
+    const watchdog = setTimeout(finish, DUR + 700);
+    const step = now => {
+      if (done) return;
+      if (tok !== revealToken) { clearTimeout(watchdog); done = true; return res(); }
+      const f = Math.min(1, Math.max(0, (now - t0) / DUR));   // rAF timestamps can precede t0
+      const e = 1 - Math.pow(1 - f, 2.6);
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.beginPath(); ctx.arc(p0[0], p0[1], 8 + e * maxR, 0, 7); ctx.clip();
+      ctx.drawImage(buf, 0, 0, L.sw, L.sh);
+      ctx.restore();
+      if (f < 1) requestAnimationFrame(step); else { clearTimeout(watchdog); finish(); }
+    };
+    requestAnimationFrame(step);
+  });
+}
+
+/* ============================================================ hover */
+const fxCtx = fxCv.getContext('2d');
+const readout = document.getElementById('readout');
+// 2° place bins
+const bins = new Map();
+for (let i = 0; i < PLACES.length; i++) {
+  const key = `${PLACES[i][1] / 2 | 0}:${PLACES[i][2] / 2 | 0}`;
+  if (!bins.has(key)) bins.set(key, []);
+  bins.get(key).push(i);
+}
+function nearestPlace(lat, lon) {
+  let best = null, bd = 1e9;
+  const blat = lat / 2 | 0, blon = lon / 2 | 0;
+  for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) {
+    const arr = bins.get(`${blat + dr}:${blon + dc}`);
+    if (!arr) continue;
+    for (const i of arr) {
+      const d = E.havKm(lat, lon, PLACES[i][1], PLACES[i][2]);
+      const w = (d + 6) / Math.pow(Math.log10(Math.max(1000, PLACES[i][3])), 2.6);
+      if (w < bd) { bd = w; best = i; }
+    }
+  }
+  if (best == null) return null;
+  const d = E.havKm(lat, lon, PLACES[best][1], PLACES[best][2]);
+  return d < 220 ? { name: PLACES[best][0], iso: PLACES[best][4], km: d } : null;
+}
+const fmtGeo = (lat, lon) =>
+  `${Math.abs(lat).toFixed(1)}°${lat >= 0 ? 'N' : 'S'} ${Math.abs(lon).toFixed(1)}°${lon >= 0 ? 'E' : 'W'}`;
+function hideReadout() { readout.classList.remove('on'); fxCtx.clearRect(0, 0, fxCv.width, fxCv.height); }
+
+let hoverRaf = null, lastEv = null, pinned = false, lastCell = null;
+// pointer events so touch devices get the journey card too (drag to inspect, tap to pin)
+fxCv.addEventListener('pointermove', e => { lastEv = e; if (!hoverRaf) hoverRaf = requestAnimationFrame(doHover); });
+fxCv.addEventListener('pointerdown', e => { lastEv = e; doHover(); });
+fxCv.addEventListener('pointerleave', () => { lastEv = null; if (!pinned) hideReadout(); });
+fxCv.addEventListener('click', () => {
+  if (!current) return;
+  if (pinned) { unpin(); return; }
+  if (!lastCell || current.raster1881 || current.original) return;
+  pinned = true;
+  readout.innerHTML = buildJourneyHTML(lastCell.i, lastCell.lon, lastCell.lat, true);
+  readout.classList.add('on', 'pinned');
+});
+function unpin() { pinned = false; readout.classList.remove('pinned'); if (!lastEv) hideReadout(); }
+addEventListener('keydown', e => { if (e.key === 'Escape') unpin(); });
+
+function cellAt(lon, lat) {
+  const row = Math.floor((GRID.latTop - lat) / GRID.cell), col = Math.floor(((lon + 180) / GRID.cell + GRID.W)) % GRID.W;
+  if (row < 0 || row >= GRID.H) return -1;
+  let i = row * GRID.W + col;
+  // shoreline tolerance: prefer the nearest cell that actually has a computed
+  // time (covers harbour towns on sea-rasterised cells and coastal cities)
+  const informative = j => current.raster1881 ? landMask[j] : (current.time && isFinite(current.time[j]));
+  if (!informative(i)) {
+    outer: for (let rad = 1; rad <= 2; rad++) {
+      for (let dr = -rad; dr <= rad; dr++) for (let dc = -rad; dc <= rad; dc++) {
+        const nr = row + dr; if (nr < 0 || nr >= GRID.H) continue;
+        const j = nr * GRID.W + ((col + dc + GRID.W) % GRID.W);
+        if (informative(j)) { i = j; break outer; }
+      }
+    }
+  }
+  return i;
+}
+
+function buildJourneyHTML(i, lon, lat, detail) {
+  const place = nearestPlace(lat, lon);
+  const placeLine = place ? `${place.km > 60 ? 'near ' : ''}${place.name}` : fmtGeo(lat, lon);
+  const geoLine = place ? `${place.iso} · ${fmtGeo(lat, lon)}` : '';
+  let html = `<div class="place">${placeLine}</div><div class="geo">${geoLine}</div>`;
+
+  if (current.raster1881) {
+    const b = landMask[i] ? current.raster1881[i] : 255;
+    html += b === 255
+      ? `<div class="total">—</div><div class="band">beyond the chart, 1881</div>`
+      : `<div class="total">${MODEL.galton.bands[b].label}</div><div class="band">from London — Galton, 1881</div>`;
+    html += `<hr><div class="foot">Reconstructed from the published plate (Proc. R.G.S., Nov. 1881).</div>`;
+    return html;
+  }
+  const t = current.time[i];
+  if (!isFinite(t)) {
+    html += landMask[i]
+      ? `<div class="total">—</div><div class="band">no overland passage — air or sea only</div>`
+      : `<div class="total">—</div><div class="band">open sea</div>`;
+    return html;
+  }
+  const b = bandOf(t);
+  html += `<div class="total">${E.fmtMin(t)}</div>
+           <div class="band">${BAND_LABELS[b]} · from ${current.city.name}</div><hr><div class="legs">`;
+  const sIdx = current.src[i];
+  const seed = sIdx >= 0 ? current.seedList[sIdx] : null;
+  let est = false;
+  if (seed) {
+    for (const leg of seed.legs) {
+      if (leg.est) est = true;
+      html += `<div class="leg ${leg.k}"><span class="l">${leg.label}${leg.est ? '°' : ''}</span><span class="t">${E.fmtMin(leg.min)}</span></div>`;
+      if (detail && leg.k === 'fly' && leg.a && leg.b && AIR[leg.a] && AIR[leg.b]) {
+        const km = Math.round(E.havKm(AIR[leg.a].la, AIR[leg.a].lo, AIR[leg.b].la, AIR[leg.b].lo));
+        html += `<div class="sub">${km.toLocaleString()} km · ${leg.est ? 'estimated from distance' : 'scheduled block time'}${leg.carrier ? ' · ' + leg.carrier : ''}</div>`;
+      }
+      if (detail && leg.k === 'ship') html += `<div class="sub">scheduled sailing · landings weather-permitting</div>`;
+    }
+    const tail = t - seed.min;
+    if (tail > 4) {
+      const rough = speedGrid[i] > 0 && speedGrid[i] <= 12;   // no road network here
+      const lab = rough ? 'overland — no road network, expedition pace'
+        : seed.kind === 'origin' ? (tail < 90 ? `out from ${current.city.name} by road` : `onward by road`)
+        : 'onward by road';
+      html += `<div class="leg"><span class="l">${lab}</span><span class="t">${E.fmtMin(tail)}</span></div>`;
+    }
+  }
+  html += `</div>`;
+  html += detail
+    ? `<div class="foot">${est ? '° estimated from the calibrated fit · ' : ''}exact schedules are deliberately not modelled — favourable connexions assumed · click or Esc to release</div>`
+    : `<div class="foot">${est ? '° time estimated from distance · ' : ''}door-to-door, favourable connexions · click to pin details</div>`;
+  return html;
+}
+
+function doHover() {
+  hoverRaf = null;
+  if (!lastEv || !current || pinned || current.original) return;
+  const r = stage.getBoundingClientRect();
+  const px = lastEv.clientX - r.left, py = lastEv.clientY - r.top;
+  const ll = invert(px, py, current.rotLon);
+  fxCtx.clearRect(0, 0, fxCv.width, fxCv.height);
+  if (!ll) { readout.classList.remove('on'); lastCell = null; return; }
+  const [lon, lat] = ll;
+  const i = cellAt(lon, lat);
+  if (i < 0) { readout.classList.remove('on'); lastCell = null; return; }
+  lastCell = { i, lon, lat };
+
+  // crosshair
+  fxCtx.save();
+  fxCtx.scale(dpr, dpr);
+  fxCtx.strokeStyle = 'rgba(59,50,38,.5)'; fxCtx.lineWidth = .6;
+  fxCtx.setLineDash([1, 3]);
+  fxCtx.beginPath();
+  fxCtx.moveTo(L.mapX, py); fxCtx.lineTo(L.mapX + L.mapW, py);
+  fxCtx.moveTo(px, L.mapY); fxCtx.lineTo(px, L.mapY + L.mapH);
+  fxCtx.stroke(); fxCtx.setLineDash([]);
+  fxCtx.beginPath(); fxCtx.arc(px, py, 5, 0, 7);
+  fxCtx.strokeStyle = '#7d2e1d'; fxCtx.lineWidth = 1.1; fxCtx.stroke();
+  fxCtx.restore();
+
+  readout.innerHTML = buildJourneyHTML(i, lon, lat, false);
+  readout.classList.add('on');
+  const rw = 308, rh = readout.offsetHeight + 10;
+  let rx = px + 22, ry = py + 18;
+  if (rx + rw > L.sw - 8) rx = px - rw - 18;
+  if (ry + rh > stage.clientHeight - 6) ry = py - rh - 12;
+  readout.style.left = `${Math.max(6, rx)}px`;
+  readout.style.top = `${Math.max(6, ry)}px`;
+}
+
+/* ============================================================ methodology */
+const methoEl = document.getElementById('metho');
+document.getElementById('metho-link').addEventListener('click', () => { fillMetho(); methoEl.classList.add('on'); });
+document.getElementById('metho-close').addEventListener('click', () => methoEl.classList.remove('on'));
+methoEl.addEventListener('click', e => { if (e.target === methoEl) methoEl.classList.remove('on'); });
+addEventListener('keydown', e => { if (e.key === 'Escape') methoEl.classList.remove('on'); });
+
+function fillMetho() {
+  const nRoutes = CITIES.reduce((s, c) => s + c.airports.reduce((x, a) => x + a.routes.length, 0), 0);
+  const nReal = CITIES.reduce((s, c) => s + c.airports.reduce((x, a) => x + a.routes.filter(r => r.min != null).length, 0), 0);
+  const nRail = CITIES.reduce((s, c) => s + c.rail.routes.length, 0);
+  const nAirports = Object.keys(AIR).length;
+  const f = FIT;
+  const li = arr => arr.map(s => {
+    const m = s.match(/^(https?:\/\/\S+)\s*[—-]?\s*(.*)$/);
+    return m ? `<li><a href="${m[1]}" target="_blank" rel="noopener">${m[1].replace(/^https?:\/\/(www\.)?/, '').split(/[/?]/)[0]}</a>${m[2] ? ' — ' + m[2] : ''}</li>`
+             : `<li>${s}</li>`;
+  }).join('');
+  document.getElementById('metho-body').innerHTML = `
+  <h2>On the Construction of this Chart</h2>
+  <div class="sub">being an account of the data and the assumptions employed</div>
+  <h4>The model</h4>
+  <p>Every point of the map is assigned the shortest door-to-door journey time from the chosen
+  origin, combining four conveyances. <b>Air:</b> ${nRoutes.toLocaleString()} researched nonstop routes
+  from the ten origin cities’ airports, of which ${nReal} carry real scheduled block times; the remainder,
+  and all connecting legs, are estimated from great-circle distance by a two-segment fit calibrated on those
+  schedules (under ${f.split.toLocaleString()} km: ${f.short.a}&hairsp;min + ${(60 / f.short.b).toFixed(0)} km/h;
+  beyond: ${f.long.a}&hairsp;min + ${(60 / f.long.b).toFixed(0)} km/h; RMSE ${f.short.rmse}/${f.long.rmse} min).
+  Estimates are deliberately padded — the full short-haul error and half the long-haul error — so a modelled
+  route never undercuts a published schedule on a parallel corridor (LaGuardia–Midway cannot beat the
+  LaGuardia–O'Hare timetable on fitted minutes).
+  Connexions are permitted at ${MODEL.aviation.hubs.length} researched hub airports with per-hub realistic connecting times (60–120 min);
+  itineraries of up to two stops are considered, to any of ${nAirports.toLocaleString()} scheduled-service airports.
+  Overseas territories connect as quasi-domestic networks of their sovereign (Copenhagen–Nuuk,
+  Oslo–Longyearbyen, New York–San Juan).</p>
+  <p><b>Ground to and from the air:</b> researched city-centre access times for each origin airport; check-in
+  90 min domestic / 150 min international; on arrival 25 min domestic / 60 min international (deplaning,
+  immigration, baggage — CBP, Schengen, Changi and Gulf published processing times).
+  <b>Rail:</b> ${nRail} researched corridor times from each origin city (Acela, Eurostar and TGV
+  through-routes, the Shinkansen network, NSW TrainLink, KTM ETS…), with a 25-minute station buffer —
+  and, independently of origin, a researched rail-network graph${MODEL.railNet ? ` of ${MODEL.railNet.nodes.length} stations and
+  ${MODEL.railNet.edges.length} timetabled links` : ''}: having flown anywhere, the journey may continue by train
+  (the TGV out of Paris, Germany's ICE, Spain's AVE, China's high-speed network, the Shinkansen, the
+  Trans-Siberian, India's Rajdhani and Vande Bharat, the Haramain, VIA Rail…), each link at its fastest
+  regular timetable, 50 minutes airport-to-station, 22 minutes per interchange.
+  Dubai and São Paulo have no intercity passenger rail in June 2026 — Etihad Rail’s passenger service is not
+  yet open, and Brazil’s network is commuter-only; the chart reflects that.</p>
+  <p><b>Reading a journey:</b> hover for the route; click to pin it with the detail — leg distances, whether
+  each block time is a published schedule or the calibrated estimate, and the operating carrier where the
+  research recorded one. Exact flight numbers and departure times are deliberately not modelled: the chart
+  assumes favourable connexions, as the 1881 chart printed, and schedules churn faster than a chart should.</p>
+  <p><b>Three tintings, one field:</b> the legend offers <i>washes</i> (the 1881 hand-tints, hour bands);
+  <i>relief</i> — the same computed minutes rendered as terrain, in the manner of a hypsometric physical
+  map: lowlands near the origin, mountains at the far ends of the earth, snow beyond sixty hours,
+  hill-shading taken from the time-field's own gradient, airports as valleys, railways as passes; and
+  <i>midnight</i> — a modern editorial rendering, the world ink-dark and the bands luminous, gold near
+  the origin cooling to deep night blue at the far ends, with glowing key lines. The final tab holds the
+  original 1881 plate itself (Princeton University Library scan).</p>
+  <p><b>Roads:</b> the remaining distance is covered over a ¼° grid by Dijkstra’s algorithm, each country at
+  its effective long-distance speed from the IMF’s mean-speed-score study (WP/22/95; 38–107 km/h across
+  160 countries), terrain provinces (Sahara, Amazonia, Siberian taiga, the high Andes…) reduced to
+  near-walking pace after the Malaria Atlas friction surface of Weiss et&nbsp;al. (2018), a road-circuity factor
+  of 1.3 (Ballou et&nbsp;al., 2002), and walking at 4.8 km/h where no road serves.
+  Where no road network exists at all — Greenland, Svalbard, the Canadian Arctic, the deep Sahara,
+  the taiga — the ground is crossed at expedition pace (3–8 km/h, after the Weiss friction treatment of
+  roadless terrain): every point of land is reachable, as on the 1881 plate, and the journey card says
+  plainly when the final leg is roadless. Fly-in communities are reached by their real air links; harbour
+  towns whose grid cell falls in the sea (Nuuk, Malé) are drawn as tinted dots; the few inhabited places
+  no aircraft serves are reached by their actual scheduled ships.</p>
+  <h4>What the chart assumes, and what it omits</h4>
+  <ul>
+    <li>Connexions are <i>favourable</i>: no waiting for to-morrow’s sailing. The 1881 chart printed the same caveat,
+    and it is retained verbatim in the title block. Where service is thin (an island with one flight a week) the
+    chart shows the journey as if it left when you were ready.</li>
+    <li>Modelled connecting legs assume gateway hubs serve large airports of their own continent (and all
+    domestic fields); a few such spokes are generous — Easter Island reads about two hours faster than the
+    real single route through Santiago.</li>
+    <li>Sea ferries, visas, fares, weather, time-zones-as-experienced and the trouble of sleep are all omitted —
+  with one exception: the land frontiers of Russia and Belarus with the EU, Norway and Ukraine are drawn
+  shut, as they are in June 2026, and no modelled western air spoke crosses into Russia; only the researched
+  Istanbul and Gulf routings do. Ukrainian airspace is closed to civil aviation: Ukraine is reached
+  overland from the EU, as it is in life.</li>
+    <li>Block times are scheduled gate-to-gate, outbound direction, June 2026; routes include seasonal service.</li>
+  </ul>
+  <h4>The ends of the earth</h4>
+  <p>A dedicated research pass (eight agents, adversarially cross-checked) verified how the world's
+  remotest places are actually reached, June 2026: ${MODEL.aviation.remoteCounts ? MODEL.aviation.remoteCounts.routes : 0} researched
+  remote air legs now carry their real scheduled times — Moscow's domestic network (reached from the west
+  only via Istanbul or the Gulf, as 2026 airspace closures demand), Norilsk and Petropavlovsk and Anadyr
+  (fly-in cities, confirmed roadless), Johannesburg–St Helena, the Iqaluit–Resolute chain, Port Moresby's
+  highland strips, Lima–Iquitos. Agadez and Goma are excluded: research confirmed no scheduled service.
+  Tristan da Cunha and Pitcairn — the inhabited ends of the earth no aircraft serves — are reached by
+  their actual ships: the MFV Edinburgh from Cape Town (five sailings a year, six days) and the MV Silver
+  Supporter from Mangareva (two days, connecting the weekly Air Tahiti flight). Kerguelen's Marion Dufresne
+  no longer carries passengers, so the islands stay bare. Seasonal services (Tiksi, Magadan's winter
+  pattern) are treated as available — the favourable-circumstances assumption, as printed.</p>
+  <h4>The plate of 1881</h4>
+  <p>The final tab shows Francis Galton’s original, unaltered — <i>Isochronic Passage Chart for
+  Travellers</i>, Proceedings of the Royal Geographical Society, Vol.&nbsp;3, No.&nbsp;11 (Nov. 1881),
+  lithographed by E. Weller and drawn by H. Sharbau; Princeton University Library scan, public domain.
+  Five hand-tints, in <i>days</i>, London the origin; the washes cross the oceans because the routes were
+  steamers. (Earlier editions carried a redrawn reconstruction of the plate; it was retired in favour of
+  the genuine article.) What took forty days then takes under two now; that comparison is the purpose of
+  this chart.</p>
+  <h4>Sources — aviation &amp; airports</h4><ul class="src">${li(SOURCES.aviation.slice(0, 60))}</ul>
+  <h4>Sources — remote regions &amp; outposts</h4><ul class="src">${li((SOURCES.remote || []).slice(0, 80))}</ul>
+  <h4>Sources — rail</h4><ul class="src">${li(SOURCES.rail)}</ul>
+  <h4>Sources — roads &amp; processing times</h4><ul class="src">${li(SOURCES.ground)}</ul>
+  <h4>Sources — the 1881 chart</h4><ul class="src">${li(SOURCES.galton)}</ul>
+  <h4>Base data</h4><ul class="src">${li(SOURCES.base)}</ul>
+  <p class="note" style="margin-top:14px">Raw research files with per-claim citations accompany the chart
+  (<code>raw/</code>); <code>scripts/prep-data.mjs</code> rebuilds the data layer from them.</p>`;
+}
+
+/* ============================================================ boot */
+let booted = false;
+async function boot() {
+  layout();
+  buildTabs();
+  legendEl.innerHTML = legendHTML(false);
+  showProgress('preparing the plate — coastlines, frontiers, roads');
+  await frame();
+  await (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve());
+  buildStaticGrid();
+  booted = true;
+  const want = (location.hash || '').replace('#', '');
+  select(TAB_ORDER.includes(want) || want === 'orig' ? want : 'nyc');
+}
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && booted && current && sceneCv.width < 10) {
+    layout();
+    renderScene(sceneCv.getContext('2d'), current);
+  }
+});
+let resizeT = null;
+addEventListener('resize', () => {
+  clearTimeout(resizeT);
+  resizeT = setTimeout(() => {
+    if (!booted) return;
+    layout();
+    if (current) { const ctx = sceneCv.getContext('2d'); renderScene(ctx, current); }
+  }, 160);
+});
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "origin_group": "dubai-saopaulo",
+  "airports": [
+    {
+      "iata": "DXB",
+      "nonstops": ["LHR","LGW","MAN","BHX","GLA","EDI","NCL","CDG","LYS","NCE","BCN","MAD","LIS","FRA","MUC","DUS","HAM","BER","VIE","ZRH","GVA","ZAG","BEG","LJU","SJJ","SOF","TIA","OTP","BUD","PRG","WAW","KRK","POZ","ATH","JTR","CFU","IST","SAW","ESB","AYT","BJV","TZX","ADB","VCE","MXP","BGY","FCO","NAP","PSA","BLQ","CTA","DBV","BRU","AMS","CPH","ARN","OSL","HEL","DUB","LED","SVO","DME","VKO","SVX","KZN","MRV","AER","OVB","UFA","KUF","VOG","MSQ","RIX","VNO","TBS","EVN","GYD","TAS","SKD","DYU","ASB","ALA","NQZ","SCO","FRU","BUS","KGL","EBB","DAR","NBO","MBA","ZNZ","ADD","ASM","HGA","JIB","DSS","ACC","CKY","LOS","ABV","LUN","JNB","DUR","CPT","CAI","HBE","ALG","TUN","CMN","MRU","SEZ","MLE","BOM","MAA","BLR","HYD","COK","CCJ","IXE","IXC","IXM","TRV","GOI","PNQ","AMD","LKO","JAI","ATQ","CCU","CGP","DEL","ISB","KHI","LHE","PEW","UET","KBL","CMB","DAC","KTM","RGN","BWN","PVG","PEK","CAN","SZX","HGH","CKG","CTU","WUH","KMG","HAK","TFU","URC","HKG","TPE","ICN","NRT","HND","KIX","BKK","HKT","DMK","SGN","HAN","SIN","KUL","PEN","CGK","DPS","CEB","MNL","CRK","GRU","JFK","EWR","MIA","BOS","ORD","IAD","LAX","SFO","DFW","SEA","MCO","IAH","YYZ","YUL","SYD","MEL","BNE","ADL","PER","AKL","DOH","BAH","KWI","AMM","BEY","RUH","JED","MED","DMM","AHB","EAM","HOF","TIF","YNB","AQI","NJF","EBL","BGW","BSR","TLV","LCA"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "LHR": 495, "LGW": 495, "CDG": 455, "FRA": 450, "MUC": 450, "MAD": 450, "ZRH": 445, "SVO": 395,
+        "JFK": 870, "BOS": 835, "IAD": 880, "ORD": 910, "MIA": 965, "LAX": 1025, "SFO": 995, "DFW": 990,
+        "SEA": 930, "MCO": 970, "IAH": 900, "SYD": 835, "AKL": 950, "SIN": 455, "HND": 580, "GRU": 945,
+        "JNB": 490, "LOS": 515, "MLE": 255, "DOH": 75, "BOM": 200, "DEL": 205
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Downtown Dubai / DIFC", "min": 20},
+        {"mode": "rail", "label": "Dubai Metro Red Line, Financial Centre to Terminal 3", "min": 25}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "Emirates ~127 routes + flydubai ~100 + 80 carriers. Airspace restrictions (Jan-May 2026 regional conflict) lifted 3 May 2026; ~96% network restored by June. No domestic UAE routes."
+    },
+    {
+      "iata": "GRU",
+      "nonstops": ["EZE","AEP","MVD","ASU","SCL","MDZ","BRC","SLA","LIM","BOG","CCS","GYE","GIG","BSB","SSA","REC","FOR","MAO","POA","CWB","CNF","FLN","VIX","NVT","CGH","NAT","MCZ","SLZ","THE","GYN","JPA","CGB","SDU","UDI","AJU","CXJ","JOI","LDB","IGU","PPB","COR","PMW","PAL","ROO","MOC","MGF","MIA","JFK","ORD","IAH","ATL","LAX","BOS","MCO","YYZ","YUL","MEX","LHR","CDG","MAD","LIS","OPO","FRA","MUC","ZRH","MXP","FCO","BRU","AMS","IST","CMN","DXB","DOH","ADD","JNB","LAD"],
+      "nonstops_unresolved": ["YYC Calgary seasonal WestJet"],
+      "block_times_min": {
+        "EZE": 175, "SCL": 260, "LIM": 310, "BOG": 350, "MIA": 510, "JFK": 575, "ORD": 600, "MEX": 580,
+        "LIS": 565, "MAD": 610, "CDG": 685, "LHR": 680, "FRA": 695, "IST": 755, "DXB": 845, "DOH": 820,
+        "ADD": 720, "JNB": 510, "REC": 180, "SSA": 140, "BSB": 105, "POA": 100, "FOR": 180
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Av. Paulista (off-peak)", "min": 45},
+        {"mode": "car", "label": "Taxi from Av. Paulista (peak)", "min": 75},
+        {"mode": "rail", "label": "Metro + CPTM Line 13-Jade from Luz + airport shuttle", "min": 80}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "112 destinations (~57 dom + 55 intl). No nonstop to Asia-Pacific/East Asia/Oceania. Line 13-Jade hourly; GRU station needs ~15 min shuttle to terminals."
+    },
+    {
+      "iata": "CGH",
+      "nonstops": ["SDU","BSB","CNF","POA","CWB","SSA","REC","FLN","GYN","NVT","VIX","FOR","IGU","BPS","GIG","MCZ","SJP","UDI","CGB","RAO","NAT","LDB","JOI","MGF","CGR","IOS","JPA","PPB","MOC","SLZ","IZA","ARU","CXJ","THE","CLV","PET","GEL","BYO","AJU","UNA"],
+      "nonstops_unresolved": [],
+      "block_times_min": {"SDU": 60, "BSB": 90, "CNF": 70, "POA": 95, "CWB": 55, "SSA": 135, "REC": 175, "FOR": 210, "FLN": 80, "GYN": 90},
+      "access": [
+        {"mode": "car", "label": "Taxi from Av. Paulista", "min": 15},
+        {"mode": "transit", "label": "Bus + Metro Line 1-Blue via Sao Judas", "min": 45}
+      ],
+      "checkin_dom_min": 90, "checkin_intl_min": null,
+      "notes": "Domestic-only; 41 destinations; LATAM, Gol, Azul. Block times estimated from sector distances and published domestic schedules."
+    },
+    {
+      "iata": "VCP",
+      "nonstops": ["LIS","OPO","MAD","MCO","FLL","MDZ","BRC","MVD","AQA","AFL","AJU","ARU","BAU","BEL","BPS","BSB","BVB","BVH","CAC","CGB","CGR","CMG","CNF","CWB","CXJ","FLN","FOR","FRC","GYN","IOS","IGU","IZA","JDO","JOI","JPA","JPR","JTC","LDB","MCZ","MGF","NAT","NVT","OPS","PAL","PFB","PMG","PMW","POA","PPB","RAO","REC","ROO","RRJ","SJP","SLZ","SSA","THE","UDI","VIX"],
+      "nonstops_unresolved": ["ASU Asuncion"],
+      "block_times_min": {"BSB": 105, "CNF": 70, "POA": 100, "CWB": 55, "REC": 185, "FOR": 210, "MCO": 600, "LIS": 575, "MAD": 615},
+      "access": [
+        {"mode": "car", "label": "Taxi from Av. Paulista (SP-065/Anhanguera)", "min": 75},
+        {"mode": "bus", "label": "Lira Bus coach from Tiete terminal", "min": 90}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "Viracopos (Campinas), Azul's hub, ~100 km from Av. Paulista. ~64 domestic cities + LIS/OPO/MAD/MCO/FLL + South America. No rail link to Sao Paulo."
+    }
+  ],
+  "sources": [
+    "https://www.flightconnections.com/flights-from-dubai-dxb - DXB 267 destinations June 2026",
+    "https://www.flightconnections.com/flights-from-sao-paulo-gru - GRU destinations",
+    "https://en.wikipedia.org/wiki/Sao_Paulo/Guarulhos_International_Airport - GRU airlines and destinations",
+    "https://en.wikipedia.org/wiki/Dubai_International_Airport - DXB airlines and destinations",
+    "flightconnections.com route pages - DXB block times (LHR 495, JFK 870, SYD 835, AKL 950, LAX 1025, GRU 945, SIN 455, HND 580, DOH 75, BOM 200...)",
+    "flightconnections.com route pages - GRU block times (EZE 175, SCL 260, MIA 510, JFK 575, LIS 565, LHR 680, DXB 845...)",
+    "https://www.flightconnections.com/flights-from-sao-paulo-cgh - CGH 41 domestic destinations",
+    "https://www.flightconnections.com/flights-from-sao-paulo-vcp - VCP destinations",
+    "https://unionmetrostation.com/airport-terminal-3-metro-station-dubai/ - DXB Metro T3",
+    "https://www.visitdubai.com/en/articles/guide-to-dubai-metro - Red Line times",
+    "https://www.emirates.com/us/english/manage-booking/check-in-options/ - Emirates check-in guidance",
+    "https://www.gru.com.br/en/passenger/to-from-gru-airport/train - Line 13-Jade official",
+    "https://en.wikipedia.org/wiki/Line_13_(CPTM) - ~35 min GRU to Luz",
+    "https://www.aljazeera.com/news/2026/5/3/uae-lifts-all-air-traffic-restrictions-introduced-since-iran-war - airspace reopening",
+    "https://www.aeroroutes.com/eng/250829-sanw25gru - SAA GRU-JNB winter 2025/26"
+  ]
+}

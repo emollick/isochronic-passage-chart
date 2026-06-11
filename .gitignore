@@ -1,0 +1,12 @@
+# build output
+dist/
+*.zip
+
+# Netlify CLI link state (machine-specific paths + site link)
+.netlify/
+
+# deps / OS cruft
+node_modules/
+.DS_Store
+Thumbs.db
+scripts/ogchunks/

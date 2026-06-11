@@ -1,0 +1,58 @@
+{
+  "origin_group": "losangeles-sydney",
+  "airports": [
+    {
+      "iata": "LAX",
+      "nonstops": ["SFO","OAK","SJC","SMF","FAT","SBA","STS","MRY","SBP","RDD","ACV","EUG","MFR","RDM","PSC","PAE","GEG","SEA","PDX","YVR","LAS","PHX","DEN","SLC","ABQ","TUS","PRC","ELP","AUS","DAL","DFW","SAT","MSY","TPA","MCO","FLL","MIA","PBI","JFK","EWR","BOS","PHL","DCA","IAD","BWI","CLT","RDU","ORF","CHS","GSP","PIT","CVG","CMH","IND","DTW","CLE","BUF","STL","DSM","MSN","OMA","OKC","XNA","MEM","SDF","ORD","MDW","BNA","ATL","JAX","RIC","PVD","MSP","HNL","OGG","KOA","LIH","ANC","HND","NRT","ICN","HKG","TPE","PVG","PEK","CAN","CTU","XIY","TFU","SZX","XMN","SIN","BKK","MNL","SGN","SYD","MEL","BNE","AKL","NAN","PPT","LHR","CDG","ORY","AMS","FRA","MAD","BCN","DUB","FCO","VCE","ZRH","VIE","CPH","WAW","IST","HEL","LIS","CMN","DXB","DOH","TLV","CAI","JED","MEX","GDL","MTY","BJX","AGU","ZCL","PBC","QRO","MLM","OAX","ZIH","PVR","SJD","MZT","ZLO","LAP","LTO","TPQ","UPN","GUA","SAL","SJO","LIR","BZE","PTY","GRU","LIM","SCL","NAS","GCM"],
+      "nonstops_unresolved": ["Puerto Escondido PXM unconfirmed"],
+      "block_times_min": {
+        "SFO": 90, "SEA": 160, "LAS": 65, "PHX": 90, "DEN": 165, "ORD": 255, "JFK": 325, "BOS": 330,
+        "MIA": 330, "HNL": 355, "CDG": 650, "LHR": 640, "AMS": 660, "FRA": 660, "IST": 720, "NRT": 720,
+        "HND": 720, "ICN": 825, "HKG": 970, "PEK": 910, "SIN": 1050, "DXB": 1020, "DOH": 945, "SYD": 910,
+        "MEL": 965, "BNE": 870, "AKL": 780, "NAN": 590, "PPT": 540, "GRU": 700, "SCL": 645, "LIM": 625,
+        "MEX": 185, "TLV": 1005
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi / rideshare from Downtown LA", "min": 40, "note": "30-80 by traffic; ~18 mi"},
+        {"mode": "bus", "label": "FlyAway bus from Union Station", "min": 45},
+        {"mode": "rail", "label": "Metro C/K Line to LAX/MTC + connector (APM June 2026)", "min": 55}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "JED (Saudia) and DOH (Qatar) commenced June 2026; Delta HKG June 2026. No LAX-EZE nonstop confirmed. SkyLink APM June 2026."
+    },
+    {
+      "iata": "SYD",
+      "nonstops": ["MEL","BNE","OOL","CBR","ADL","PER","HBA","LST","CNS","TSV","HTI","MCY","DRW","ASP","CFS","DBO","WGA","PQQ","ABX","BNK","OAG","TMW","ARM","GFF","MIM","MYA","BHQ","MQL","NRA","CAZ","HVB","BXG","NAA","PKE","KGI","AKL","CHC","WLG","ZQN","HLZ","NAN","NOU","RAR","TBU","PPT","VLI","NLK","APW","LDH","DPS","CGK","SIN","KUL","BKK","HKT","HKG","HND","KIX","ICN","PVG","CAN","SGN","MNL","DEL","CMB","HAK","XMN","LAX","SFO","DFW","HNL","IAH","YVR","SCL","DXB","AUH","DOH","JNB","POM"],
+      "nonstops_unresolved": ["BLR listed by FlightConnections - verify"],
+      "block_times_min": {
+        "MEL": 95, "BNE": 100, "OOL": 105, "CBR": 55, "ADL": 125, "PER": 315, "HBA": 130, "CNS": 200,
+        "DRW": 245, "ASP": 220, "AKL": 195, "CHC": 195, "WLG": 200, "ZQN": 210, "NAN": 230, "SIN": 510,
+        "KUL": 540, "BKK": 590, "HND": 600, "ICN": 600, "HKG": 570, "PVG": 630, "DPS": 345, "CGK": 465,
+        "MNL": 530, "LAX": 830, "SFO": 815, "DFW": 920, "HNL": 665, "IAH": 935, "YVR": 875, "SCL": 900,
+        "DXB": 875, "JNB": 895, "POM": 250
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Sydney CBD", "min": 25, "note": "20-45; fixed fare from Nov 2025"},
+        {"mode": "rail", "label": "Airport Link train to Circular Quay", "min": 18, "note": "13 min to Central"}
+      ],
+      "checkin_dom_min": 90, "checkin_intl_min": 180,
+      "notes": "90 dom with bags / 60 carry-on; 180 intl. SYD-IAH seasonal Oct-Mar. SYD-HNL seasonal. Project Sunrise (SYD-LHR/JFK nonstop) expected late 2026/2027, not yet scheduled. NLK 3x weekly."
+    }
+  ],
+  "sources": [
+    "https://www.flightconnections.com/flights-from-los-angeles-lax - LAX nonstops",
+    "https://www.flightconnections.com/flights-from-sydney-syd - SYD nonstops",
+    "https://en.wikipedia.org/wiki/Los_Angeles_International_Airport - airlines and destinations",
+    "https://en.wikipedia.org/wiki/Sydney_Airport - airlines and destinations",
+    "https://www.flylax.com/flyaway-bus/union-station - FlyAway times",
+    "https://www.metro.net/lax-metro-transit-center/ - C/K Line June 2025",
+    "https://la2028metro.com/lax-people-mover-june-2026-olympics-funding - APM June 2026",
+    "https://www.sydneyairport.com.au/info-sheet/transport-options - SYD transport",
+    "https://airportlink.com.au - Airport Link times",
+    "https://www.sydneyairport.com.au/info-sheet/prepare - SYD check-in guidance",
+    "flightconnections route pages - block times (LAX-SYD 910, SYD-LAX 830, LAX-SIN 1050, LAX-DXB 1020, SYD-DFW 920, SYD-SCL 900...)",
+    "https://en.wikipedia.org/wiki/Qantas_Flights_7_and_8 - QF7 15h20",
+    "https://news.delta.com/delta-deepens-lax-investment-new-service-hong-kong-and-chicago - LAX-HKG June 2026",
+    "https://thepointsguy.com/news/sydney-london-worlds-longest-flight/ - Project Sunrise status"
+  ]
+}

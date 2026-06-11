@@ -1,0 +1,73 @@
+{
+  "hubs": [
+    {"iata": "ATL", "connectMin": 90}, {"iata": "ORD", "connectMin": 90}, {"iata": "DFW", "connectMin": 75},
+    {"iata": "DEN", "connectMin": 75}, {"iata": "LAX", "connectMin": 120}, {"iata": "JFK", "connectMin": 120},
+    {"iata": "EWR", "connectMin": 90}, {"iata": "MIA", "connectMin": 90}, {"iata": "IAH", "connectMin": 90},
+    {"iata": "SFO", "connectMin": 90}, {"iata": "SEA", "connectMin": 75}, {"iata": "YYZ", "connectMin": 90},
+    {"iata": "MEX", "connectMin": 90}, {"iata": "PTY", "connectMin": 75}, {"iata": "BOG", "connectMin": 90},
+    {"iata": "GRU", "connectMin": 100}, {"iata": "SCL", "connectMin": 90}, {"iata": "EZE", "connectMin": 90},
+    {"iata": "LIM", "connectMin": 90}, {"iata": "LHR", "connectMin": 90}, {"iata": "CDG", "connectMin": 90},
+    {"iata": "AMS", "connectMin": 75}, {"iata": "FRA", "connectMin": 75}, {"iata": "MUC", "connectMin": 60},
+    {"iata": "IST", "connectMin": 90}, {"iata": "ZRH", "connectMin": 60}, {"iata": "MAD", "connectMin": 75},
+    {"iata": "FCO", "connectMin": 75}, {"iata": "VIE", "connectMin": 60}, {"iata": "CPH", "connectMin": 60},
+    {"iata": "HEL", "connectMin": 60}, {"iata": "DXB", "connectMin": 90}, {"iata": "DOH", "connectMin": 90},
+    {"iata": "AUH", "connectMin": 120}, {"iata": "JNB", "connectMin": 110}, {"iata": "ADD", "connectMin": 90},
+    {"iata": "NBO", "connectMin": 75}, {"iata": "CAI", "connectMin": 90}, {"iata": "CMN", "connectMin": 75},
+    {"iata": "LOS", "connectMin": 110}, {"iata": "HKG", "connectMin": 90}, {"iata": "SIN", "connectMin": 90},
+    {"iata": "BKK", "connectMin": 90}, {"iata": "KUL", "connectMin": 90}, {"iata": "NRT", "connectMin": 90},
+    {"iata": "HND", "connectMin": 90}, {"iata": "ICN", "connectMin": 90}, {"iata": "PVG", "connectMin": 120},
+    {"iata": "PEK", "connectMin": 120}, {"iata": "CAN", "connectMin": 120}, {"iata": "DEL", "connectMin": 120},
+    {"iata": "BOM", "connectMin": 120}, {"iata": "SYD", "connectMin": 90}, {"iata": "MEL", "connectMin": 90},
+    {"iata": "AKL", "connectMin": 90}, {"iata": "NAN", "connectMin": 75}, {"iata": "HNL", "connectMin": 90},
+    {"iata": "ANC", "connectMin": 90}
+  ],
+  "calibration": [
+    {"from": "LHR", "to": "AMS", "km": 369, "blockMin": 80},
+    {"from": "CDG", "to": "FRA", "km": 450, "blockMin": 90},
+    {"from": "DEL", "to": "BOM", "km": 1136, "blockMin": 135},
+    {"from": "LHR", "to": "IST", "km": 2486, "blockMin": 235},
+    {"from": "IST", "to": "LHR", "km": 2486, "blockMin": 250},
+    {"from": "JFK", "to": "LAX", "km": 3972, "blockMin": 370},
+    {"from": "LAX", "to": "JFK", "km": 3972, "blockMin": 330},
+    {"from": "JFK", "to": "LHR", "km": 5536, "blockMin": 430},
+    {"from": "LHR", "to": "DXB", "km": 5494, "blockMin": 415},
+    {"from": "DXB", "to": "LHR", "km": 5494, "blockMin": 495},
+    {"from": "DOH", "to": "LHR", "km": 5238, "blockMin": 450},
+    {"from": "FRA", "to": "JFK", "km": 6186, "blockMin": 525},
+    {"from": "GRU", "to": "MAD", "km": 8373, "blockMin": 610},
+    {"from": "MAD", "to": "GRU", "km": 8373, "blockMin": 630},
+    {"from": "LAX", "to": "NRT", "km": 8748, "blockMin": 705},
+    {"from": "NRT", "to": "LAX", "km": 8748, "blockMin": 600},
+    {"from": "ICN", "to": "LAX", "km": 9621, "blockMin": 670},
+    {"from": "FRA", "to": "SIN", "km": 10272, "blockMin": 760},
+    {"from": "CDG", "to": "SIN", "km": 10718, "blockMin": 770},
+    {"from": "SIN", "to": "LHR", "km": 10876, "blockMin": 855},
+    {"from": "JFK", "to": "HND", "km": 10870, "blockMin": 865},
+    {"from": "SYD", "to": "LAX", "km": 12054, "blockMin": 830},
+    {"from": "LAX", "to": "SYD", "km": 12054, "blockMin": 900},
+    {"from": "AKL", "to": "JFK", "km": 14207, "blockMin": 970},
+    {"from": "SIN", "to": "JFK", "km": 15331, "blockMin": 1120}
+  ],
+  "buffers": {
+    "departureDomesticMin": 90,
+    "departureIntlMin": 150,
+    "arrivalDomesticMin": 25,
+    "arrivalIntlMin": 60,
+    "notes": [
+      "Departure domestic 90 min: airlines/TSA recommend 120; experienced travelers with PreCheck manage 60-75 (Nate Silver analysis of 800 flights). 90 = realistic median, terminal door to pushback.",
+      "Departure international 150 min: airlines recommend 180; experienced travelers 90-120. 150 covers check-in, documents, security, gate close 60 min before departure.",
+      "Arrival domestic 25 min: deplane + walk to curb, carry-on only.",
+      "Arrival international 60 min: US CBP average wait 18-24 min at major gateways (2021-22 data) + baggage ~20 min + customs/exit. Conservative travelers should add 30.",
+      "Hub connection times: realistic same-alliance international layovers from published MCTs plus padding (minimumconnectiontime.com, airline MCT tables): AMS/ZRH/VIE/CPH/HEL/MUC ~60-75, most large hubs 90, LAX/JFK/AUH/PVG/PEK/DEL/BOM 120."
+    ]
+  },
+  "sources": [
+    "minimumconnectiontime.com - per-airport MCT dashboards",
+    "flightconnections.com - scheduled block times and distances for calibration routes",
+    "AFAR / samchui.com - longest nonstop flights 2025 lists",
+    "Upgraded Points - average US immigration/customs wait times by airport (CBP data)",
+    "Nate Silver (natesilver.net 2024) - How soon should you arrive at the airport",
+    "Delta / American / TSA official check-in guidance",
+    "US CBP Airport Wait Times portal (awt.cbp.gov)"
+  ]
+}

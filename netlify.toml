@@ -1,0 +1,15 @@
+# Netlify config — run `node scripts/make-dist.mjs` before deploying,
+# or let Netlify build it.
+[build]
+  publish = "dist"
+  command = "node scripts/make-dist.mjs"
+
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

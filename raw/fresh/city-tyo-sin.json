@@ -1,0 +1,78 @@
+{
+  "origin_group": "tokyo-singapore",
+  "airports": [
+    {
+      "iata": "HND",
+      "nonstops": ["ITM","KIX","FUK","OKA","CTS","KOJ","KMJ","KMI","HIJ","NGS","OIT","KKJ","TAK","MYJ","KCZ","UBJ","OKJ","TKS","AXT","HKD","NGO","KMQ","UKB","YGJ","AOJ","TTJ","TOY","ONJ","AKJ","KUH","HSG","MMB","IZO","IWK","SYO","MSJ","WKJ","GAJ","IWJ","NTQ","HAC","SHM","MMY","SHI","ISG","MBE","SHB","ASJ","UEO","GMP","ICN","PVG","SHA","PEK","PKX","TSA","TPE","CAN","SZX","TAO","DLC","TSN","HKG","BKK","SIN","KUL","MNL","CGK","SGN","HAN","JFK","EWR","LAX","SFO","ORD","IAD","ATL","YYZ","YVR","SEA","LHR","CDG","FRA","MUC","HEL","ARN","CPH","IST","VIE","MXP","FCO","DEL","BOM","DXB","DOH","SYD","HNL","GUM"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "ITM": 65, "FUK": 100, "OKA": 165, "CTS": 90, "GMP": 140, "ICN": 155, "PVG": 195, "SHA": 195,
+        "PEK": 245, "HKG": 240, "TPE": 195, "BKK": 410, "SIN": 425, "KUL": 400, "MNL": 390, "CGK": 480,
+        "SGN": 420, "HAN": 405, "HNL": 445, "GUM": 210, "SYD": 580, "JFK": 775, "EWR": 780, "LAX": 590,
+        "SFO": 610, "ORD": 720, "ATL": 773, "IAD": 760, "SEA": 595, "YVR": 610, "LHR": 855, "CDG": 870,
+        "FRA": 890, "MUC": 875, "HEL": 775, "ARN": 830, "CPH": 840, "IST": 840, "VIE": 860, "MXP": 870,
+        "FCO": 870, "DEL": 710, "DXB": 720, "DOH": 780
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Tokyo Station", "min": 30, "note": "20-50 by traffic"},
+        {"mode": "rail", "label": "Tokyo Monorail + JR from Hamamatsucho", "min": 27},
+        {"mode": "rail", "label": "Keikyu + JR Yamanote via Shinagawa", "min": 40}
+      ],
+      "checkin_dom_min": 60, "checkin_intl_min": 120,
+      "notes": "Domestic practical 60 min (ANA bag drop 30 + security 20). International 120 short-haul working minimum, 180 recommended long-haul. T3 international. Qatar HND-DOH resumed July 2026."
+    },
+    {
+      "iata": "NRT",
+      "nonstops": ["CTS","FUK","KIX","OKA","NGO","ICN","PUS","CJU","PVG","SHA","PEK","HKG","TPE","KHH","TAO","HRB","DLC","UBN","BKK","DMK","CNX","SIN","KUL","MNL","CEB","CGK","SGN","HAN","DAD","DEL","BOM","MAA","HYD","BLR","CCU","SFO","LAX","SEA","DEN","ORD","IAH","EWR","BOS","DFW","SAN","HNL","YVR","YYZ","YUL","MEX","FRA","AMS","BRU","VIE","ZRH","WAW","HEL","MAD","IST","DXB","AUH","DOH","BNE","MEL","PER","CNS","AKL","NAN","PPT","CAI","TLV"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "ICN": 120, "PVG": 195, "PEK": 265, "HKG": 295, "TPE": 210, "BKK": 410, "SIN": 425, "KUL": 410,
+        "MNL": 395, "CGK": 495, "SGN": 430, "HAN": 415, "DEL": 710, "BOM": 720, "HNL": 430, "SFO": 565,
+        "LAX": 600, "SEA": 595, "ORD": 730, "DEN": 720, "IAH": 775, "EWR": 870, "BOS": 790, "MEX": 770,
+        "FRA": 845, "AMS": 830, "BRU": 840, "HEL": 770, "WAW": 800, "ZRH": 840, "MAD": 850, "IST": 810,
+        "DXB": 720, "DOH": 750, "BNE": 595, "AKL": 640
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Tokyo Station", "min": 65, "note": "~60 km; expensive"},
+        {"mode": "rail", "label": "Narita Express to Tokyo Station", "min": 55},
+        {"mode": "rail", "label": "Keisei Skyliner to Ueno + subway", "min": 60}
+      ],
+      "checkin_dom_min": 60, "checkin_intl_min": 180,
+      "notes": "No NRT-LHR (all LHR-Japan via HND). NRT-JFK defunct Mar 2026 (EWR by United instead). LCCs at T3."
+    },
+    {
+      "iata": "SIN",
+      "nonstops": ["KUL","SZB","PEN","IPH","KCH","LGK","KBR","MKZ","KUA","BKI","MYY","SBW","CGK","DPS","SUB","KNO","PDG","PKU","PLM","YIA","SRG","TJQ","MDC","UPG","LOP","BPN","KJT","DIL","PNK","BKK","DMK","HKT","USM","KBV","HDY","CNX","CEI","PVG","CAN","SZX","PEK","PKX","HAK","HGH","TFU","KMG","XIY","CKG","XMN","FOC","NNG","TAO","CSX","KHN","SWA","TNA","HFE","WUH","NKG","SHE","WNZ","KWE","SYX","CGO","JJN","MNL","CEB","CRK","DVO","ILO","SGN","HAN","DAD","CXR","PQC","HKG","TPE","KHH","HND","NRT","KIX","FUK","NGO","OKA","ICN","PUS","CJU","MAA","BOM","DEL","BLR","CCU","COK","HYD","TRZ","AMD","ATQ","GAU","VTZ","VGA","CJB","TRV","MEL","SYD","PER","BNE","ADL","DRW","CNS","AKL","CHC","WLG","BWN","RGN","VTE","DAC","CMB","MLE","KTM","LHR","LGW","MAN","CDG","FRA","MUC","AMS","ZRH","IST","DXB","AUH","DOH","ADD","JNB","POM","NAN","JFK","EWR","SFO","LAX","SEA","YVR"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "KUL": 65, "CGK": 105, "DPS": 155, "BKK": 155, "MNL": 195, "SGN": 165, "HAN": 165, "HKG": 240,
+        "TPE": 300, "ICN": 360, "PVG": 390, "CAN": 375, "HND": 425, "NRT": 430, "DEL": 360, "BOM": 335,
+        "MAA": 340, "CMB": 225, "DAC": 295, "KTM": 310, "MLE": 280, "RGN": 165, "SYD": 465, "MEL": 450,
+        "BNE": 490, "PER": 295, "AKL": 575, "DXB": 435, "AUH": 435, "DOH": 420, "ADD": 765, "JNB": 640,
+        "LHR": 855, "LGW": 855, "CDG": 805, "FRA": 800, "AMS": 800, "ZRH": 800, "IST": 720, "SFO": 905,
+        "LAX": 910, "JFK": 1110, "EWR": 1120, "SEA": 970, "YVR": 930
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Raffles Place", "min": 25, "note": "20-35"},
+        {"mode": "rail", "label": "MRT East-West Line via Tanah Merah", "min": 34}
+      ],
+      "checkin_dom_min": 90, "checkin_intl_min": 180,
+      "notes": "No domestic aviation. SIN-JFK/EWR A350-900ULR world's longest. SIN-ADD estimated. WLG/CHC limited or seasonal."
+    }
+  ],
+  "sources": [
+    "https://www.flightconnections.com/flights-from-tokyo-hnd - HND nonstops",
+    "https://www.flightconnections.com/flights-from-tokyo-nrt - NRT nonstops",
+    "https://www.flightconnections.com/flights-from-singapore-sin - SIN nonstops",
+    "https://en.wikipedia.org/wiki/Haneda_Airport + Narita + Changi - airlines and destinations",
+    "airmilescalculator/prokerala/flightmapper route pages - block times (HND-JFK 775, HND-LHR 855, SIN-JFK 1110, SIN-LHR 855, NRT-LAX 600...)",
+    "https://en.wikipedia.org/wiki/Singapore_Airlines_Flights_23_and_24 - SIN-JFK/EWR ULR",
+    "https://www.tokyo-monorail.co.jp/english/haneda-tokyo-access/ - Monorail times",
+    "https://www.jreast.co.jp/en/multi/nex/ - Narita Express",
+    "https://www.keisei.co.jp - Skyliner 41 min to Ueno",
+    "https://www.changiairport.com/en/fly/departure-guide/checking-in.html - Changi check-in",
+    "https://www.ana.co.jp + jal.co.jp - domestic check-in guidance",
+    "https://www.narita-airport.jp/en/airportguide/inter-dep/ - NRT 3h international",
+    "https://www.nomadlawyer.org/qatar-airways-resumes-helsinki-tokyo-haneda-flights-2026 - HND-DOH July 2026"
+  ]
+}

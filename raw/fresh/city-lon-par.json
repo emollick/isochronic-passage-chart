@@ -1,0 +1,107 @@
+{
+  "origin_group": "london-paris",
+  "airports": [
+    {
+      "iata": "LHR",
+      "nonstops": ["ABV","ACC","ALA","AMS","AMM","ARN","ATH","ATL","AUH","AUS","BAH","BER","BHD","BLQ","BLR","BOM","BOS","BRU","BUD","BWI","CAI","CDG","CHQ","CLT","CPH","CPT","CVG","DAC","DEL","DEN","DFW","DOH","DUB","DUS","DXB","EZE","FCO","FLR","FRA","GCI","GIG","GIB","GLA","GOT","GRU","GVA","HAJ","HAM","HKG","HND","HYD","IAD","IAH","IBZ","ICN","INN","IST","JFK","JNB","JSY","KUL","LAS","LIN","LJU","LOS","LYS","MAA","MAD","MEL","MEX","MIA","MUC","MXP","MAN","MRU","MSY","MLE","NAS","NAP","NBO","NCE","NCL","NUE","OPO","ORD","ORK","OSL","OTP","PEK","PER","PHX","PHL","PIS","PMI","PRG","PSA","PVG","RDU","RHO","SCL","SEA","SFO","SIN","SKG","SNN","SOF","STL","SYD","TAO","TFU","TIA","TIV","TLV","TPE","TPA","VCE","VIE","VLC","WAW","ZRH","GYD","ALG","BCN","EDI","NOC","BGI","GND","KIN","POS","PUJ","CUN","SKB","TAB","UVF"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "DUB": 85, "AMS": 85, "CDG": 85, "FRA": 105, "MAD": 140, "FCO": 160, "ATH": 215, "IST": 215,
+        "CAI": 265, "JFK": 475, "BOS": 410, "MIA": 520, "LAX": 645, "IAD": 480, "GRU": 705, "GIG": 700,
+        "SCL": 875, "JNB": 665, "NBO": 535, "DXB": 420, "DEL": 510, "BOM": 555, "BLR": 600, "HKG": 760,
+        "SIN": 800, "KUL": 790, "HND": 830, "ICN": 755, "PVG": 660, "SYD": 1250, "PER": 1010
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from central London", "min": 55, "note": "45-70 typical"},
+        {"mode": "rail", "label": "Heathrow Express from Paddington", "min": 15, "note": "T5 21 min"},
+        {"mode": "rail", "label": "Elizabeth Line from Paddington", "min": 28}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "LHR-SYD = Qantas one-stop-same-flight-number context; treated as listed per Wikipedia table — verify. LHR-EZE status unconfirmed 2026 (excluded from block times). LHR-MEL resumes Jan 2027. LHR-MLE begins Dec 2026."
+    },
+    {
+      "iata": "LGW",
+      "nonstops": ["ABZ","ACC","ACE","ADD","AGA","AGP","AHO","ALC","AMS","ANU","AYT","BAH","BCN","BER","BFS","BHD","BIQ","BKK","BLQ","BOD","BOG","BOJ","BRE","BRN","BTS","BUD","CAG","CAN","CFU","CGN","CHQ","CLT","CMB","CMN","CPH","CPT","CTA","CUN","DBV","DLM","DUB","DUS","DXB","EDI","EIN","FAO","FNC","FRA","FUE","GCI","GIB","GLA","GND","GOT","GRZ","HEL","HER","HRG","IBZ","ICN","INV","IOM","ISB","JSY","KEF","KGS","KIN","KIV","KRK","KUL","LCA","LEI","LIS","LJU","LOS","LPA","LPL","MAD","MAH","MLA","MNL","MRS","MRU","MUC","MXP","NBE","NCE","NBO","NTE","OPO","OSL","OTP","PMI","PMO","PFO","POS","PRG","PUJ","PUY","RAB","RBA","REU","RHO","RIX","ROV","SAW","SCQ","SDR","SEA","SHJ","SID","SJJ","SKB","SKG","SOF","SPU","SSH","STR","SVQ","TAB","TAS","TFS","TGD","TLL","TLS","TLN","TNG","TNR","TRD","TRS","TRN","TUN","UVF","VCE","VIE","VLC","VRN","WAW","YOW","YUL","YVR","YYC","YYZ","ZAD","ZAG","ZRH","ZTH","JFK","MCO","BGI"],
+      "nonstops_unresolved": ["BJL Banjul", "FNA Freetown"],
+      "block_times_min": {
+        "AMS": 80, "FCO": 165, "MAD": 145, "ATH": 220, "DXB": 420, "NBO": 535, "JFK": 470, "MCO": 540,
+        "YYZ": 495, "CUN": 545, "BGI": 490, "BKK": 710, "SIN": 770, "PVG": 660, "CAN": 670, "ADD": 480,
+        "CMB": 605, "MRU": 700, "CPT": 700, "DOH": 420, "ICN": 755, "PEK": 660
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from central London", "min": 75},
+        {"mode": "rail", "label": "Gatwick Express from Victoria", "min": 30}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "LGW-KUL (AirAsia X) has BAH technical stop. LGW-SIN ~770-795 longest regular. CPT seasonal Norse."
+    },
+    {
+      "iata": "STN",
+      "nonstops": ["ACE","ADB","AGA","AGP","AHO","ALC","ALG","AMM","AOI","ATH","AYT","BCN","BDS","BER","BGY","BIA","BIQ","BLQ","BOD","BOJ","BRE","BRQ","BRU","BSL","BTS","BUD","BVE","BZG","CAG","CCF","CDG","CIA","CLJ","CMN","COK","CPH","CTA","DLM","DUB","DBV","EDI","EIN","ESB","EWR","FAO","FEZ","FKB","FNC","FUE","GDN","GLA","GOA","GOT","GNB","GRO","HAM","HEL","HHN","IBZ","IZM","KGS","KIV","KRK","KTW","KUN","KUO","LCJ","LDE","LEI","LIS","LNZ","LPA","LUX","MAD","MAH","MMX","MLA","MRS","MXP","MJV","NAP","NOC","NQY","NUE","OLB","OMR","ORK","OSL","OSR","OTP","PEG","PDV","PGF","PMF","PMO","PMI","PFO","PSR","PRG","PUY","RAB","RBA","RDZ","REG","REU","RHO","RIX","RJK","RMI","RZE","SAW","SCQ","SDR","SJJ","SKG","SNN","SOF","STR","SUF","SZZ","TAO","TGD","TIV","TLV","TLS","TNG","TOS","TPS","TRF","TRS","TRN","TUF","TUN","VCE","VIE","VLC","VNO","VST","WAW","WMI","WRO","ZAD","ZAG","ZAZ","ZTH","DXB"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "DUB": 90, "BCN": 130, "MAD": 140, "FCO": 160, "AMS": 80, "BER": 115, "IST": 220, "ATH": 220,
+        "DXB": 475, "TLV": 310, "AMM": 310, "CMN": 200
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from central London", "min": 95},
+        {"mode": "rail", "label": "Stansted Express from Liverpool Street", "min": 48}
+      ],
+      "checkin_dom_min": 90, "checkin_intl_min": 180,
+      "notes": "Ryanair-dominated European network; Emirates DXB only long-haul."
+    },
+    {
+      "iata": "CDG",
+      "nonstops": ["AAE","ABJ","ACE","AGA","AJA","ALA","ALG","AMM","AMS","ARN","ATH","ATL","AUH","BAH","BCN","BEG","BER","BEY","BGO","BHX","BIO","BKK","BKO","BLL","BLQ","BLR","BOM","BOS","BOD","BOG","BRE","BRU","BUD","BZV","CAI","CAN","CFE","CGN","CHQ","CLT","CMN","COO","CPH","CPT","CTU","CUN","CVG","DEN","DEL","DFW","DJE","DKR","DSS","DTW","DUB","DUS","DXB","EDI","EVN","FAO","FDF","FEZ","FIH","FLR","FOR","FUE","GIB","GLA","GOT","GRU","GVA","HAJ","HAM","HAV","HEL","HER","HKG","HKT","HND","HRG","IAD","IBZ","ICN","IST","JFK","JIB","JMK","JNB","JTR","KEF","KIX","KRK","LAX","LCA","LFW","LGW","LHR","LIM","LIS","LJU","LOS","LPA","LUX","LXR","LYS","MAD","MAH","MAN","MEX","MIA","MIR","MNL","MRS","MRU","MSP","MTY","MUC","MXP","NAP","NCE","NCL","NDJ","NIM","NKG","NTE","NUE","OPO","ORD","ORN","OTP","OUA","PAP","PEK","PHL","PHX","PMI","PMO","PNR","PRG","PTY","PTP","PUJ","PVG","RAI","RAK","RBA","RDU","RHO","RIX","RUN","SAW","SCL","SEA","SFO","SGN","SIN","SJO","SKG","SLC","SNN","SOF","SPU","SSH","SSA","STN","STR","SXM","TBS","TFS","TGD","TIA","TLL","TLS","TLV","TNR","TRN","TUN","VCE","VIE","VLC","VNO","WAW","YUL","YOW","YQB","YVR","YYZ","ZAG","ZNZ","ZRH","ZTH","PPT","PER","NRT"],
+      "nonstops_unresolved": ["Conakry CKY", "Douala DLA", "Yaounde YAO", "Libreville LBV", "Malabo SSG", "Cotonou COO", "Bamako BKO", "Niamey NIM", "NDjamena NDJ", "Kilimanjaro JRO"],
+      "block_times_min": {
+        "LHR": 85, "AMS": 75, "BCN": 110, "MAD": 140, "FCO": 155, "ATH": 210, "IST": 215, "JFK": 510,
+        "LAX": 665, "SFO": 660, "MIA": 520, "ATL": 545, "BOS": 480, "YUL": 480, "YYZ": 490, "GRU": 710,
+        "SCL": 855, "BOG": 640, "LIM": 665, "DXB": 420, "DOH": 400, "TLV": 280, "BEY": 280, "DEL": 520,
+        "BOM": 550, "BLR": 570, "HKG": 745, "SIN": 760, "HND": 815, "ICN": 760, "PVG": 680, "BKK": 640,
+        "KIX": 740, "SGN": 680, "MNL": 740, "HKT": 695, "JNB": 705, "NBO": 510, "ABJ": 380, "DSS": 345,
+        "LOS": 415, "CMN": 185, "RAK": 210, "RUN": 665, "MRU": 700, "PER": 1020
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from central Paris", "min": 45, "note": "flat fare; 35-60 typical"},
+        {"mode": "rail", "label": "RER B to Gare du Nord", "min": 34}
+      ],
+      "checkin_dom_min": 90, "checkin_intl_min": 180,
+      "notes": "CDG-PPT via LAX technical stop (block ~1285 incl. ground; excluded from block list). Air France Tokyo = HND. Dakar = DSS."
+    },
+    {
+      "iata": "ORY",
+      "nonstops": ["ABJ","ACE","ADB","AGP","AHO","AJA","ALC","ALG","AMS","ATH","AYT","AZS","BCN","BEY","BER","BIA","BIQ","BJV","BKO","BOJ","BVE","CAI","CAG","CLY","CMN","CPH","CUN","DJE","DUB","DZA","ERH","ESU","FAO","FDF","FEZ","FLR","FSC","FUE","GOA","HER","HRG","IBZ","IST","IZM","JED","JMK","JTR","KGS","KIV","KRK","LCA","LDE","LIS","LPA","LXR","MAD","MAH","MIR","MLA","MPL","MRS","MRU","MUC","NAP","NCE","NTE","OLB","OPO","ORN","OUD","OVD","PAP","PFO","PGF","PMI","PMO","PTP","PUJ","PRG","RAI","RAK","RBA","RHO","RUN","SAW","SCQ","SDR","SDQ","SID","SJJ","SKG","SKP","SOF","SPU","SSH","SXM","TBS","TFS","TGD","TIA","TIV","TLL","TLN","TLS","TLV","TNG","TOS","TRN","TUN","UVF","VCE","VIE","VLC","VNO","VRN","WAW","WRO","ZAD","EWR","SFO","LAX","MCO","MIA","YUL","PPT"],
+      "nonstops_unresolved": ["Cayenne CAY", "Pau PUF", "Castres DCM", "Brive BVE", "Le Puy LPY", "Aurillac AUR", "Dakhla VIL"],
+      "block_times_min": {
+        "MAD": 130, "LIS": 145, "BCN": 115, "NCE": 75, "AMS": 80, "TLS": 60, "MRS": 65, "FCO": 155,
+        "BER": 115, "ATH": 210, "IST": 215, "TLV": 285, "SFO": 680, "MIA": 540, "EWR": 490, "LAX": 680,
+        "YUL": 490, "MRU": 700, "RUN": 665, "ABJ": 380, "FDF": 495, "PTP": 495, "CMN": 185, "RAK": 210,
+        "ALG": 155, "TUN": 170, "CAI": 275
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from central Paris", "min": 30, "note": "flat fare; 25-55"},
+        {"mode": "rail", "label": "Metro Line 14 direct to Orly", "min": 25}
+      ],
+      "checkin_dom_min": 90, "checkin_intl_min": 180,
+      "notes": "ORY-PPT no true nonstop (French Bee via SFO) — excluded from block list. Transavia largest European network from ORY. Metro 14 extension opened 2024."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Heathrow_Airport - airlines and destinations",
+    "https://en.wikipedia.org/wiki/Gatwick_Airport - airlines and destinations",
+    "https://en.wikipedia.org/wiki/London_Stansted_Airport - airlines and destinations",
+    "https://en.wikipedia.org/wiki/Charles_de_Gaulle_Airport - airlines and destinations",
+    "https://en.wikipedia.org/wiki/Orly_Airport - airlines and destinations",
+    "https://www.heathrowexpress.com/the-route/journey-time - 15 min Paddington",
+    "https://www.heathrow.com/transport-and-directions/by-rail-or-train/elizabeth-line - 28 min",
+    "https://www.gatwickexpress.com - 30 min Victoria",
+    "https://www.stanstedexpress.com - 48 min Liverpool Street",
+    "https://www.parisaeroport.fr - RER B 34 min; Orlyval; Metro 14",
+    "airmilescalculator/flightsfrom/directflights route pages - block times (LHR-JFK 475, LHR-SIN 800, LHR-PER 1010, CDG-JFK 510, CDG-SIN 760, CDG-HND 815...)",
+    "https://us.airtahitinui.com/flight/cdg-ppt - CDG-PPT via LAX 21h25 total",
+    "https://www.heathrow.com/departures/checking-in - 2h dom / 3h intl",
+    "https://easycdg.com/passenger-information/check-in-procedure-deadlines-cdg-airport/ - 3h intl",
+    "https://aviationa2z.com/index.php/2026/02/10/airasia-x-to-restart-flights-to-london-via-bahrain/ - LGW-KUL via BAH Aug 2026"
+  ]
+}

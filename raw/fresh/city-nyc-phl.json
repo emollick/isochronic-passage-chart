@@ -1,0 +1,89 @@
+{
+  "origin_group": "new-york-philadelphia",
+  "airports": [
+    {
+      "iata": "JFK",
+      "nonstops": ["LAX","SFO","BOS","MCO","MIA","ATL","LAS","ORD","RDU","FLL","SEA","CLT","PHX","BNA","DCA","SAN","AUS","TPA","CLE","DFW","PIT","IND","JAX","PBI","BUF","ROC","PWM","RIC","ORF","CVG","SLC","CHS","DTW","SAV","SYR","CMH","DEN","MSP","SJC","MSY","HNL","BTV","IAD","STL","MEM","MCI","BDL","PVD","BUR","ONT","SMF","SNA","YYZ","YVR","YYC","YYJ","MEX","CUN","MTY","SJD","SJU","STI","SDQ","PUJ","PTY","CCS","GUA","SAL","SXM","POS","KIN","MBJ","NAS","BDA","BGI","AUA","UVF","GND","ANU","PLS","STT","BQN","GEO","GRU","BOG","MDE","GYE","LIM","SCL","EZE","LHR","CDG","FCO","DUB","FRA","MAD","AMS","BCN","ATH","MXP","ZRH","KEF","IST","TLV","WAW","LIS","DUS","BER","MUC","OSL","PRG","ARN","VIE","BRU","HEL","BEG","CPH","CAI","ACC","NBO","DXB","DOH","AUH","HND","ICN","HKG","SIN","BOM","DEL","PEK","TPE","PVG","CAN","FOC"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "BOS": 95, "DCA": 90, "ORD": 168, "MIA": 185, "LAX": 375, "SFO": 385, "SJU": 225, "LHR": 435,
+        "CDG": 455, "FCO": 525, "DUB": 420, "MAD": 460, "IST": 590, "TLV": 680, "CAI": 625, "ACC": 610,
+        "NBO": 835, "DXB": 790, "DOH": 740, "AUH": 760, "GRU": 580, "BOG": 355, "EZE": 645, "SCL": 635,
+        "HND": 870, "HKG": 965, "SIN": 1155, "DEL": 900, "BOM": 895, "PEK": 1005, "TPE": 960, "KEF": 340
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Midtown Manhattan", "min": 60, "note": "45-90 range; Van Wyck congestion common"},
+        {"mode": "rail", "label": "AirTrain JFK + LIRR from Penn Station", "min": 50},
+        {"mode": "transit", "label": "AirTrain + subway (A train)", "min": 75}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "~200 nonstop destinations. No JFK-NRT (Tokyo via HND only). No JFK-JNB (EWR covers). TLV by El Al/Arkia (AA suspended to Jan 2027). Spirit ceased ops May 2026."
+    },
+    {
+      "iata": "EWR",
+      "nonstops": ["ORD","ATL","MCO","LAX","SFO","BOS","DFW","IAH","DEN","DTW","CLT","MIA","FLL","DCA","MSP","RDU","SEA","PBI","LAS","TPA","PHX","CVG","PIT","IND","CMH","CLE","BNA","AUS","SAN","IAD","BTV","PWM","SLC","PDX","RSW","GRR","ROC","SDF","BUF","AVL","MEM","MSY","GSO","MKE","STL","SRQ","CHS","SNA","GSP","MCI","SAT","SMF","ILM","EYW","YYZ","YUL","YOW","YYC","YHZ","CUN","MEX","GDL","PVR","SJD","BJX","MID","MZT","QRO","ZIH","SJU","SDQ","STI","PUJ","AUA","NAS","PTY","SJO","SAL","MBJ","SXM","BZE","CUR","GUA","BQN","STT","BON","SKB","UVF","STX","BOG","GRU","LIM","LHR","CDG","DUB","FRA","FCO","ZRH","TLV","MXP","NCE","KEF","LIS","OPO","MAD","MUC","VCE","ATH","IST","BCN","EDI","GVA","SCQ","WAW","BRI","DBV","SPU","FNC","BRU","AMS","CPH","ORY","CAI","JNB","CPT","DEL","BOM","SIN","NRT","HND","ICN"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "BOS": 90, "ORD": 160, "ATL": 165, "MIA": 175, "LAX": 370, "SFO": 380, "LHR": 420, "CDG": 445,
+        "DUB": 415, "FRA": 440, "ZRH": 460, "IST": 590, "CAI": 620, "JNB": 905, "CPT": 895, "DEL": 810,
+        "BOM": 915, "SIN": 1150, "NRT": 840, "ICN": 935, "BOG": 360, "GRU": 595, "LIM": 520, "KEF": 345
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Midtown Manhattan", "min": 55, "note": "45-75 typical; rush to 90"},
+        {"mode": "rail", "label": "AirTrain Newark + NJ Transit from Penn Station", "min": 40}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "United hub, ~189 destinations. Sole US-carrier EWR-SIN, EWR-JNB; EWR-CPT year-round. DEL 810 / ICN 935 estimated mid-range."
+    },
+    {
+      "iata": "LGA",
+      "nonstops": ["ORD","BOS","ATL","DFW","MIA","CLT","DCA","DEN","BNA","MCO","RDU","IAH","FLL","STL","PIT","IND","DTW","CMH","RIC","CLE","PBI","BUF","MDW","CHS","TPA","GSO","ILM","ORF","GSP","MCI","PWM","CVG","MSP","BGR","MEM","DAL","JAX","IAD","MSY","MKE","CAE","GRR","OMA","SDF","XNA","HOU","SAV","AVL","ACK","MSN","BHM","CHO","TYS","TUL","OKC","ROC","SYR","MVY","ROA","BTV","CHA","ALB","DSM","RSW","LIT","LEX","HSV","MYR","TVC","PNS","HHH","SRQ","ORH","HYA","ECP","VPS","FCA","BZN","YYZ","YUL","YTZ","YHZ","YYC","NAS","AUA","BDA"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "DCA": 80, "BOS": 80, "BUF": 85, "CLT": 130, "ORD": 150, "ATL": 155, "DFW": 215, "MIA": 205,
+        "MCO": 190, "DEN": 280, "IAH": 265, "MSP": 265, "YYZ": 90, "YUL": 95, "NAS": 195
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Midtown Manhattan", "min": 35, "note": "25-50 typical"},
+        {"mode": "transit", "label": "Q70 LaGuardia Link + subway", "min": 55}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 120,
+      "notes": "~90 destinations, domestic + Canada + seasonal Caribbean; perimeter rule. No transatlantic/transpacific."
+    },
+    {
+      "iata": "PHL",
+      "nonstops": ["ATL","ORD","BOS","MCO","DFW","DEN","FLL","MIA","CLT","DTW","BNA","RDU","LAX","SFO","MSP","PHX","TPA","IAH","IND","SEA","ORF","CMH","JAX","PIT","MDT","CLE","STL","LAS","BDL","RIC","CVG","MDW","BUF","MYR","PBI","ROC","MHT","BGR","ILM","SYR","PWM","GSP","IAD","AUS","BTV","RSW","MSY","TYS","SAV","CHS","MKE","PVD","SAN","SCE","MCI","MSN","AVL","PDX","SDF","MEM","SLC","GRR","DSM","GSO","DCA","XNA","OMA","BHM","CAE","ROA","LEX","SRQ","TVC","DAL","ECP","VPS","HHH","ACK","MVY","HYA","PGD","PIE","PNS","YYZ","YUL","YOW","YHZ","CUN","MEX","SDQ","SJU","STI","AUA","NAS","MBJ","SXM","STT","UVF","BGI","PLS","PUJ","BDA","LHR","CDG","DUB","FRA","FCO","MAD","BCN","AMS","ZRH","ATH","MXP","LIS","VCE","CPH","EDI","NCE","NAP","PRG","BUD","DOH"],
+      "nonstops_unresolved": [],
+      "block_times_min": {
+        "ATL": 140, "ORD": 150, "BOS": 90, "DCA": 75, "MIA": 182, "LAX": 373, "SFO": 385, "MCO": 165,
+        "DEN": 280, "LHR": 425, "CDG": 445, "DUB": 415, "FRA": 450, "FCO": 530, "MAD": 465, "BCN": 480,
+        "AMS": 445, "ZRH": 460, "ATH": 600, "MXP": 490, "NCE": 490, "NAP": 520, "CPH": 490, "EDI": 430,
+        "PRG": 480, "BUD": 490, "DOH": 760, "CUN": 265, "MEX": 340, "SJU": 225
+      },
+      "access": [
+        {"mode": "car", "label": "Taxi from Center City (City Hall)", "min": 22, "note": "flat rate; 15-35 range"},
+        {"mode": "rail", "label": "SEPTA Airport Line from Suburban/Jefferson", "min": 27}
+      ],
+      "checkin_dom_min": 120, "checkin_intl_min": 180,
+      "notes": "AA's 2nd-largest hub; summer 2026: 20 daily transatlantic to 19 destinations. New 2026: BUD (only US nonstop), PRG seasonal, MXP, EDI. DOH by Qatar Airways. PHL-DOH 760 estimated."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/John_F._Kennedy_International_Airport - JFK airlines and destinations",
+    "https://en.wikipedia.org/wiki/Newark_Liberty_International_Airport - EWR airlines and destinations",
+    "https://en.wikipedia.org/wiki/LaGuardia_Airport - LGA airlines and destinations",
+    "https://en.wikipedia.org/wiki/Philadelphia_International_Airport - PHL airlines and destinations",
+    "https://www.flightconnections.com/flights-from-new-york-city-jfk - JFK nonstops",
+    "https://www.flightconnections.com/flights-from-newark-ewr - EWR nonstops",
+    "https://www.flightconnections.com/flights-from-philadelphia-phl - PHL nonstops",
+    "flightconnections.com route pages - block times (JFK-LHR 435, JFK-SIN 1155, JFK-HND 870, JFK-GRU 580, JFK-DEL 900, EWR-SIN 1150, EWR-JNB 905, PHL-LHR 425...)",
+    "https://www.jfkairport.com/transportation/public-transport - AirTrain JFK",
+    "https://www.newarkairport.com/to-from-airport/air-train - AirTrain Newark",
+    "https://www.phl.org/getting-around/public-transportation - SEPTA Airport Line",
+    "https://www.tsa.gov/travel/frequently-asked-questions - TSA arrival guidance",
+    "https://www.phl.org/about/news/AA-Budapest-Prague-2026 - PHL BUD/PRG 2026",
+    "https://thepointsguy.com/news/united-airlines-newark-cape-town-year-round/ - EWR-CPT",
+    "https://www.paddleyourownkanoo.com/2026/05/17/american-airlines-to-extend-tel-aviv-suspension - AA TLV to Jan 2027",
+    "Delta/United/American route announcements 2025-2026 (Delta JFK-ACC, seasonal JFK-LOS Dec 2025-Jan 2026)"
+  ]
+}

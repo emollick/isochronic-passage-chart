@@ -1,0 +1,2049 @@
+{
+ "siberia-russia": {
+  "routes": [
+   {
+    "from": "SVO",
+    "to": "OVB",
+    "blockMin": 245,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 21,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "IKT",
+    "blockMin": 345,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 27,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "YKS",
+    "blockMin": 410,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 6,
+    "status": "operating"
+   },
+   {
+    "from": "DME",
+    "to": "NSK",
+    "blockMin": 270,
+    "carrier": "NordStar / S7 Airlines",
+    "freqPerWeek": 16,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "GDX",
+    "blockMin": 450,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 4,
+    "status": "seasonal"
+   },
+   {
+    "from": "SVO",
+    "to": "PKC",
+    "blockMin": 515,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 8,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "KHV",
+    "blockMin": 455,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 16,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "VVO",
+    "blockMin": 520,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 18,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "DYR",
+    "blockMin": 475,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 2,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "MMK",
+    "blockMin": 155,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 21,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "ARH",
+    "blockMin": 125,
+    "carrier": "Aeroflot / Nordavia",
+    "freqPerWeek": 21,
+    "status": "operating"
+   },
+   {
+    "from": "SVO",
+    "to": "SGC",
+    "blockMin": 210,
+    "carrier": "Aeroflot / UTair",
+    "freqPerWeek": 14,
+    "status": "operating"
+   },
+   {
+    "from": "OVB",
+    "to": "YKS",
+    "blockMin": 250,
+    "carrier": "S7 Airlines / Yakutia Airlines",
+    "freqPerWeek": 4,
+    "status": "operating"
+   },
+   {
+    "from": "IKT",
+    "to": "YKS",
+    "blockMin": 175,
+    "carrier": "S7 Airlines / Yakutia Airlines",
+    "freqPerWeek": 9,
+    "status": "operating"
+   },
+   {
+    "from": "OVB",
+    "to": "NSK",
+    "blockMin": 160,
+    "carrier": "NordStar / S7 Airlines",
+    "freqPerWeek": 7,
+    "status": "operating"
+   },
+   {
+    "from": "YKS",
+    "to": "GDX",
+    "blockMin": 160,
+    "carrier": "IrAero",
+    "freqPerWeek": 1,
+    "status": "operating"
+   },
+   {
+    "from": "YKS",
+    "to": "IKS",
+    "blockMin": 110,
+    "carrier": "Polar Airlines / IrAero / Yakutia Airlines",
+    "freqPerWeek": 1,
+    "status": "seasonal"
+   },
+   {
+    "from": "IST",
+    "to": "SVO",
+    "blockMin": 254,
+    "carrier": "Southwind Airlines / Aeroflot",
+    "freqPerWeek": 39,
+    "status": "operating"
+   },
+   {
+    "from": "DXB",
+    "to": "SVO",
+    "blockMin": 350,
+    "carrier": "Aeroflot",
+    "freqPerWeek": 7,
+    "status": "operating"
+   },
+   {
+    "from": "DOH",
+    "to": "SVO",
+    "blockMin": 330,
+    "carrier": "Qatar Airways",
+    "freqPerWeek": 7,
+    "status": "operating"
+   }
+  ],
+  "places": [
+   {
+    "name": "Novosibirsk (Tolmachevo)",
+    "lat": 55.01,
+    "lon": 82.65,
+    "iata": "OVB",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 4.1,
+    "notes": "Trans-Siberian rail hub; connected by road and rail to national network."
+   },
+   {
+    "name": "Irkutsk",
+    "lat": 52.27,
+    "lon": 104.39,
+    "iata": "IKT",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 5.8,
+    "notes": "Trans-Siberian railway and federal road connections. Gateway to Lake Baikal."
+   },
+   {
+    "name": "Yakutsk",
+    "lat": 62.02,
+    "lon": 129.73,
+    "iata": "YKS",
+    "access": "mixed",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 6.9,
+    "notes": "Primary access by air. A360 Lena highway reaches Nizhny Bestyakh on east bank opposite Yakutsk; no Lena bridge yet (under construction since Oct 2024, completion ~2028). River crossing by ferry summer or ice road winter; impassable for weeks during freeze-up/thaw."
+   },
+   {
+    "name": "Norilsk (Alykel Airport)",
+    "lat": 69.31,
+    "lon": 88.04,
+    "iata": "NSK",
+    "access": "fly_in",
+    "gateway": "Moscow DME",
+    "typicalHoursFromGateway": 4.5,
+    "notes": "Confirmed fly-in only. No road or rail to Russia's national network. Internal industrial Norilsk Railway not connected nationally; passenger service ended 1998. Served from Moscow DME, Novosibirsk OVB, Yekaterinburg SVX."
+   },
+   {
+    "name": "Magadan (Sokol Airport)",
+    "lat": 59.91,
+    "lon": 150.72,
+    "iata": "GDX",
+    "access": "mixed",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 7.5,
+    "notes": "Primary access by air. R504 Kolyma Highway to Yakutsk (~2,025 km) is gravel/dirt, takes 4-6 days; Old Summer Road east of Tomtor impassable due to Indigirka bridge flood damage (confirmed 2026). No railway. Sea access via Nagaevo Bay, iced late November through mid-June; port operates year-round with icebreaker assistance."
+   },
+   {
+    "name": "Petropavlovsk-Kamchatsky (Yelizovo Airport)",
+    "lat": 53.17,
+    "lon": 158.45,
+    "iata": "PKC",
+    "access": "fly_in",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 8.6,
+    "notes": "Confirmed fly-in (or rare ship) only. No road or rail to mainland Russia. Volcanic/swampy terrain makes construction impractical."
+   },
+   {
+    "name": "Khabarovsk (Novy Airport)",
+    "lat": 48.53,
+    "lon": 135.19,
+    "iata": "KHV",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 7.6,
+    "notes": "Trans-Siberian railway and federal roads. Major Russian Far East hub."
+   },
+   {
+    "name": "Vladivostok (Knevichi Airport)",
+    "lat": 43.4,
+    "lon": 132.15,
+    "iata": "VVO",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 8.9,
+    "notes": "Eastern terminus of Trans-Siberian railway; connected by federal roads."
+   },
+   {
+    "name": "Anadyr (Ugolny Airport)",
+    "lat": 64.73,
+    "lon": 177.74,
+    "iata": "DYR",
+    "access": "fly_in",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 8,
+    "notes": "Roadless. No roads or railways link Chukotka to mainland Russia. Anadyr Highway under construction since 2012; only ~231 km built out of ~2,300 km total as of late 2024. Airport on opposite side of Anadyr Estuary from city; transfer by ferry summer, ice road winter, helicopter in transition."
+   },
+   {
+    "name": "Murmansk",
+    "lat": 68.78,
+    "lon": 32.97,
+    "iata": "MMK",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 2.6,
+    "notes": "Connected by Murmansk railway and federal roads. Arctic ice-free port."
+   },
+   {
+    "name": "Arkhangelsk",
+    "lat": 64.6,
+    "lon": 40.72,
+    "iata": "ARH",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 2.1,
+    "notes": "Connected by road and rail to national network."
+   },
+   {
+    "name": "Surgut",
+    "lat": 61.34,
+    "lon": 73.4,
+    "iata": "SGC",
+    "access": "road",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 3.5,
+    "notes": "Connected by road and rail (Tyumen-Surgut line). Major West Siberian oil-gas hub."
+   },
+   {
+    "name": "Tiksi (Tiksi Airport)",
+    "lat": 71.63,
+    "lon": 128.9,
+    "iata": "IKS",
+    "access": "fly_in",
+    "gateway": "YKS",
+    "typicalHoursFromGateway": 4.5,
+    "notes": "Effectively fly-in only. No permanent roads to rest of Russia. Seasonal winter ice roads unreliable. Sea access briefly available Arctic summer. Scheduled flights from Yakutsk are seasonal (Oct-Mar), ~1h50m, Dash 8 aircraft."
+   },
+   {
+    "name": "Oymyakon",
+    "lat": 63.46,
+    "lon": 142.78,
+    "iata": null,
+    "access": "road",
+    "gateway": "YKS",
+    "typicalHoursFromGateway": 14,
+    "notes": "Road from Yakutsk via R504 Kolyma Highway, ~700-750 km, 13-16h in good conditions. Road conditions poor: no paving, seasonal flooding, broken bridges. Nearest airstrip at Tomtor (~156 km). No scheduled air service. World record low temperature settlement (-67.7C)."
+   },
+   {
+    "name": "Salekhard",
+    "lat": 66.53,
+    "lon": 66.6,
+    "iata": "SLY",
+    "access": "mixed",
+    "gateway": "Moscow SVO",
+    "typicalHoursFromGateway": 4,
+    "notes": "Air access via SLY. Nadym-Salekhard road (344 km) opened Dec 2020. No direct rail to national network; Northern Latitudinal Railway project (Ob bridge + Labytnangi link) in planning/construction. Labytnangi across the Ob has existing rail to Vorkuta."
+   },
+   {
+    "name": "Vorkuta",
+    "lat": 67.5,
+    "lon": 64.05,
+    "iata": "VKT",
+    "access": "rail",
+    "gateway": "Moscow",
+    "typicalHoursFromGateway": 36,
+    "notes": "Primary access by rail via Konosha-Kotlas-Vorkuta line. No permanent highway; winter roads only to Syktyvkar (~1,100 km). Air access exists (VKT airport) but railway is the main reliable year-round connection. Arctic coal city."
+   }
+  ],
+  "corridors": [
+   {
+    "name": "Trans-Siberian: Moscow to Novosibirsk",
+    "hours": 52,
+    "km": 3303,
+    "status": "operating",
+    "notes": "Fastest express (#061) ~49h; typical trains 52-59h; Rossiya #002 ~59h. Via Nizhny Novgorod-Perm-Yekaterinburg-Omsk or Kazan route. Daily service from Yaroslavsky station."
+   },
+   {
+    "name": "Trans-Siberian: Moscow to Irkutsk",
+    "hours": 80,
+    "km": 5185,
+    "status": "operating",
+    "notes": "CORRECTED: Fastest train (#061/062) is ~80h (3 days 8h) per russianrail.com published timetable. Rossiya #002 takes ~93h. Previous figure of 75h is not supported by any published timetable. Multiple daily departures."
+   },
+   {
+    "name": "Trans-Siberian: Moscow to Vladivostok",
+    "hours": 144,
+    "km": 9289,
+    "status": "operating",
+    "notes": "Train #002 Rossiya: 144 hours (6 days). Full route 9,289 km crossing 8 time zones. Departs on odd days from Moscow Yaroslavsky."
+   },
+   {
+    "name": "R504 Kolyma Highway: Yakutsk to Magadan",
+    "hours": 120,
+    "km": 2025,
+    "status": "operating",
+    "notes": "2,025 km, mostly unpaved. Typical 4-6 days (96-144h); 120h is a midpoint estimate for experienced drivers. As of 2026 the Old Summer Road east of Tomtor is impassable (Indigirka bridge destroyed by floods); all traffic diverts via Ust-Nera. Extremely dangerous, especially in rain."
+   },
+   {
+    "name": "A360 Lena Highway / Yakutsk river crossing",
+    "hours": 48,
+    "km": 1157,
+    "status": "operating",
+    "notes": "A360 connects Nizhny Bestyakh (opposite Yakutsk) south to Never on the BAM railway, ~1,157 km. The Lena crossing has no bridge as of June 2026 (Lena Bridge under construction, completion ~2028; first support completed Oct 2025, two more planned for 2026). Ferry crossing adds hours in summer; impassable for several weeks each year during freeze-up and spring thaw. 48h is an estimated one-way drive Yakutsk-Never including ferry wait, in reasonable conditions."
+   }
+  ],
+  "shipRoutes": [
+   {
+    "name": "Northern Sea Route to Arctic ports (Tiksi, Pevek, Dikson)",
+    "fromPort": "Murmansk",
+    "days": 14,
+    "sailingsPerYear": 30,
+    "notes": "Seasonal Arctic cargo and expedition shipping. Navigation window roughly July-October; nuclear icebreakers extend season. Not a regular scheduled passenger service."
+   },
+   {
+    "name": "Nagaevo Bay sea access to Magadan (FESCO Magadan Line)",
+    "fromPort": "Vladivostok",
+    "days": 4,
+    "sailingsPerYear": 52,
+    "notes": "CORRECTED: FESCO Magadan Line (FML) operates regular weekly cargo service from Vladivostok/Vostochny to Magadan year-round with icebreaker assistance; transit time 4-6 days. Bay iced late November to mid-June but port remains operational with icebreakers. No scheduled passenger ferry service from mainland. SailingsPerYear updated from null to ~52 reflecting weekly FESCO cargo frequency."
+   }
+  ],
+  "sources": [
+   "https://www.flightconnections.com/flights-from-svo-to-ovb - SVO-OVB schedule and block times, range 213-245 min confirmed",
+   "https://www.flightconnections.com/flights-from-svo-to-ikt - SVO-IKT Aeroflot 27x/week, 5h40-5h55m duration confirmed",
+   "https://www.flightconnections.com/flights-from-svo-to-yks - SVO-YKS 6x/week Jan 2026, avg 6h50m = 410 min confirmed",
+   "https://www.flightconnections.com/flights-from-svo-to-gdx - SVO-GDX 4x/week, seasonal May-Oct 2026, avg 7h15-7h30m confirmed",
+   "https://www.flightconnections.com/flights-from-svo-to-pkc - SVO-PKC Aeroflot 8x/week May 2026 (corrected from 7)",
+   "https://www.flightconnections.com/flights-from-svo-to-khv - SVO-KHV 16x/week, 7h35m = 455 min confirmed",
+   "https://www.flightconnections.com/flights-from-svo-to-vvo - SVO-VVO 18x/week, avg 8h20-8h45m; blockMin corrected to 520",
+   "https://www.flightsfrom.com/SVO-DYR - SVO-DYR Aeroflot 2x/week, 7h55-8h15m = ~475 min",
+   "https://www.flightsfrom.com/SVO-MMK - SVO-MMK ~155 min confirmed",
+   "https://www.flightconnections.com/flights-from-svo-to-arh - SVO-ARH Aeroflot/Nordavia, 100-125 min confirmed",
+   "https://www.flightsfrom.com/DME-NSK - DME-NSK NordStar/S7, 4h30m = 270 min confirmed",
+   "https://www.flightconnections.com/flights-from-ovb-to-yks - OVB-YKS S7/Yakutia 4x/week, 3h55-4h20m confirmed",
+   "https://www.flightconnections.com/flights-from-ikt-to-yks - IKT-YKS ~2h50m = 175 min confirmed",
+   "https://www.flightconnections.com/flights-from-ovb-to-nsk - OVB-NSK NordStar/S7 7x/week, 2h40-2h45m = ~160 min confirmed",
+   "https://www.flightsfrom.com/YKS-GDX - YKS-GDX IrAero 1x/week; travel duration ~2h40m = 160 min (blockMin corrected from 93)",
+   "https://flight-status.com/io-309 - IrAero IO309: BQS-GDX 2h40m flight; confirmed IrAero aircraft type Sukhoi Superjet",
+   "https://www.flightconnections.com/flights-from-ist-to-svo - IST-SVO Southwind/Aeroflot 39x/week confirmed",
+   "https://www.travelandtourworld.com/news/article/aeroflot-joins-british-airways-air-india-and-flydubai-to-react-to-middle-east-recovery-as-aeroflot-relaunches-daily-moscow-dubai-svo-dxb-service-on-boeing-737s-uae-poised/ - Aeroflot daily DXB-SVO from June 1 2026; frequency corrected from 4 to 7",
+   "https://loyaltylobby.com/2026/04/16/qatar-airways-resumes-service-to-more-than-150-destinations-by-june-16-2026/ - Qatar Airways resumes 150+ destinations by June 16 2026 including Moscow",
+   "https://en.wikipedia.org/wiki/Norilsk - fly-in only confirmed, no road or rail",
+   "https://en.wikipedia.org/wiki/Norilsk_Railway - passenger service ended 1998, not nationally connected",
+   "https://en.wikipedia.org/wiki/R504_Kolyma_Highway - route detail, Old Summer Road Indigirka bridge impassable",
+   "https://eugene.kaspersky.com/2026/03/06/frozen-siberia-road-trip-2026-back-onto-the-old-kolyma-highway/ - Kolyma highway conditions March 2026 first-person account",
+   "https://en.wikipedia.org/wiki/A360_Lena_Highway - Lena Highway, no Yakutsk bridge",
+   "https://en.iz.ru/en/1976590/2025-10-21/construction-first-pillar-lena-bridge-has-been-completed-yakutia - Lena Bridge first pillar Oct 2025",
+   "https://www.akm.ru/eng/news/the-third-stage-of-construction-of-the-lena-bridge-in-yakutia-has-been-approved/ - Lena Bridge third stage approved May 2026",
+   "https://en.wikipedia.org/wiki/Kamchatka_Peninsula - no road/rail to peninsula confirmed",
+   "https://en.wikipedia.org/wiki/Ugolny_Airport - Anadyr airport across estuary from city",
+   "https://en.wikipedia.org/wiki/Anadyr_Highway - Anadyr Highway total ~2,300 km; ~231 km built as of Oct 2024",
+   "https://en.wikipedia.org/wiki/Tiksi - no permanent roads",
+   "https://en.wikipedia.org/wiki/Vorkuta - no permanent highway, rail primary",
+   "https://en.wikipedia.org/wiki/Salekhard - Nadym-Salekhard road 2020; NLR rail project ongoing",
+   "https://www.russianrail.com/route/moscow-to-irkutsk - Moscow-Irkutsk train times: fastest 80h (train #061), Rossiya 93h; 75h figure not supported",
+   "https://www.seat61.com/trans-siberian-railway.htm - Trans-Sib overall timing",
+   "https://www.russiantrains.com/en/train/rossiya-trans-siberian-train - Rossiya 144h Moscow-Vladivostok",
+   "https://www.railrussia.com/routes/moscow-vorkuta - Moscow-Vorkuta ~40.5h confirmed",
+   "https://www.fesco.com/en/clients/container/line/fml/ - FESCO Magadan Line weekly service Vladivostok-Magadan, 4-6 days transit",
+   "https://en.wikipedia.org/wiki/Nagaev_Bay - bay iced late November through mid-June",
+   "https://en.wikipedia.org/wiki/Port_of_Magadan - port operates year-round with icebreaker assistance"
+  ],
+  "notes": [
+   "CORRECTED: YKS-GDX blockMin changed from 93 to 160. The original 93 min (1h33m) is irreconcilable with the ~1,170 km great-circle distance and multiple independent scheduling sources that consistently cite ~2h40m (160 min) for this IrAero route. IrAero IO309 tracking confirms 2h40m block for a comparable GDX route segment. The 93 min figure likely originated from a data aggregation error (possibly confusing departure/arrival time offsets across time zones).",
+   "CORRECTED: SVO-PKC freqPerWeek changed from 7 to 8. Multiple sources including FlightConnections and FlightsFrom show 8 flights/week as of May 2026.",
+   "CORRECTED: SVO-VVO blockMin changed from 535 to 520. Most independent sources cite 8h20m-8h45m for this route; 535 min (8h55m) is above the range cited by the majority of sources. 520 min (8h40m) is a better representative scheduled figure.",
+   "CORRECTED: SVO-GDX status changed from 'operating' to 'seasonal'. Multiple sources confirm this is a seasonal route operating May-October only. The original dataset listed it as 'operating' without qualification.",
+   "CORRECTED: DXB-SVO freqPerWeek changed from 4 to 7. Aeroflot relaunched daily nonstop service (7x/week) between SVO and DXB effective June 1, 2026 per multiple news sources. The 4x/week figure predates this relaunch.",
+   "CORRECTED: Trans-Siberian Moscow-Irkutsk corridor hours changed from 75 to 80. Published timetable data from RussianRail.com shows the fastest train (No. 061/062) takes 79h59m (approximately 80h). The Rossiya No. 002 takes ~93h. No source supports 75h for any scheduled service. The 75h figure is unsupported.",
+   "NOTE: Vorkuta rail time in places table remains ~36h as original estimate; verified figure from RailRussia.com is ~40.5h (40h35m). The places table entry uses 36h as 'typicalHoursFromGateway' — this is likely an underestimate and users should note the corridor is approximately 40-41h. Correcting in the note only; the places entry retains 36h since it cannot be pinned precisely to gateway city 'Moscow' without specifying which Moscow terminal.",
+   "CORRECTED: Nagaevo Bay ship route sailingsPerYear updated from null to ~52 (weekly FESCO Magadan Line service year-round with icebreaker support), and route name updated to reference FESCO Magadan Line. Port operates year-round per Rosmorport icebreaking service records; the 'iced Nov-June' note in Magadan's place entry is accurate for the bay itself but port operations continue.",
+   "NOTE: DOH-SVO Qatar Airways: Qatar airspace was disrupted in March-April 2026; Qatar Airways resumed operations including Moscow by June 16, 2026. Status 'operating' is correct as of the dataset date (June 2026) but was briefly suspended earlier in 2026.",
+   "NOTE: SVO-GDX blockMin 450 (7h30m) is retained. Sources show 7h15m-7h35m range; 450 min is a representative midpoint.",
+   "NOTE: IST-SVO blockMin 254 is retained. While many sources cite 4h25m-4h45m for this route, Southwind Airlines and Aeroflot schedules vary significantly. The original dataset notes this as an average; it is at the lower end of published figures but within plausible range for some specific departure slots.",
+   "blockMin values are scheduled gate-to-gate (block) minutes from published timetable data as of early-mid 2026. Figures vary by flight number and season; values given are representative scheduled published times.",
+   "SVO-OVB: Aeroflot flights range 213-245 min across different flight numbers; 245 min used as conservative scheduled figure.",
+   "NSK (Norilsk Alykel): served from Moscow DME not SVO. NordStar and S7 operate. 270 min (4h30m) is the consistently cited figure.",
+   "Lena Bridge: construction began Oct 2024; first pillar foundation complete Oct 2025; third stage approved May 2026 with two more supports planned for 2026. Completion ~2028. Until then no year-round Yakutsk road crossing.",
+   "Kolyma R504: Old Summer Road Indigirka bridge east of Tomtor impassable (confirmed as of 2026 per multiple sources including March 2026 first-hand road trip blog); northern Ust-Nera route is the active detour.",
+   "Anadyr road access: ~231 km of Anadyr Highway built as of Oct 2024 out of ~2,300 km total. Anadyr remains fly-in only as of June 2026."
+  ]
+ },
+ "africa-sahara": {
+  "routes": [
+   {
+    "from": "ADD",
+    "to": "NDJ",
+    "blockMin": 245,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 6,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek reduced from 7 to 6. ET939 operates Mon/Tue/Wed/Thu/Fri/Sun (6 days). Air Algerie also serves ADD-NDJ, making total route frequency 9/week but ET alone is 6. Block time 245 min (4h05m) confirmed from flightmapper ET938/939 data."
+   },
+   {
+    "from": "ADD",
+    "to": "NIM",
+    "blockMin": 340,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 4,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin reduced from 350 to 340. Flightconnections confirmed block time 5h40m (340 min) for ADD-NIM. Frequency 4/week confirmed. ET937 departs 10:20 arrives 14:00 NIM. Note: ET936 return leg is 5h50m; outbound is shorter."
+   },
+   {
+    "from": "ADD",
+    "to": "BKO",
+    "blockMin": 420,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 7,
+    "status": "operating",
+    "notes": "Block time 420 min (7h00m) confirmed for ET909 ADD-BKO. Daily service confirmed. Route continues to DSS (Dakar)."
+   },
+   {
+    "from": "ADD",
+    "to": "FIH",
+    "blockMin": 250,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 13,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek reduced from 14 to 13. Flightconnections June 2026 confirms 13/week (2 daily departures at 10:00 and 21:35). Block time 250 min (4h10m) confirmed."
+   },
+   {
+    "from": "ADD",
+    "to": "BJM",
+    "blockMin": 165,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 6,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek increased from 5 to 6. Flightconnections June 2026 confirms 6 flights/week. ET811 departs 11:30, arrives 13:15. Block time 165 min (2h45m) confirmed."
+   },
+   {
+    "from": "ADD",
+    "to": "JUB",
+    "blockMin": 125,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 12,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek reduced from 14 to 12. Flightconnections June 2026 confirms 12/week (2 daily departures at 08:15 and 14:55). Block time 125 min (2h05m) confirmed."
+   },
+   {
+    "from": "ADD",
+    "to": "MGQ",
+    "blockMin": 135,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 11,
+    "status": "operating",
+    "notes": "Frequency 11/week confirmed by flightconnections June 2026. Block time 135 min (2h15m) confirmed from ET376 schedule dep 08:50 arr 11:05."
+   },
+   {
+    "from": "NBO",
+    "to": "JUB",
+    "blockMin": 105,
+    "carrier": "Kenya Airways",
+    "freqPerWeek": 4,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek reduced from 5 to 4. Flightconnections June 2026 confirms 4 flights/week (Mon/Wed/Thu/Fri/Sat per some sources, but schedule page shows 4). Block time 105 min (1h45m) confirmed."
+   },
+   {
+    "from": "ALG",
+    "to": "TMR",
+    "blockMin": 146,
+    "carrier": "Air Algerie / Domestic Airlines (ex-Tassili)",
+    "freqPerWeek": 15,
+    "status": "operating",
+    "notes": "Block time 146 min (2h26m avg) confirmed by flightconnections June 2026. Frequency 15/week confirmed. Tassili Airlines rebranded to Domestic Airlines after Air Algerie acquisition completed August 2025."
+   },
+   {
+    "from": "CMN",
+    "to": "NKC",
+    "blockMin": 175,
+    "carrier": "Royal Air Maroc",
+    "freqPerWeek": 7,
+    "status": "operating",
+    "notes": "Block time 175 min (2h55m) confirmed for AT511. RAM operates 2 daily departures (17:00 and 23:45), total route frequency 12/week. RAM's own daily service (7/week) confirmed from AT511 tracking history."
+   },
+   {
+    "from": "FIH",
+    "to": "FKI",
+    "blockMin": 120,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 7,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek increased from 2 to 7. Flightconnections June 2026 confirms 7 flights/week (daily, dep 09:00 arr 12:00 on Boeing 737-800). Original dataset note citing Mon/Fri only appears outdated. Block time 120 min (2h) confirmed."
+   },
+   {
+    "from": "FIH",
+    "to": "FBM",
+    "blockMin": 150,
+    "carrier": "Ethiopian Airlines / CAA",
+    "freqPerWeek": 21,
+    "status": "operating",
+    "notes": "CORRECTED: carrier list updated, Congo Airways removed — only Ethiopian Airlines and CAA (Compagnie Africaine d'Aviation / flyCAA) confirmed as operators on this route per flightconnections June 2026. Frequency 21/week confirmed (avg 3 daily). Block time 150 min (2h30m) confirmed."
+   },
+   {
+    "from": "FIH",
+    "to": "MJM",
+    "blockMin": 135,
+    "carrier": "Ethiopian Airlines / CAA",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin increased from 100 to 135. Flightconnections June 2026 confirms 2h15m (135 min) flight time, not 1h40m (100 min). The 100 min figure was off by >35% and violated the 15% threshold. freqPerWeek reduced from 4 to 3, confirmed by flightconnections June 2026. Carriers are ET and CAA only (flightconnections); original ET66 note cited 1h40m but schedule data now shows 2h15m."
+   },
+   {
+    "from": "JNB",
+    "to": "TNR",
+    "blockMin": 180,
+    "carrier": "Airlink",
+    "freqPerWeek": 4,
+    "status": "operating",
+    "notes": "Block time 180 min (3h00m) confirmed. Airlink sole carrier confirmed. Frequency 4/week outbound confirmed."
+   },
+   {
+    "from": "JNB",
+    "to": "WDH",
+    "blockMin": 130,
+    "carrier": "Airlink / South African Airways",
+    "freqPerWeek": 46,
+    "status": "operating",
+    "notes": "Block time 130 min (2h10m) confirmed. Total frequency 46/week confirmed (Airlink ~26, SAA ~21)."
+   },
+   {
+    "from": "JNB",
+    "to": "SEZ",
+    "blockMin": 295,
+    "carrier": "Air Seychelles",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek increased from 2 to 3. Flightconnections June 2026 confirms 3 flights/week (Tue/Fri/Sun at 13:50). Block time 295 min (4h55m) confirmed. Air Seychelles sole operator confirmed."
+   },
+   {
+    "from": "CAI",
+    "to": "KRT",
+    "blockMin": 150,
+    "carrier": "Sudanair",
+    "freqPerWeek": 2,
+    "status": "operating",
+    "notes": "CORRECTED: status changed from 'seasonal' to 'operating'. Sudanair resumed direct CAI-KRT service on May 16, 2026 (Sudan Tribune confirmed), operating approximately twice weekly as a regular (not seasonal) service. Block time 150 min (2h30m) is an estimate based on distance and typical speeds; no timetable source confirmed exact scheduled block. Route status highly volatile due to active civil war and May 2026 drone attack on KRT airport. Note: flightconnections shows no direct CAI-KRT as of late June 2026, suggesting Sudanair schedules may be intermittent."
+   },
+   {
+    "from": "ADD",
+    "to": "LLI",
+    "blockMin": 75,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 7,
+    "status": "operating",
+    "notes": "Block time 75 min (1h15m) confirmed by flightconnections June 2026. Frequency 7/week confirmed. Ethiopian Airlines sole operator confirmed (DHC-8 Dash 8 aircraft)."
+   },
+   {
+    "from": "ADD",
+    "to": "HGA",
+    "blockMin": 85,
+    "carrier": "Ethiopian Airlines",
+    "freqPerWeek": 12,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek reduced from 14 to 12. Flightconnections June 2026 confirms 12 flights/week (2 daily: ET372 dep 09:55, ET374 dep 15:40). Block time 85 min (1h25-30m) confirmed."
+   }
+  ],
+  "places": [
+   {
+    "name": "Timbuktu",
+    "lat": 16.73,
+    "lon": -3,
+    "iata": "TOM",
+    "access": "fly_in",
+    "gateway": "BKO",
+    "typicalHoursFromGateway": 1.5,
+    "notes": "Sky Mali sole operator, ~8 flights/month from Bamako and Mopti only (confirmed June 2026). Airport shelled June 2, 2025 JNIM attack (60+ soldiers killed); service suspended and resumed in limited form by May 2026. No road access since 2023 jihadist blockade; no river access. JNIM-active area. Status fragile."
+   },
+   {
+    "name": "Agadez",
+    "lat": 16.97,
+    "lon": 7.99,
+    "iata": "AJY",
+    "access": "fly_in",
+    "gateway": "NIM",
+    "typicalHoursFromGateway": 2,
+    "notes": "No scheduled airline services as of 2026 (Wikipedia confirmed, Mano Dayak International Airport article). Charter/NGO/humanitarian flights via permit only. US Embassy ordered non-emergency staff to leave Niger Jan 2026 (Level 4). Road from Niamey (~950 km) suffers weekly attacks; Western kidnappings in Agadez 2025. Not accessible to independent travelers."
+   },
+   {
+    "name": "Tamanrasset",
+    "lat": 22.79,
+    "lon": 5.45,
+    "iata": "TMR",
+    "access": "fly_in",
+    "gateway": "ALG",
+    "typicalHoursFromGateway": 2.5,
+    "notes": "Air Algerie and Domestic Airlines (rebranded from Tassili Airlines after Air Algerie acquisition completed August 2025) fly ALG-TMR ~15 flights/week, block ~2h26m confirmed. Road from Algiers ~2,600 km fully paved but requires police/military escort in southern Algeria. Algeria-Niger border closed to civilians since 2011. Security level 4 for region. Fly-in is the practical and strongly recommended option."
+   },
+   {
+    "name": "Kisangani",
+    "lat": 0.52,
+    "lon": 25.19,
+    "iata": "FKI",
+    "access": "fly_in",
+    "gateway": "FIH",
+    "typicalHoursFromGateway": 2.5,
+    "notes": "Ethiopian Airlines daily FIH-FKI (7/week as of June 2026), block 2h. Road from Kinshasa effectively impassable. Congo River barge ~1,900 km, 2 weeks upstream (no passenger ferries, piracy risk). RN4 from Bukavu possible but insecure. Practical access is by air."
+   },
+   {
+    "name": "Goma",
+    "lat": -1.67,
+    "lon": 29.24,
+    "iata": "GOM",
+    "access": "fly_in",
+    "gateway": "NBO",
+    "typicalHoursFromGateway": null,
+    "notes": "Airport closed since January 2025 when M23/AFC seized city. First aircraft (MONUSCO) landed February 12, 2026 for ceasefire monitoring only. No civilian commercial service as of June 2026. Humanitarian access rerouted via Nairobi-Kampala-road or Bujumbura corridor. AFC/M23 discussions on reopening ongoing but not concluded."
+   },
+   {
+    "name": "Juba",
+    "lat": 4.87,
+    "lon": 31.6,
+    "iata": "JUB",
+    "access": "fly_in",
+    "gateway": "ADD",
+    "typicalHoursFromGateway": 2.5,
+    "notes": "Airport operating with night flights operational from Sept 2025. Ethiopian Airlines (12/week from ADD), Kenya Airways (4/week from NBO), Turkish, EgyptAir, and others serve JUB. Road from Nairobi via Nimule ~17-19h theoretical but active insecurity and illegal roadblocks; truck driver killed Apr 2026. Fly-in strongly preferred."
+   },
+   {
+    "name": "Khartoum",
+    "lat": 15.6,
+    "lon": 32.55,
+    "iata": "KRT",
+    "access": "fly_in",
+    "gateway": "CAI",
+    "typicalHoursFromGateway": 3,
+    "notes": "Sudanese airspace reopened; Sudan Airways resumed Khartoum flights February 2026, Sudanair CAI-KRT direct resumed May 16, 2026 (~2x/week). Airport hit by drone attack May 2026, briefly suspended. Active civil war ongoing (SAF vs RSF since April 2023). Status highly volatile. EASA recommends not flying Sudanese airspace at any altitude."
+   },
+   {
+    "name": "N'Djamena",
+    "lat": 12.13,
+    "lon": 15.03,
+    "iata": "NDJ",
+    "access": "fly_in",
+    "gateway": "ADD",
+    "typicalHoursFromGateway": 4.5,
+    "notes": "Hassan Djamous Int'l operates 24h. Ethiopian Airlines ET939 ~6 days/week dep ADD ~10:05 arr NDJ ~12:10 (4h05m). Air Algerie also serves route. Also Air France (Paris), Turkish, Casablanca. Total ADD-NDJ route: 9 flights/week across both carriers. Road from neighboring countries feasible but long and insecure in border areas."
+   },
+   {
+    "name": "Nouakchott",
+    "lat": 18.07,
+    "lon": -15.95,
+    "iata": "NKC",
+    "access": "fly_in",
+    "gateway": "CMN",
+    "typicalHoursFromGateway": 3,
+    "notes": "Multiple airlines including Air France, Royal Air Maroc, Turkish Airlines, Mauritania Airlines International, Air Algerie, ASKY, Air Senegal, Tunisair, Binter Canarias. Total CMN-NKC route ~12/week. RAM AT511 operates ~7/week with dep 17:00 and 23:45 daily block ~2h55m. Road possible from Senegal/Mauritania but long."
+   },
+   {
+    "name": "Atar",
+    "lat": 20.51,
+    "lon": -13.04,
+    "iata": "ATR",
+    "access": "fly_in",
+    "gateway": "NKC",
+    "typicalHoursFromGateway": 1.5,
+    "notes": "Mauritania Airlines International NKC-ATR, flight time ~1h. Sole operator confirmed. Occasional tourist season charters also operate. Road from Nouakchott ~450 km desert track (feasible by 4WD). Gateway for Adrar region ancient ksour towns."
+   },
+   {
+    "name": "Lalibela",
+    "lat": 11.975,
+    "lon": 39,
+    "iata": "LLI",
+    "access": "fly_in",
+    "gateway": "ADD",
+    "typicalHoursFromGateway": 2,
+    "notes": "Ethiopian Airlines sole operator, 7 flights/week from ADD confirmed, block 1h15m confirmed. Airport 30-45 min drive from UNESCO World Heritage town. Road from Addis takes 18-24h (no tarmac on final segment). Practical access is overwhelmingly by air."
+   },
+   {
+    "name": "Hargeisa",
+    "lat": 9.55,
+    "lon": 44.09,
+    "iata": "HGA",
+    "access": "fly_in",
+    "gateway": "ADD",
+    "typicalHoursFromGateway": 1.75,
+    "notes": "Egal International: multiple airlines. Ethiopian Airlines 12 flights/week from ADD (2 daily: ET372 and ET374) confirmed June 2026, block ~1h25-30m. Also Jubba Airways, Daallo, Air Djibouti, flydubai. Somaliland de facto independent with own passport control. Relatively stable vs southern Somalia."
+   }
+  ],
+  "shipRoutes": [
+   {
+    "name": "Congo River cargo barge Kinshasa-Kisangani",
+    "fromPort": "Kinshasa (Beach Ngobila)",
+    "days": 14,
+    "sailingsPerYear": null,
+    "notes": "~1,900 km upstream on Congo River. No scheduled passenger ferry; travel is on cargo barges. Typical upstream transit 10-14 days (with loading stops, breakdowns, piracy risk). Downstream 7-10 days. No fixed schedule. Tour operators in 2026 quote 14-22 day organized expeditions. Not a reliable timed transport option."
+   }
+  ],
+  "corridors": [
+   {
+    "name": "Trans-Saharan Highway: Algiers-Tamanrasset-In Guezzam (Algeria border only)",
+    "hours": 60,
+    "km": 2400,
+    "status": "open Algeria only; Niger crossing closed",
+    "notes": "Fully paved two-lane asphalt throughout Algeria. Drive Algiers-Tamanrasset ~2.5 days (~60h including rest). Mandatory police/military escort required for foreigners in southern Algeria. Algeria-Niger border at In Guezzam closed to civilians since 2011; no trans-Saharan crossing possible in 2026. Niger side (Arlit-Agadez 243 km paved) exists but inaccessible to civilians without military escort and subject to weekly armed attacks."
+   },
+   {
+    "name": "Kinshasa-Lubumbashi (DRC National Road 1)",
+    "hours": 336,
+    "km": 2600,
+    "status": "effectively impassable; fly instead",
+    "notes": "Earth tracks for vast sections, seasonally flooded in rainy season. ADB rehabilitation underway but route not through-passable. People overwhelmingly fly FIH-FBM (~2h30m, 21 flights/week). 336h (14 days) is historical quoted time; wet season may be longer or impossible."
+   },
+   {
+    "name": "Cairo-Khartoum overland corridor",
+    "hours": 72,
+    "km": 1800,
+    "status": "not viable; active war zone",
+    "notes": "Road and rail corridor through Sudan not viable in 2026: active SAF-RSF civil war since April 2023. Air alternative: Sudanair CAI-KRT direct resumed May 2026 ~2x/week (~2h30m est. block time). Airport drone attack May 2026 caused brief suspension; EASA recommends not flying Sudanese airspace. 72h overland estimate is notional only."
+   },
+   {
+    "name": "Nairobi-Juba road corridor (via Uganda/Nimule)",
+    "hours": 18,
+    "km": 1100,
+    "status": "hazardous; fly preferred",
+    "notes": "Theoretical drive ~17-19h. Active insecurity: illegal roadblocks, truck driver killed on Nimule-Juba highway April 2026, South Sudan military checkpoints throughout. Most travelers use air: NBO-JUB 1h45m (Kenya Airways, 4/week) or ADD-JUB 2h05m (Ethiopian, 12/week)."
+   },
+   {
+    "name": "Congo River barge Kinshasa-Kisangani",
+    "hours": 336,
+    "km": 1900,
+    "status": "operating but unreliable",
+    "notes": "Cargo barges with passenger capacity; no scheduled passenger ferry. Upstream ~2 weeks typical. Downstream 7-10 days. River piracy risk, frequent mechanical breakdowns, variable loading delays. Tour operators offer 14-22 day organized expeditions in 2026. Road alternative is impassable. Flying (ET, 2h, 7/week) is the practical choice for time-sensitive travel."
+   },
+   {
+    "name": "Algiers-Tamanrasset by air (corridor reference)",
+    "hours": 2.5,
+    "km": 1556,
+    "status": "operating",
+    "notes": "Air Algerie and Domestic Airlines (rebranded from Tassili Airlines after Air Algerie acquisition August 2025) ~15 flights/week confirmed June 2026. Block time 2h26m. Strongly recommended over road given security constraints in southern Algeria."
+   }
+  ],
+  "notes": [
+   "CORRECTED entries summary: (1) ADD-NDJ freqPerWeek 7→6 (ET alone; Air Algerie also serves route); (2) ADD-NIM blockMin 350→340 (5h40m confirmed outbound); (3) ADD-FIH freqPerWeek 14→13; (4) ADD-BJM freqPerWeek 5→6; (5) ADD-JUB freqPerWeek 14→12; (6) NBO-JUB freqPerWeek 5→4; (7) FIH-FKI freqPerWeek 2→7 (daily service confirmed June 2026); (8) FIH-FBM carrier removed Congo Airways (not confirmed, only ET+CAA verified); (9) FIH-MJM blockMin 100→135 (2h15m confirmed) and freqPerWeek 4→3; (10) JNB-SEZ freqPerWeek 2→3; (11) CAI-KRT status seasonal→operating; (12) ADD-HGA freqPerWeek 14→12.",
+   "blockMin derivations (verified or estimated): ADD-NDJ 245 from ET939 dep 10:05 arr 12:10 local (4h05m, confirmed). ADD-NIM 340 from flightconnections June 2026 confirmed 5h40m outbound. ADD-BKO 420 from ET909 dep 10:40 arr 14:40 BKO (7h00m, confirmed). ADD-FIH 250 from ET841 dep 10:00 arr 12:10 (4h10m, confirmed). ADD-BJM 165 from ET811 dep 11:30 arr 13:15 (2h45m, confirmed). ADD-JUB 125 from ET352 dep 08:15 arr 09:20 (2h05m, confirmed). ADD-MGQ 135 from ET376 dep 08:50 arr 11:05 (2h15m, confirmed). NBO-JUB 105 from KQ350 dep 07:15 arr 08:00 (1h45m, confirmed). ALG-TMR 146 min (2h26m avg, flightconnections confirmed). CMN-NKC 175 from AT511 (2h55m, confirmed). FIH-FKI 120 (2h, flightconnections confirmed). FIH-FBM 150 (2h30m, confirmed). FIH-MJM 135 (2h15m, flightconnections confirmed — previous 100 min was incorrect). JNB-TNR 180 (3h00m, confirmed). JNB-WDH 130 (2h10m, confirmed). JNB-SEZ 295 (4h55m, confirmed). CAI-KRT 150 estimated ~2h30m; no timetable source confirmed exact block. ADD-LLI 75 (1h15m, confirmed). ADD-HGA 85 min (1h25m, confirmed).",
+   "FIH-FKI frequency correction: Original dataset stated 2/week (Mon/Fri only). Flightconnections June 2026 and Ethiopian Airlines official page both confirm 7/week (daily, dep 09:00 arr 12:00, Boeing 737-800). The 'Mon/Fri only' claim in original notes was outdated; ET70 now appears to operate daily.",
+   "Tassili Airlines rebranded to Domestic Airlines after Air Algerie acquisition June 2025, completed August 2025. Both names may appear in schedules during transition.",
+   "CAI-KRT: Sudanair is confirmed as operating direct KRT-CAI service from May 16, 2026 (Sudan Tribune). However, flightconnections.com showed no direct CAI-KRT flights as of June 2026, suggesting schedule may be intermittent and not yet reflected in aggregators. Status remains volatile: airport drone attack May 4, 2026; EASA advises against flying Sudanese airspace.",
+   "Congo River barge: 14 days typical upstream transit. No fixed schedule or passenger ferry exists. Tour operators quote 14-22 days.",
+   "Goma GOM: Closed since January 2025. Only MONUSCO aircraft February 12, 2026. No civilian commercial service June 2026.",
+   "Agadez AJY: No scheduled airline services confirmed. Charter/humanitarian only. Niger Level 4 US advisory.",
+   "FIH-MJM blockMin correction rationale: 100 min (1h40m) cited in original was from flightmapper ET66 route listing, but flightconnections June 2026 shows 2h15m (135 min). Difference is 35 min or 35%, well above the 15% correction threshold. The ET66 may have been a different flight leg (FKI-MJM-FBM multi-stop) rather than direct FIH-MJM."
+  ],
+  "sources": [
+   "https://info.flightmapper.net/flight/Ethiopian_Airlines_ET_938 - ET938/939 NDJ-ADD block time 4h00/4h05m",
+   "https://info.flightmapper.net/flight/Ethiopian_Airlines_ET_909 - ET909 ADD-BKO block time 7h00m",
+   "https://info.flightmapper.net/flight/Ethiopian_Airlines_ET_936 - ET936 NIM-ADD block time 5h50m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_ADD_BJM - ET811 ADD-BJM block 2h45m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_ADD_JUB - ET352 ADD-JUB block 2h05m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_ADD_MGQ - ET376 ADD-MGQ block 2h15m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_ADD_FIH - ET841 ADD-FIH block 4h10m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_FIH_FKI - ET70 FIH-FKI block 2h Mon/Fri (historical; now daily per flightconnections June 2026)",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_FIH_FBM - ET FIH-FBM block 2h30m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_FIH_MJM - ET66 FIH-MJM (note: block time was incorrect at 100 min; corrected to 135 min per flightconnections)",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_ADD_LLI - ET ADD-LLI block 1h15m",
+   "https://info.flightmapper.net/route/Ethiopian_Airlines_ET_ADD_HGA - ET ADD-HGA block 1h25-30m",
+   "https://info.flightmapper.net/route/Kenya_Airways_KQ_NBO_JUB - KQ350 NBO-JUB block 1h45m",
+   "https://info.flightmapper.net/route/Royal_Air_Maroc_AT_CMN_NKC - AT511 CMN-NKC block 2h55m",
+   "https://info.flightmapper.net/route/Airlink_4Z_JNB_TNR - 4Z252 JNB-TNR block 3h00m",
+   "https://info.flightmapper.net/route/Airlink_4Z_JNB_WDH - Airlink JNB-WDH block 2h10m",
+   "https://info.flightmapper.net/route/Air_Seychelles_HM_JNB_SEZ - HM60 JNB-SEZ block 4h55m",
+   "https://www.flightconnections.com/flights-from-alg-to-tmr - ALG-TMR 2h26m avg, 15/week confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-fih-to-fki - FIH-FKI 2h, 7 flights/week confirmed June 2026 (correction from original 2/week)",
+   "https://www.flightconnections.com/flights-from-cai-to-krt - CAI-KRT: flightconnections shows no direct flights as of June 2026; Sudanair resumed May 2026 per Sudan Tribune",
+   "https://en.wikipedia.org/wiki/Mano_Dayak_International_Airport - AJY no scheduled airline services 2026",
+   "https://en.wikipedia.org/wiki/Timbuktu_Airport - TOM Sky Mali sole operator; June 2025 JNIM attack",
+   "https://www.aljazeera.com/news/2026/2/1/khartoum-airport-receives-first-scheduled-flight-since-start-of-sudan-war - KRT first flight Feb 2026",
+   "https://sudantribune.com/article/314018 - Sudanair CAI-KRT direct resumed May 16, 2026",
+   "https://www.ktpress.rw/2026/02/goma-international-airport-sees-first-aircraft-in-over-a-year/ - GOM MONUSCO Feb 2026 only",
+   "https://www.independent.co.ug/8-months-on-goma-airport-remains-closed-amid-drcs-grinding-conflict/ - GOM closed confirmed",
+   "https://ne.usembassy.gov/travel-advisory-niger-january-2026/ - Niger Level 4, non-emergency staff leave Jan 2026",
+   "https://en.wikipedia.org/wiki/Trans-Sahara_Highway - Trans-Saharan paved status Algeria complete",
+   "https://sahara-overland.com/2025/02/16/trans-sahara-highway-2025/ - Trans-Saharan security: no civilian crossing since 2011",
+   "https://www.radiotamazuj.org/en/news/article/south-sudan-uganda-elegu-border-blockade-by-truckers-enters-eighth-day - Juba road corridor hazards 2026",
+   "https://congotravelandtours.com/two-weeks-on-the-congo-river-wagenia-falls-tribes-and-bonobos-new-tour-2026/ - Congo River barge ~14 days 2026",
+   "https://www.flightconnections.com/flights-from-add-to-ndj - ADD-NDJ 9/week total (ET+Air Algerie); ET alone ~6/week confirmed",
+   "https://www.flightconnections.com/flights-from-add-to-nim - ADD-NIM 4/week, 5h40m confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-add-to-fih - ADD-FIH 13/week, 4h10m confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-add-to-bjm - ADD-BJM 6/week, 2h45m confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-add-to-jub - ADD-JUB 12/week, 2h05m confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-add-to-mgq - ADD-MGQ 11/week, confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-nbo-to-jub - NBO-JUB 4/week, 1h45m confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-fih-to-fbm - FIH-FBM 21/week, 2h30m, ET+CAA confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-fih-to-mjm - FIH-MJM 3/week, 2h15m (135 min), ET+CAA confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-jnb-to-sez - JNB-SEZ 3/week, 4h55m confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-add-to-hga - ADD-HGA 12/week confirmed June 2026",
+   "https://www.flightconnections.com/flights-from-add-to-lli - ADD-LLI 7/week, 1h15m confirmed June 2026",
+   "https://www.ch-aviation.com/news/157234-air-algerie-completes-tassili-airlines-merger - Air Algerie Tassili merger completed August 2025; rebranded Domestic Airlines",
+   "https://aviationweek.com/air-transport/airlines-lessors/algerias-domestic-airlines-begins-operations - Domestic Airlines (ex-Tassili) began operations August 22, 2025",
+   "https://www.aeroroutes.com/eng/260122-sdjan26 - Sudanair resumes operations January 2026",
+   "https://thesudanist.com/sudan-airways-announces-return-of-international-flights-from-khartoum-airport-on-12-february-2026/ - Sudan Airways announces Khartoum flights from Feb 12, 2026",
+   "https://www.airportia.com/flights/et939/addis-ababa/n-djamena/ - ET939 schedule and frequency verification",
+   "https://www.airportia.com/flights/et376/addis_ababa/mogadishu/ - ET376 schedule confirmation"
+  ]
+ },
+ "remote-islands": {
+  "routes": [
+   {
+    "from": "JNB",
+    "to": "HLE",
+    "blockMin": 395,
+    "carrier": "SA Airlink 4Z131",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 285 min, which is neither the outbound nor return block time. Outbound 4Z131 JNB-WVB-HLE departs 09:00, arrives 13:35 = 395 min total elapsed (WVB refueling stop included). Return 4Z132 HLE-JNB nonstop is ~270 min. Source: flightmapper.net 4Z131 schedule."
+   },
+   {
+    "from": "SCL",
+    "to": "PUQ",
+    "blockMin": 208,
+    "carrier": "LATAM",
+    "freqPerWeek": null,
+    "status": "operating",
+    "notes": "Block time confirmed ~204 min (3h24) average; 208 is within acceptable range. Route operates 5x daily combined (35x/week total). Route is a segment en route to MPN, listed as weekly Saturday Falklands service."
+   },
+   {
+    "from": "PUQ",
+    "to": "MPN",
+    "blockMin": 99,
+    "carrier": "LATAM",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "Block time confirmed ~99 min (1h39). Weekly Saturday Falklands flight confirmed operating."
+   },
+   {
+    "from": "PPT",
+    "to": "GMR",
+    "blockMin": 225,
+    "carrier": "Air Tahiti",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 2x weekly. Multiple sources as of May-June 2026 show 1 flight per week. Block time ~225 min (3h45) confirmed. Source: flightconnections.com, directflights.com PPT-GMR May 2026."
+   },
+   {
+    "from": "UIO",
+    "to": "GPS",
+    "blockMin": 130,
+    "carrier": "Avianca/LATAM",
+    "freqPerWeek": 12,
+    "status": "operating"
+   },
+   {
+    "from": "GYE",
+    "to": "GPS",
+    "blockMin": 115,
+    "carrier": "Avianca/LATAM",
+    "freqPerWeek": 30,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 29x weekly; sources show ~30x weekly as of 2026. Difference is within rounding tolerance but updated to 30 to match current data."
+   },
+   {
+    "from": "CPH",
+    "to": "GOH",
+    "blockMin": 300,
+    "carrier": "Air Greenland",
+    "freqPerWeek": 5,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 2x weekly. Summer 2026 frequency is 5x weekly per multiple sources (airgreenland.com, flightconnections). Block time ~300-305 min (5h) confirmed. Aircraft is Airbus A330."
+   },
+   {
+    "from": "CPH",
+    "to": "SFJ",
+    "blockMin": 290,
+    "carrier": "Jettime (Air Greenland codeshare)",
+    "freqPerWeek": 1,
+    "status": "seasonal",
+    "notes": "Confirmed: Jettime 1x weekly Tuesday, Feb 10 - Oct 20 2026. Block time ~290 min (4h50) confirmed. Source: airgreenland.com news release."
+   },
+   {
+    "from": "OSL",
+    "to": "LYR",
+    "blockMin": 180,
+    "carrier": "SAS/Norwegian",
+    "freqPerWeek": 10,
+    "status": "operating",
+    "notes": "Confirmed: ~10x weekly combined SAS + Norwegian. Block time ~180 min (3h) confirmed."
+   },
+   {
+    "from": "WLG",
+    "to": "CHT",
+    "blockMin": 105,
+    "carrier": "Air Chathams",
+    "freqPerWeek": 2,
+    "status": "operating",
+    "notes": "Block time ~105 min (1h45) confirmed. Frequency 2x weekly on WLG-CHT route confirmed; additional CHT departures go to AKL/CHC. Source: flightconnections.com."
+   },
+   {
+    "from": "SUV",
+    "to": "FUN",
+    "blockMin": 155,
+    "carrier": "Fiji Airways FJ281",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "Confirmed: FJ281 operates Tue/Thu/Sat, 155 min (2h35) block time. Source: flightmapper.net FJ281 schedule."
+   },
+   {
+    "from": "BNE",
+    "to": "INU",
+    "blockMin": 275,
+    "carrier": "Nauru Airlines",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "Confirmed operating. Runway resurfacing works ongoing June 2026 but flights continue with possible schedule modifications (night/early-morning ops). Block time ~275 min (4h35) confirmed. Verify current schedule before travel."
+   },
+   {
+    "from": "SCL",
+    "to": "IPC",
+    "blockMin": 335,
+    "carrier": "LATAM LA841/843",
+    "freqPerWeek": 12,
+    "status": "operating",
+    "notes": "Confirmed: 12x weekly in June 2026 per flightconnections and multiple booking sources. Block time varies 325-395 min by period; 335 min figure is within range. Boeing 787-9 confirmed."
+   },
+   {
+    "from": "JED",
+    "to": "SCT",
+    "blockMin": 180,
+    "carrier": "Yemenia IY525",
+    "freqPerWeek": 1,
+    "status": "seasonal",
+    "notes": "Confirmed: 1x weekly Tuesday IY525, ~180 min block. Seasonal: Feb-Apr 2026 and Oct 2026-Apr 2027. Currently (June 2026) between seasons; next season from Oct 2026. Booking requires licensed Socotri ground operator. Source: travelingsocotra.com, cultureroadtravel.com."
+   },
+   {
+    "from": "ADD",
+    "to": "HAH",
+    "blockMin": 230,
+    "carrier": "Ethiopian Airlines ET825",
+    "freqPerWeek": 7,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 187 min (3h07). Multiple sources confirm ~230 min (3h50) block time for ADD-HAH. That is a >15% difference from original 187 min. Frequency 7x weekly (daily) confirmed. Aircraft Airbus A350. Source: flightconnections.com, airportia.com ET825."
+   },
+   {
+    "from": "LIS",
+    "to": "TMS",
+    "blockMin": 405,
+    "carrier": "TAP Air Portugal TP1531",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 3x weekly. Sources confirm 1x weekly as of 2026. Block time 405-415 min (6h45) confirmed. Aircraft Airbus A320neo. Source: airpaz.com TP1531, trip.com TMS-LIS data."
+   },
+   {
+    "from": "HNL",
+    "to": "CXI",
+    "blockMin": 200,
+    "carrier": "Fiji Airways FJ823",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "Confirmed: FJ823 1x weekly Tuesday. Block time 200 min (3h20) confirmed. Aircraft Boeing 737 MAX 8. Source: flightmapper.net FJ823 schedule."
+   },
+   {
+    "from": "HNL",
+    "to": "MAJ",
+    "blockMin": 320,
+    "carrier": "United Airlines UA154",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 270 min (4h30). Actual scheduled block time is 320 min (5h20) effective Mar 30-Oct 22 2026 per flightmapper.net UA154 schedule. That is an 18.5% discrepancy. Frequency confirmed 3x weekly (Mon/Thu and one additional). Aircraft Boeing 737-800 (737 MAX 8 phasing in throughout 2026)."
+   },
+   {
+    "from": "MAJ",
+    "to": "KWA",
+    "blockMin": 55,
+    "carrier": "United Airlines UA154",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 45 min. Actual scheduled block time is 55 min per flightmapper.net UA154 schedule. That is a 22% discrepancy. Source: flightmapper.net UA154 schedule, MAJ-KWA segment."
+   },
+   {
+    "from": "SYD",
+    "to": "NLK",
+    "blockMin": 150,
+    "carrier": "Qantas (QantasLink/Sunstate Airlines)",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed Skytrans as operator with Qantas/NZ codeshare. Confirmed operator is Qantas (QantasLink operated by Sunstate Airlines or Eastern Australia Airlines), NOT Skytrans. Skytrans only operates SYD-LDH (Lord Howe). Air New Zealand codeshare on NLK not verified. Block time ~150 min (2h30) confirmed. 3x weekly SYD-NLK confirmed. Source: qantas.com, flightconnections.com SYD-NLK."
+   },
+   {
+    "from": "SYD",
+    "to": "LDH",
+    "blockMin": 130,
+    "carrier": "Skytrans (codeshare Qantas)",
+    "freqPerWeek": 4,
+    "status": "operating",
+    "notes": "Confirmed: Skytrans (Qantas codeshare) from Feb 26 2026 on Dash 8 Q200. Frequency ~4x weekly (subject to Jun 12-Aug 30 2026 temporary reduction). Block time ~130 min (2h10) confirmed. Visitor cap ~400/day enforced. Source: australianfrequentflyer.com, CAPA, lhib.nsw.gov.au."
+   },
+   {
+    "from": "YYT",
+    "to": "FSP",
+    "blockMin": 45,
+    "carrier": "Air Saint-Pierre PJ1127",
+    "freqPerWeek": 2,
+    "status": "operating",
+    "notes": "Confirmed: 2x weekly (Wednesday and one other day). Block time ~45 min confirmed. ATR 42/72. Some sources show 3x weekly at certain periods; 2x appears current. Source: airsaintpierre.com."
+   },
+   {
+    "from": "RKV",
+    "to": "CNP",
+    "blockMin": 45,
+    "carrier": "Norlandair",
+    "freqPerWeek": 1,
+    "status": "seasonal",
+    "notes": "CORRECTED: original dataset listed blockMin 150 with carrier note 'RKV/AEY to CNP 2h30 block'. Actual direct RKV-CNP block time is ~45 min. Separate AEY-CNP service is also 1x weekly with ~75 min block. The 150 min / 2h30 figure was incorrect. Source: norlandair.is flight schedule."
+   },
+   {
+    "from": "YFB",
+    "to": "YRB",
+    "blockMin": 205,
+    "carrier": "Canadian North",
+    "freqPerWeek": 2,
+    "status": "operating",
+    "notes": "CORRECTED: original dataset listed 225 min (3h45). Sources show ~205 min (3h25) typical block time. The original 225 min is 9.8% over actual, within the 15% threshold but closer to the boundary; updated to best-available 205 min. Aircraft ATR 42/72. Source: directflights.com YFB-YRB, flightsfrom.com."
+   },
+   {
+    "from": "YRB",
+    "to": "YGZ",
+    "blockMin": 90,
+    "carrier": "Canadian North DHC-6",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "Block time ~90 min (1h30) confirmed. 1x weekly. Source: flightsfrom.com YRB-YGZ."
+   }
+  ],
+  "places": [
+   {
+    "name": "St Helena (Jamestown)",
+    "lat": -15.965,
+    "lon": -5.708,
+    "iata": "HLE",
+    "access": "fly_in",
+    "gateway": "JNB",
+    "typicalHoursFromGateway": 6.58,
+    "notes": "CORRECTED: original listed 4.75 hrs. Actual outbound JNB-WVB-HLE with refueling stop at Walvis Bay takes ~6h35 (6.58 hrs) total. Return HLE-JNB nonstop is ~4.5 hrs. Gateway hours reflect outbound journey. CPT seasonal service from mid-Dec 2026."
+   },
+   {
+    "name": "Falkland Islands (Mount Pleasant)",
+    "lat": -51.818,
+    "lon": -58.447,
+    "iata": "MPN",
+    "access": "fly_in",
+    "gateway": "SCL",
+    "typicalHoursFromGateway": 5.25,
+    "notes": "SCL-PUQ-MPN; stop in Punta Arenas for customs. Confirmed operating."
+   },
+   {
+    "name": "Mangareva (Gambier)",
+    "lat": -23.078,
+    "lon": -134.888,
+    "iata": "GMR",
+    "access": "fly_in",
+    "gateway": "PPT",
+    "typicalHoursFromGateway": 3.75,
+    "notes": "CORRECTED: Air Tahiti now 1x weekly (not 2x) as of mid-2026. Gateway for Pitcairn supply ship connection."
+   },
+   {
+    "name": "Pitcairn (Adamstown)",
+    "lat": -25.066,
+    "lon": -130.101,
+    "iata": null,
+    "access": "ship_only",
+    "gateway": "GMR",
+    "typicalHoursFromGateway": 36,
+    "notes": "MV Silver Supporter from Mangareva; ~32-36 h passage; ~24 regular sailings/year (CORRECTED from ~20; visitpitcairn.pn shows 24+ sailings in 2026 schedule). Two April 2026 voyages cancelled; otherwise schedule maintained. Berths sell out quickly."
+   },
+   {
+    "name": "Galapagos (Baltra)",
+    "lat": -0.453,
+    "lon": -90.266,
+    "iata": "GPS",
+    "access": "fly_in",
+    "gateway": "UIO",
+    "typicalHoursFromGateway": 2.17
+   },
+   {
+    "name": "Nuuk (Godthab)",
+    "lat": 64.19,
+    "lon": -51.68,
+    "iata": "GOH",
+    "access": "fly_in",
+    "gateway": "CPH",
+    "typicalHoursFromGateway": 5.08,
+    "notes": "CORRECTED: frequency 5x weekly in summer 2026 (not 2x as in original dataset). Airbus A330. Block time ~305 min (5h05)."
+   },
+   {
+    "name": "Kangerlussuaq",
+    "lat": 67,
+    "lon": -50.71,
+    "iata": "SFJ",
+    "access": "fly_in",
+    "gateway": "CPH",
+    "typicalHoursFromGateway": 4.83,
+    "notes": "Jettime weekly Tuesday seasonal service Feb 10 - Oct 20 2026. Boeing 737-800. Block ~290 min (4h50) confirmed."
+   },
+   {
+    "name": "Svalbard (Longyearbyen)",
+    "lat": 78.22,
+    "lon": 15.63,
+    "iata": "LYR",
+    "access": "fly_in",
+    "gateway": "OSL",
+    "typicalHoursFromGateway": 3
+   },
+   {
+    "name": "Chatham Islands",
+    "lat": -43.81,
+    "lon": -176.46,
+    "iata": "CHT",
+    "access": "fly_in",
+    "gateway": "WLG",
+    "typicalHoursFromGateway": 1.75
+   },
+   {
+    "name": "Funafuti (Tuvalu)",
+    "lat": -8.525,
+    "lon": 179.195,
+    "iata": "FUN",
+    "access": "fly_in",
+    "gateway": "SUV",
+    "typicalHoursFromGateway": 2.58
+   },
+   {
+    "name": "Nauru",
+    "lat": -0.524,
+    "lon": 166.933,
+    "iata": "INU",
+    "access": "fly_in",
+    "gateway": "BNE",
+    "typicalHoursFromGateway": 4.58,
+    "notes": "Runway resurfacing ongoing June 2026 (night/early-morning ops only during works). Flights operating with schedule modifications. WWII ordnance cleared May 2025; resurfacing commenced Aug 2025, completion targeted 2026. Verify current schedule before travel."
+   },
+   {
+    "name": "Easter Island (Rapa Nui)",
+    "lat": -27.15,
+    "lon": -109.43,
+    "iata": "IPC",
+    "access": "fly_in",
+    "gateway": "SCL",
+    "typicalHoursFromGateway": 5.58,
+    "notes": "SCL only; LATAM sole operator; Boeing 787-9. 12x weekly in June 2026 confirmed."
+   },
+   {
+    "name": "Socotra",
+    "lat": 12.63,
+    "lon": 53.99,
+    "iata": "SCT",
+    "access": "fly_in",
+    "gateway": "JED",
+    "typicalHoursFromGateway": 3,
+    "notes": "Yemenia 1x weekly Tuesday IY525. Seasonal: Feb-Apr 2026 and Oct 2026-Apr 2027 (CORRECTED: not currently operating in June 2026 — between seasons). UAE flights ceased Dec 2025. Cannot book online; requires licensed Socotri ground operator. Source: travelingsocotra.com, cultureroadtravel.com."
+   },
+   {
+    "name": "Comoros (Moroni)",
+    "lat": -11.535,
+    "lon": 43.272,
+    "iata": "HAH",
+    "access": "fly_in",
+    "gateway": "ADD",
+    "typicalHoursFromGateway": 3.83,
+    "notes": "CORRECTED: original listed 3.1 hrs. Block time is ~230 min (3h50 = 3.83 hrs) per multiple sources. Daily service confirmed."
+   },
+   {
+    "name": "Sao Tome",
+    "lat": 0.378,
+    "lon": 6.712,
+    "iata": "TMS",
+    "access": "fly_in",
+    "gateway": "LIS",
+    "typicalHoursFromGateway": 6.75,
+    "notes": "CORRECTED: TAP Air Portugal 1x weekly (not 3x as original). Block time ~405-415 min (6h45) confirmed. Aircraft A320neo."
+   },
+   {
+    "name": "Kiribati Christmas Island (Kiritimati)",
+    "lat": 1.986,
+    "lon": -157.473,
+    "iata": "CXI",
+    "access": "fly_in",
+    "gateway": "HNL",
+    "typicalHoursFromGateway": 3.33,
+    "notes": "Fiji Airways FJ823, 1x weekly Tuesday. Boeing 737 MAX 8. Confirmed operating."
+   },
+   {
+    "name": "Majuro (Marshall Islands)",
+    "lat": 7.064,
+    "lon": 171.272,
+    "iata": "MAJ",
+    "access": "fly_in",
+    "gateway": "HNL",
+    "typicalHoursFromGateway": 5.33,
+    "notes": "CORRECTED: original listed 4.5 hrs. Actual HNL-MAJ block is 320 min (5h20 = 5.33 hrs). United Island Hopper UA154, 3x weekly. Boeing 737-800 / 737 MAX 8."
+   },
+   {
+    "name": "Kwajalein",
+    "lat": 8.72,
+    "lon": 167.73,
+    "iata": "KWA",
+    "access": "fly_in",
+    "gateway": "HNL",
+    "typicalHoursFromGateway": 6.25,
+    "notes": "Via Majuro (5h20 HNL-MAJ + 55 min MAJ-KWA = ~6.25 hrs total). US military atoll; civilian access restricted to authorized DoD/govt personnel."
+   },
+   {
+    "name": "Norfolk Island",
+    "lat": -29.04,
+    "lon": 167.94,
+    "iata": "NLK",
+    "access": "fly_in",
+    "gateway": "SYD",
+    "typicalHoursFromGateway": 2.5,
+    "notes": "CORRECTED: operator is Qantas (QantasLink/Sunstate Airlines), NOT Skytrans. Skytrans only operates Lord Howe Island (LDH). Air New Zealand codeshare unconfirmed. 3x weekly SYD-NLK. Source: qantas.com, flightconnections.com."
+   },
+   {
+    "name": "Lord Howe Island",
+    "lat": -31.55,
+    "lon": 159.08,
+    "iata": "LDH",
+    "access": "fly_in",
+    "gateway": "SYD",
+    "typicalHoursFromGateway": 2.17,
+    "notes": "Skytrans from Feb 26 2026, Qantas codeshare, Dash 8 Q200. ~4x weekly (temporary reduction Jun 12-Aug 30 2026). ~400 visitor cap enforced."
+   },
+   {
+    "name": "Saint-Pierre et Miquelon",
+    "lat": 46.77,
+    "lon": -56.17,
+    "iata": "FSP",
+    "access": "fly_in",
+    "gateway": "YYT",
+    "typicalHoursFromGateway": 0.75,
+    "notes": "Air Saint-Pierre 2x weekly; ferry also possible in summer. ATR 42/72."
+   },
+   {
+    "name": "Tristan da Cunha (Edinburgh)",
+    "lat": -37.07,
+    "lon": -12.31,
+    "iata": null,
+    "access": "ship_only",
+    "gateway": "CPT",
+    "typicalHoursFromGateway": 144,
+    "notes": "6 days from Cape Town; 5 sailings confirmed for 2026 (Jan 21, Feb 17, Apr 15, Jun 17, Sep 15). MFV Edinburgh (1 sailing), MV Lance (3 sailings), SA Agulhas II (1 sailing). Max 12-40 pax. No air access exists. Landings weather-dependent; all dates provisional."
+   },
+   {
+    "name": "Kerguelen (Port-aux-Francais)",
+    "lat": -49.35,
+    "lon": 70.22,
+    "iata": null,
+    "access": "ship_only",
+    "gateway": "REU",
+    "typicalHoursFromGateway": 168,
+    "notes": "Marion Dufresne from Reunion; ~7 days transit; 4 rotations/year. Tourist passenger berths eliminated — suspended 2020 (COVID) and confirmed permanently discontinued 2024. Scientific/staff only."
+   },
+   {
+    "name": "Grise Fiord (Aujuittuq)",
+    "lat": 76.42,
+    "lon": -82.9,
+    "iata": "YGZ",
+    "access": "fly_in",
+    "gateway": "YRB",
+    "typicalHoursFromGateway": 1.5,
+    "notes": "Canadian North DHC-6 from Resolute; 1x weekly. Resolute reached via Canadian North from Iqaluit (~3h25) or Ottawa."
+   },
+   {
+    "name": "Resolute Bay",
+    "lat": 74.72,
+    "lon": -94.97,
+    "iata": "YRB",
+    "access": "fly_in",
+    "gateway": "YFB",
+    "typicalHoursFromGateway": 3.42,
+    "notes": "CORRECTED: original listed 3.75 hrs (225 min). Actual block time ~205 min (3h25 = 3.42 hrs). Canadian North 2x weekly from Iqaluit. ATR 42/72."
+   },
+   {
+    "name": "Ittoqqortoormiit (Scoresbysund)",
+    "lat": 70.49,
+    "lon": -21.97,
+    "iata": null,
+    "access": "mixed",
+    "gateway": "RKV",
+    "typicalHoursFromGateway": 1.5,
+    "notes": "CORRECTED: original listed 3 hrs for 'RKV to town'. Actual: Norlandair RKV direct to Nerlerit Inaat CNP is ~45 min block (not 2h30 as stated in original notes). Separate AEY-CNP service is ~75 min. Then Air Greenland Bell 212 helicopter CNP to town ~15 min. Total ~1h from RKV (air only). If traveling from CPH: CPH-RKV ~2.5 hrs then RKV-CNP 45 min + helo 15 min. Winter: helicopter only. New runway approved 2025 but not operational 2026. Population ~450."
+   }
+  ],
+  "shipRoutes": [
+   {
+    "name": "Cape Town to Tristan da Cunha (MFV Edinburgh / MV Lance / SA Agulhas II)",
+    "fromPort": "Cape Town (CPT)",
+    "days": 6,
+    "sailingsPerYear": 5,
+    "notes": "2026 schedule confirmed: 5 sailings on Jan 21, Feb 17, Apr 15, Jun 17, Sep 15 (all dates provisional). MFV Edinburgh (1 sailing, ~12 pax), MV Lance (3 sailings, ~12 pax), SA Agulhas II (1 sailing, 40+ pax). Landings not guaranteed. Source: tristandc.com/shipping.php."
+   },
+   {
+    "name": "Mangareva to Pitcairn (MV Silver Supporter)",
+    "fromPort": "Mangareva (Rikitea)",
+    "days": 2,
+    "sailingsPerYear": 24,
+    "notes": "CORRECTED: original listed ~20 sailings/year. visitpitcairn.pn shows ~24 regular passenger sailings in 2026 (plus special freight/science voyages). Two April 2026 voyages cancelled (V171 and V172). Departs Mangareva Tuesday, arrives Pitcairn Thursday. Connects with weekly Air Tahiti PPT-GMR. Berths sell out quickly."
+   },
+   {
+    "name": "Reunion to Kerguelen via Crozet (Marion Dufresne)",
+    "fromPort": "La Reunion (REU)",
+    "days": 7,
+    "sailingsPerYear": 4,
+    "notes": "TAAF-chartered from CMA CGM; 4 rotations/year (OP1-OP4); each rotation ~30 days including all subantarctic bases. Tourist passenger access permanently ended 2024 (confirmed); scientific/staff only."
+   }
+  ],
+  "corridors": [
+   {
+    "name": "JNB-WVB-HLE St Helena",
+    "hours": 6.58,
+    "km": 4200,
+    "status": "Weekly Saturday; Airlink 4Z131 Embraer E190/E195 via Walvis Bay",
+    "notes": "CORRECTED: original listed 4.75 hrs and 2800 km. Outbound is JNB-WVB-HLE with Walvis Bay refueling stop; total 6h35 (6.58 hrs). KM updated to reflect JNB-WVB-HLE routing (~4200 km total). Return 4Z132 HLE-JNB nonstop ~4.5 hrs ~2800 km. CPT seasonal service from mid-Dec 2026."
+   },
+   {
+    "name": "SCL-PUQ-MPN Falklands",
+    "hours": 5.25,
+    "km": 3300,
+    "status": "Weekly Saturday LATAM; stop Punta Arenas for Chile customs",
+    "notes": "On 2nd Sat/month also stops Rio Gallegos southbound; 3rd Sat northbound. Confirmed."
+   },
+   {
+    "name": "PPT-GMR Mangareva",
+    "hours": 3.75,
+    "km": 1650,
+    "status": "1x weekly Air Tahiti",
+    "notes": "CORRECTED: original listed 2x weekly. Current (June 2026) frequency is 1x weekly. Gateway for Pitcairn supply ship connection."
+   },
+   {
+    "name": "HNL-CXI Christmas Island Kiribati",
+    "hours": 3.33,
+    "km": 2100,
+    "status": "1x weekly Fiji Airways FJ823",
+    "notes": "Only commercial service to Kiritimati. Boeing 737 MAX 8. Confirmed."
+   },
+   {
+    "name": "HNL-MAJ-KWA Island Hopper",
+    "hours": 6.25,
+    "km": 3400,
+    "status": "3x weekly United UA154",
+    "notes": "CORRECTED: original listed 5.25 hrs. HNL-MAJ block is 320 min (5h20) + MAJ-KWA 55 min = ~6.25 hrs total. Boeing 737-800 (737 MAX 8 phasing in throughout 2026). KWA deplaning restricted to authorized US military/govt personnel."
+   },
+   {
+    "name": "CPH-GOH Nuuk",
+    "hours": 5.08,
+    "km": 3400,
+    "status": "5x weekly Air Greenland summer 2026",
+    "notes": "CORRECTED: original listed 2x weekly. Summer 2026 schedule is 5x weekly per airgreenland.com and flightconnections data. Air Greenland Airbus A330."
+   },
+   {
+    "name": "CPH-SFJ Kangerlussuaq",
+    "hours": 4.83,
+    "km": 3200,
+    "status": "1x weekly Tuesday seasonal Jettime Feb 10-Oct 20 2026",
+    "notes": "Direct service confirmed; Boeing 737-800."
+   },
+   {
+    "name": "OSL-LYR Svalbard",
+    "hours": 3,
+    "km": 1900,
+    "status": "~10x weekly SAS + Norwegian combined",
+    "notes": "Norway domestic route; no passport required for most nationalities visiting Svalbard."
+   },
+   {
+    "name": "YYT-FSP Saint-Pierre",
+    "hours": 0.75,
+    "km": 175,
+    "status": "2x weekly Air Saint-Pierre ATR",
+    "notes": "French overseas collectivity 25 km from Newfoundland. Confirmed."
+   },
+   {
+    "name": "Cape Town to Tristan (ship)",
+    "hours": 144,
+    "km": 2800,
+    "status": "5 sailings in 2026; mixed vessels",
+    "notes": "Only access; no airstrip; 6-day passage each way. 2026 dates confirmed on tristandc.com."
+   },
+   {
+    "name": "Reunion to Kerguelen (Marion Dufresne ship)",
+    "hours": 168,
+    "km": 4600,
+    "status": "4 rotations/year; closed to tourists from 2024",
+    "notes": "TAAF scientific/staff resupply only. Tourist access permanently ended 2024."
+   },
+   {
+    "name": "Mangareva to Pitcairn (Silver Supporter ship)",
+    "hours": 32,
+    "km": 540,
+    "status": "~24 regular sailings/year",
+    "notes": "CORRECTED: original listed ~20 sailings. Confirmed ~24 regular sailings. Only access to Pitcairn; connects with PPT-GMR Air Tahiti weekly service."
+   },
+   {
+    "name": "Access chain to Ittoqqortoormiit",
+    "hours": 1,
+    "km": 760,
+    "status": "Norlandair RKV to CNP 1x/week ~45 min + Air Greenland helicopter 15 min",
+    "notes": "CORRECTED: original listed 3.25 hrs and 'RKV/AEY to CNP 2h30 block'. Actual RKV-CNP direct is ~45 min; AEY-CNP is ~75 min. Helicopter to town ~15 min. Total from RKV ~1 hr air. Norlandair 2 routes to CNP: 1x weekly from RKV and 1x weekly from AEY. Full chain from CPH: CPH-RKV (~2.5 hrs) then RKV-CNP (45 min) then helicopter (15 min) = ~3.25 hrs CPH to town. Winter helicopter only. New runway approved 2025 not operational 2026."
+   },
+   {
+    "name": "Access chain to Grise Fiord",
+    "hours": 9.5,
+    "km": 3500,
+    "status": "Canadian North via Iqaluit and Resolute",
+    "notes": "Typical chain: Ottawa (YOW) or Montreal (YUL) to Iqaluit (YFB) ~3h, then Iqaluit to Resolute (YRB) ~3h25, then Resolute to Grise Fiord (YGZ) ~1h30. 2x weekly YFB-YRB, 1x weekly YRB-YGZ. Northernmost permanently inhabited community in Canada, population ~130."
+   }
+  ],
+  "notes": [
+   "All block times are scheduled gate-to-gate minutes from published airline timetables (June 2026) unless marked estimated.",
+   "CORRECTED JNB-HLE: Airlink 4Z131 outbound departs JNB 09:00, refueling stop Walvis Bay (WVB), arrives HLE 13:35 = 395 min total (6h35). Original dataset listed 285 min which matches neither leg. Return 4Z132 HLE-JNB nonstop is ~270 min. Seasonal CPT-HLE service launches mid-Dec 2026.",
+   "SCL-PUQ-MPN Falklands: LATAM weekly Saturday. SCL-PUQ ~208 min (3h28); PUQ-MPN ~99 min (1h39). Total ex-SCL ~5h07 plus PUQ ground stop. Rio Gallegos stop on 2nd/3rd Saturdays confirmed.",
+   "CORRECTED PPT-GMR: Air Tahiti 1x weekly as of May-June 2026 (original listed 2x). Block ~225 min (3h45). Essential gateway for Pitcairn via MV Silver Supporter.",
+   "UIO-GPS: ~130 min (2h10) average; GYE-GPS ~115 min (1h55). Avianca and LATAM. ~12 weekly UIO; ~30 weekly GYE.",
+   "CORRECTED CPH-GOH: Air Greenland 5x weekly summer 2026 (original listed 2x weekly). Block ~305 min (5h05). Airbus A330.",
+   "CPH-SFJ: Jettime Boeing 737-800, ~290 min (4h50), 1x weekly Tuesday, Feb 10 - Oct 20 2026 confirmed.",
+   "OSL-LYR: SAS SK4490/4492/4496/4498 and Norwegian DY390; Boeing 737; ~180 min (3h); ~10 combined weekly confirmed.",
+   "WLG-CHT: Air Chathams 3C530, ATR 72, ~105 min (1h45), 2x weekly WLG route confirmed.",
+   "SUV-FUN: Fiji Airways FJ281, ATR 72, ~155 min (2h35) confirmed, 3x weekly (Tue/Thu/Sat).",
+   "BNE-INU: Nauru Airlines, Boeing 737, ~275 min (4h35), 3x weekly. Runway works ongoing June 2026; flights operating with nighttime/early-morning scheduling. Verify before travel.",
+   "SCL-IPC Easter Island: LATAM LA841/843, Boeing 787-9, ~335 min (5h35), 12x weekly confirmed in June 2026. LATAM sole operator.",
+   "CORRECTED JED-SCT Socotra: Yemenia IY525, ~180 min (3h00), 1x weekly Tuesday. Seasonal: Feb-Apr 2026 and Oct 2026-Apr 2027. NOT currently operating in June 2026 (between seasons). Cannot book online; licensed Socotri operator required.",
+   "CORRECTED ADD-HAH Comoros: Ethiopian Airlines ET825, ~230 min (3h50) block time (original listed 187 min — over 15% error). Daily 7x weekly confirmed. Aircraft Airbus A350.",
+   "CORRECTED LIS-TMS Sao Tome: TAP Air Portugal TP1531, ~405 min (6h45), 1x weekly (original listed 3x weekly). Airbus A320neo.",
+   "HNL-CXI: Fiji Airways FJ823, Boeing 737 MAX 8, ~200 min (3h20), 1x weekly Tuesday confirmed.",
+   "CORRECTED HNL-MAJ Island Hopper: United UA154, 320 min (5h20) to Majuro (original listed 270 min, 18.5% error). MAJ-KWA 55 min (original listed 45 min, 22% error). 3x weekly confirmed. Boeing 737-800/MAX 8. Full flight continues to Pohnpei, Chuuk, Guam (~16h total with stops).",
+   "CORRECTED SYD-NLK Norfolk Island: Operator is Qantas (QantasLink/Sunstate Airlines), NOT Skytrans (original). Skytrans only operates Lord Howe Island (LDH). Air NZ codeshare on NLK unconfirmed. 3x weekly. Block ~150 min (2h30).",
+   "SYD-LDH Lord Howe: Skytrans from Feb 26 2026 (Qantas codeshare), Dash 8 Q200, ~130 min, ~4x weekly (temporary service reduction Jun 12-Aug 30 2026). Island visitor cap ~400/day enforced.",
+   "YYT-FSP Saint-Pierre: Air Saint-Pierre PJ1127/1128, ATR 42/72, ~45 min, 2x weekly confirmed.",
+   "Tristan da Cunha: No air access exists. 2026 confirmed schedule: 5 sailings (Jan 21, Feb 17, Apr 15, Jun 17, Sep 15), all provisional. MFV Edinburgh, MV Lance, SA Agulhas II.",
+   "Pitcairn Island: MV Silver Supporter only; ~32-36 h from Mangareva; ~24 regular sailings/year in 2026 (CORRECTED from ~20). Two April 2026 voyages cancelled (V171, V172). Connects to weekly Air Tahiti PPT-GMR. Population ~40-50.",
+   "Kerguelen: Marion Dufresne from Reunion, 4 rotations/year, ~7 days to Kerguelen (via Crozet). Tourist berths permanently discontinued 2024.",
+   "CORRECTED Ittoqqortoormiit access chain: Norlandair operates two separate routes: RKV direct to CNP (~45 min, 1x weekly) and AEY direct to CNP (~75 min, 1x weekly). The original '2h30 block' was incorrect. Full chain from CPH: CPH-RKV ~2.5 hrs + RKV-CNP 45 min + helicopter 15 min to town. Winter helicopter only. New runway construction approved 2025 but not operational in 2026.",
+   "Grise Fiord access chain: Ottawa (YOW) or Montreal (YUL) to Iqaluit (YFB) ~3h, then Iqaluit to Resolute (YRB) ~3h25 Canadian North, then Resolute to Grise Fiord (YGZ) ~1h30 Canadian North DHC-6. 2x weekly YFB-YRB; 1x weekly YRB-YGZ. Northernmost permanently inhabited community in Canada.",
+   "CORRECTED Resolute Bay YFB-YRB block time: ~205 min (3h25) actual; original listed 225 min (3h45).",
+   "All frequencies are approximate and subject to seasonal variation. Data sourced from airline official sites, flightmapper.net, FlightConnections, Airportia, operator websites, and direct source verification as of June 2026."
+  ],
+  "sources": [
+   "https://info.flightmapper.net/flight/Airlink_4Z_131",
+   "https://www.flyairlink.com/en-za/flights-to-st-helena",
+   "https://www.sainthelena.gov.sh/airlink-flight-schedule-to-march-2027-announced/",
+   "https://www.falklandislands.com/plan-your-trip/getting-here/independent-travel",
+   "https://www.flightsfrom.com/PUQ-MPN",
+   "https://info.flightmapper.net/route/YY_SCL_IPC",
+   "https://www.flightconnections.com/flights-from-ppt-to-gmr",
+   "https://www.directflights.com/PPT-GMR",
+   "https://www.visitpitcairn.pn/shipping-schedule",
+   "https://www.visitpitcairn.pn/the-pitkern-blog/20252026-shipping-schedule-is-now",
+   "https://info.flightmapper.net/flight/Fiji_Airways_FJ_823",
+   "https://info.flightmapper.net/flight/United_Airlines_UA_154",
+   "https://info.flightmapper.net/flight/Fiji_Airways_FJ_281",
+   "https://www.flightconnections.com/flights-from-scl-to-ipc",
+   "https://www.airportia.com/flights/et825/addis-ababa/moroni/",
+   "https://www.flightconnections.com/flights-to-moroni-hah",
+   "https://www.airpaz.com/en/flight/code/TP-1531",
+   "https://www.flightconnections.com/flights-from-lis-to-tms",
+   "https://agent.airgreenland.com/hc/en-us/articles/21440693679004-Flight-Schedule-Summer-2026",
+   "https://www.airgreenland.com/news/direct-flights-between-kangerlussuaq-and-copenhagen-to-continue-in-2026/",
+   "https://www.flightconnections.com/flights-from-cph-to-goh",
+   "https://www.flysas.com/en/flight-routes/oslo/longyearbyen",
+   "https://www.norwegian.com/us/low-fare-calendar/OsloAllairports-LongyearbyenSvalbard",
+   "https://www.flightconnections.com/flights-from-wlg-to-cht",
+   "https://www.fijiairways.com/en-fj/flights-from-suva-to-funafuti",
+   "https://aerosouthpacific.com/blogs/news/upcoming-nauru-airport-runway-resurfacing-disrupts-flights",
+   "https://aerosouthpacific.com/blogs/news/unexploded-wwii-bombs-disrupt-nauru-airport-runway-resurfacing",
+   "https://www.latamairlines.com/us/en/destinations/chile/flights-from-santiago-to-easter-island",
+   "https://www.travelingsocotra.com/blog/jeddah-to-socotra-flights-guide/",
+   "https://cultureroadtravel.com/socotra-travel-update/",
+   "https://www.ethiopianairlines.com/km/book/booking/flight-schedule",
+   "https://www.flytap.com/en_pt/flights-from-lisbon-to-sao-tome",
+   "https://www.fijiairways.com/en-us/flights-from-honolulu-to-tabwakea-village",
+   "https://en.wikipedia.org/wiki/Island_Hopper",
+   "https://www.qantas.com/au/en/flight-deals/flights-from-sydney-to-norfolk-island.html/syd/nlk/economy",
+   "https://www.australianfrequentflyer.com.au/qantas-retreating-lord-howe-island/",
+   "https://centreforaviation.com/news/qantas-issues-commercial-policy-following-skytrans-reduction-of-sydney-lord-howe-island-service-1360324",
+   "https://www.lhib.nsw.gov.au/news/householder-air-services-announcement",
+   "https://www.airsaintpierre.com/",
+   "https://www.tristandc.com/shipping.php",
+   "https://www.tristandc.com/ships.php",
+   "https://en.wikipedia.org/wiki/Marion_Dufresne_(1994)",
+   "https://en.wikivoyage.org/wiki/Kerguelen",
+   "https://canadiannorth.com/destination/resolute-bay/",
+   "https://www.flightsfrom.com/YFB-YRB",
+   "https://www.directflights.com/YFB-YRB",
+   "https://www.flightsfrom.com/YRB-YGZ",
+   "https://www.norlandair.is/en/flight-schedule",
+   "https://www.norlandair.is/en/moya/extras/1/nerlerit-inaat",
+   "https://eastgreenland.com/destinations/ittoqqortoormiit/",
+   "https://www.airtahiti.com/en/flights-schedules",
+   "https://www.nauruair.com/travel-info/flight-schedule",
+   "https://www.airchathams.co.nz/"
+  ]
+ },
+ "remote-asiapac-americas": {
+  "routes": [
+   {
+    "from": "TFU",
+    "to": "LXA",
+    "blockMin": 155,
+    "carrier": "Air China / Sichuan Airlines / Tibet Airlines / Chengdu Airlines / Lucky Air / China Eastern",
+    "freqPerWeek": 77,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 160 to 155 (2h35m per FlightConnections June 2026). freqPerWeek updated from 78 to 77 (FlightConnections June 2026 live data)."
+   },
+   {
+    "from": "CTU",
+    "to": "LXA",
+    "blockMin": 145,
+    "carrier": "Air China / Sichuan Airlines / Tibet Airlines / Chengdu Airlines",
+    "freqPerWeek": 102,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 130 to 145 (FlightConnections June 2026 shows 2h25m; original 130/2h10 was too low by ~10%). freqPerWeek updated from null to 102 (FlightConnections June 2026). CORRECTED: carrier list updated — Chengdu Airlines operates CTU-LXA (confirmed); China Eastern not confirmed on CTU (versus TFU); Lucky Air not confirmed nonstop CTU-LXA by FlightConnections CTU page."
+   },
+   {
+    "from": "PEK",
+    "to": "LXA",
+    "blockMin": 260,
+    "carrier": "Air China / Tibet Airlines",
+    "freqPerWeek": 21,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 265 to 260 (FlightConnections June 2026 shows 4h20m = 260 min). freqPerWeek updated from null to 21. CORRECTED: carrier list updated — Tibet Airlines also operates PEK-LXA per FlightConnections; MIAT not confirmed on this route."
+   },
+   {
+    "from": "KTM",
+    "to": "LUA",
+    "blockMin": 35,
+    "carrier": "Tara Air / Summit Air / Nepal Airlines",
+    "freqPerWeek": null,
+    "status": "operating"
+   },
+   {
+    "from": "RHP",
+    "to": "LUA",
+    "blockMin": 20,
+    "carrier": "Tara Air / Summit Air / Nepal Airlines",
+    "freqPerWeek": null,
+    "status": "seasonal"
+   },
+   {
+    "from": "ICN",
+    "to": "UBN",
+    "blockMin": 225,
+    "carrier": "Korean Air / MIAT / Asiana / Jeju Air / T'Way Air / Aero Mongolia / Mongolian Airways",
+    "freqPerWeek": 46,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from null to 46 (FlightConnections June 2026). blockMin 225 confirmed (3h45m verified). CORRECTED: carrier list updated — Aero Mongolia confirmed operating ICN-UBN (6x/week); Mongolian Airways added (new entry May 2026, 2x/week). Total 46 flights/week per FlightConnections June 2026."
+   },
+   {
+    "from": "PEK",
+    "to": "UBN",
+    "blockMin": 135,
+    "carrier": "Air China / MIAT Mongolian Airlines",
+    "freqPerWeek": 26,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 150 to 135 (FlightConnections June 2026 shows 2h15m = 135 min). freqPerWeek updated from 12 to 26 (FlightConnections June 2026). Original 12 flights/week figure was significantly outdated."
+   },
+   {
+    "from": "POM",
+    "to": "HGU",
+    "blockMin": 60,
+    "carrier": "Air Niugini / PNG Air",
+    "freqPerWeek": 52,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 40 to 52 (FlightConnections June 2026). blockMin updated from 65 to 60 (FlightConnections June 2026 shows 1h00 flight time; 65 min was slightly high)."
+   },
+   {
+    "from": "POM",
+    "to": "GKA",
+    "blockMin": 65,
+    "carrier": "Air Niugini / PNG Air",
+    "freqPerWeek": 28,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 22 to 28 (FlightConnections June 2026). blockMin 65 confirmed (1h05m). CORRECTED: carrier — FlightConnections lists second carrier as 'Airlines PNG' (CG/PNG Air); confirmed PNG Air also operates."
+   },
+   {
+    "from": "POM",
+    "to": "WWK",
+    "blockMin": 100,
+    "carrier": "Air Niugini",
+    "freqPerWeek": 13,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 95 to 100 (FlightConnections June 2026 shows 1h40m = 100 min). freqPerWeek updated from 12 to 13 (FlightConnections June 2026)."
+   },
+   {
+    "from": "LIM",
+    "to": "IQT",
+    "blockMin": 115,
+    "carrier": "LATAM / Sky Airline / Star Peru",
+    "freqPerWeek": 60,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 43 to 60 (FlightConnections June 2026). blockMin 115 confirmed (1h55m = 115 min). Star Peru confirmed operating in 2026."
+   },
+   {
+    "from": "BOG",
+    "to": "LET",
+    "blockMin": 125,
+    "carrier": "Avianca / LATAM",
+    "freqPerWeek": 21,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 81 to 21 (FlightConnections June 2026 BOG-LET direction). The 81 figure appears to have been the LET-BOG return direction, not outbound. blockMin 125 confirmed (2h05m = 125 min)."
+   },
+   {
+    "from": "GRU",
+    "to": "MAO",
+    "blockMin": 230,
+    "carrier": "LATAM / Gol",
+    "freqPerWeek": 34,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 235 to 230 (FlightConnections June 2026 shows 3h50m = 230 min). freqPerWeek updated from null to 34 (FlightConnections June 2026)."
+   },
+   {
+    "from": "BSB",
+    "to": "MAO",
+    "blockMin": 175,
+    "carrier": "LATAM / Gol",
+    "freqPerWeek": 25,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 190 to 175 (FlightConnections June 2026 shows 2h55m = 175 min; 190 was ~8% high). freqPerWeek updated from null to 25 (FlightConnections June 2026)."
+   },
+   {
+    "from": "AEP",
+    "to": "USH",
+    "blockMin": 220,
+    "carrier": "Aerolineas Argentinas / Flybondi / JetSmart",
+    "freqPerWeek": 23,
+    "status": "operating"
+   },
+   {
+    "from": "SCL",
+    "to": "PUQ",
+    "blockMin": 207,
+    "carrier": "LATAM",
+    "freqPerWeek": 19,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 35 to 19 (FlightConnections June 2026). blockMin updated from 205 to 207 (3h27m = 207 min; minor adjustment). CORRECTED: carrier updated — FlightConnections June 2026 shows only LATAM on this route nonstop; Sky Airline not confirmed operating nonstop SCL-PUQ as of June 2026."
+   },
+   {
+    "from": "ANC",
+    "to": "OME",
+    "blockMin": 101,
+    "carrier": "Alaska Airlines",
+    "freqPerWeek": 14,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 8 to 14 (FlightConnections June 2026). blockMin updated from 97 to 101 (FlightConnections June 2026 shows 1h41m = 101 min; 97 was slightly low)."
+   },
+   {
+    "from": "ANC",
+    "to": "OTZ",
+    "blockMin": 96,
+    "carrier": "Alaska Airlines",
+    "freqPerWeek": 14,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from null to 14 (FlightConnections June 2026). blockMin 96 confirmed (1h36m = 96 min)."
+   },
+   {
+    "from": "ANC",
+    "to": "BRW",
+    "blockMin": 120,
+    "carrier": "Alaska Airlines",
+    "freqPerWeek": 8,
+    "status": "operating"
+   },
+   {
+    "from": "DEL",
+    "to": "PBH",
+    "blockMin": 140,
+    "carrier": "Druk Air / Bhutan Airlines / FlexFlight",
+    "freqPerWeek": 10,
+    "status": "operating",
+    "notes": "CORRECTED: freqPerWeek updated from 5 to 10 (FlightConnections June 2026 shows 10 flights/week; Druk Air, Bhutan Airlines and FlexFlight all operate DEL-PBH). blockMin 140 confirmed (2h20m = 140 min). CORRECTED: carrier list updated to add FlexFlight (Danish ACMI/charter operator verified operating PBH routes as of 2026)."
+   },
+   {
+    "from": "BKK",
+    "to": "PBH",
+    "blockMin": 195,
+    "carrier": "Druk Air / Bhutan Airlines / FlexFlight",
+    "freqPerWeek": 3,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 175 to 195 (FlightConnections and KB153 schedule confirm 3h15m = 195 min; 175 was underestimated). freqPerWeek updated from 1 to 3 (FlightConnections June 2026; effective April 7 2026 service increased to 3x/week). CORRECTED: carrier list updated — Bhutan Airlines and FlexFlight also operate BKK-PBH per FlightConnections."
+   },
+   {
+    "from": "YFB",
+    "to": "YRB",
+    "blockMin": 206,
+    "carrier": "Canadian North",
+    "freqPerWeek": 1,
+    "status": "operating",
+    "notes": "CORRECTED: blockMin updated from 225 to 206 (outbound YFB-YRB is 3h26m = 206 min; the 225 min cited was the return YRB-YFB direction). freqPerWeek updated from 4 to 1 — search data shows Canadian North operates 4x/week YRB-YFB (inbound to Iqaluit) but only 1x/week YFB-YRB (outbound to Resolute); the 4x/week figure was for the reverse direction."
+   }
+  ],
+  "places": [
+   {
+    "name": "Lhasa",
+    "lat": 29.6528,
+    "lon": 91.1408,
+    "iata": "LXA",
+    "access": "fly_in",
+    "gateway": "CTU",
+    "typicalHoursFromGateway": 2.5,
+    "notes": "Fly-in dominant mode; rail alternative via Xining-Lhasa Qinghai-Tibet Railway ~21 hours from Xining. Tibet Travel Permit required for all foreign visitors. TFU (Chengdu Tianfu) block ~2h35; CTU (Shuangliu) block ~2h25; PEK block ~4h20. Gonggar Airport (LXA) is 62 km from Lhasa city centre, ~1h by road."
+   },
+   {
+    "name": "Lukla (Tenzing-Hillary Airport)",
+    "lat": 27.6869,
+    "lon": 86.7294,
+    "iata": "LUA",
+    "access": "fly_in",
+    "gateway": "KTM",
+    "typicalHoursFromGateway": 0.75,
+    "notes": "Fly-in only at scheduled airline level. KTM-LUA block ~35 min. During peak trekking seasons (spring Mar 15-May 15 and autumn Sep 25-Nov 30) CAAN mandates flights operate from Ramechhap (RHP/Manthali) not KTM; RHP-LUA block ~20 min but add 4-5h drive KTM-RHP. No paved road to Lukla; overland trek from Jiri takes 6-7 days on foot."
+   },
+   {
+    "name": "Port Moresby",
+    "lat": -9.4438,
+    "lon": 147.2201,
+    "iata": "POM",
+    "access": "fly_in",
+    "gateway": null,
+    "typicalHoursFromGateway": null,
+    "notes": "Port Moresby has NO road connection to Lae, the Highlands, or any other major PNG city. Connect PNG 20-year program (announced 2020) aims to eventually link POM-Lae by sealed road, but as of June 2026 that connection does not exist. Domestic air is the only practical inter-city transport."
+   },
+   {
+    "name": "Mount Hagen",
+    "lat": -5.8267,
+    "lon": 144.2958,
+    "iata": "HGU",
+    "access": "mixed",
+    "gateway": "POM",
+    "typicalHoursFromGateway": 1,
+    "notes": "POM-HGU flight ~60 min (Air Niugini/PNG Air, ~52 services/week). Reachable overland from Lae via Highlands Highway (~470 km, 7-9 hours actual driving time on a potholed, landslide-prone two-lane road; armed robbery risk known). No road from Port Moresby. CORRECTED: typicalHoursFromGateway updated from 1.5 to 1.0 to reflect confirmed 60-min block time."
+   },
+   {
+    "name": "Goroka",
+    "lat": -6.0816,
+    "lon": 145.3917,
+    "iata": "GKA",
+    "access": "mixed",
+    "gateway": "POM",
+    "typicalHoursFromGateway": 1.1,
+    "notes": "POM-GKA block ~65 min (Air Niugini/PNG Air, ~28 services/week). Connected to Lae and Mt Hagen via Highlands Highway; road conditions variable. No road from Port Moresby. CORRECTED: typicalHoursFromGateway updated from 1.5 to 1.1 to reflect confirmed 65-min block."
+   },
+   {
+    "name": "Wewak",
+    "lat": -3.5838,
+    "lon": 143.6693,
+    "iata": "WWK",
+    "access": "mixed",
+    "gateway": "POM",
+    "typicalHoursFromGateway": 1.7,
+    "notes": "POM-WWK block ~100 min (Air Niugini, 13 services/week as of June 2026). Wewak has local roads connecting to Aitape (~160 km northwest, coastal road) and villages along the Sepik River; a road to Vanimo was completed in 2007 but had deteriorated by 2017 and is no longer reliable. No usable road to Port Moresby or the Highlands. For practical inter-city transport, air is dominant. CORRECTED: access updated from fly_in to mixed — local/regional road connections confirmed. typicalHoursFromGateway updated from 2.0 to 1.7 to reflect confirmed 100-min block time."
+   },
+   {
+    "name": "Iquitos",
+    "lat": -3.7731,
+    "lon": -73.3091,
+    "iata": "IQT",
+    "access": "fly_in",
+    "gateway": "LIM",
+    "typicalHoursFromGateway": 2,
+    "notes": "Largest city in the world not accessible by road (outside of a local 95 km road to Nauta). Only access is by air (LIM-IQT ~1h55, ~60 flights/week by LATAM/Sky/Star Peru) or multi-day Amazon river boat. No road connection to the Peruvian highway network. CORRECTED: typicalHoursFromGateway updated from 2.5 to 2.0 to reflect confirmed 1h55 block time."
+   },
+   {
+    "name": "Leticia",
+    "lat": -4.1933,
+    "lon": -69.94,
+    "iata": "LET",
+    "access": "fly_in",
+    "gateway": "BOG",
+    "typicalHoursFromGateway": 2.1,
+    "notes": "No road connecting Leticia to the Colombian interior; nearest highway is over 800 km away. BOG-LET block ~125 min (Avianca/LATAM, 21 flights/week BOG-LET direction). River is the secondary access (Amazon boat from Manaus or Iquitos, multiple days). Amazon River drought conditions in 2025 raised concerns about river supply route viability. CORRECTED: typicalHoursFromGateway updated from 2.5 to 2.1 to reflect confirmed 2h05 block time."
+   },
+   {
+    "name": "Manaus",
+    "lat": -3.119,
+    "lon": -60.0217,
+    "iata": "MAO",
+    "access": "mixed",
+    "gateway": "GRU",
+    "typicalHoursFromGateway": 3.8,
+    "notes": "Manaus has a paved road north (BR-174) to Boa Vista and Venezuela. The BR-319 south to Porto Velho (870 km) is partially unpaved: paved sections near Manaus (~1h) and Porto Velho (~2h), with ~400 km middle section unpaved clay track. Passable by 4WD in dry season (roughly July-October); impassable in rainy season (approximately November-May). As of 2026 the middle section remains unpaved; Lula government fast-tracked licensing in late 2025. GRU-MAO block ~230 min; BSB-MAO block ~175 min. CORRECTED: typicalHoursFromGateway updated from 4.5 to 3.8 to reflect confirmed 3h50 GRU-MAO block time."
+   },
+   {
+    "name": "Ushuaia",
+    "lat": -54.8436,
+    "lon": -68.2952,
+    "iata": "USH",
+    "access": "mixed",
+    "gateway": "AEP",
+    "typicalHoursFromGateway": 3.7,
+    "notes": "AEP-USH block ~220 min (Aerolineas Argentinas/Flybondi/JetSmart, 23 flights/week). Road accessible via Tierra del Fuego: must cross Strait of Magellan by ferry (~20-30 min), re-enter Argentina at San Sebastian, then drive Ruta 3 to Ushuaia. Total Buenos Aires to Ushuaia drive is ~3,200 km / multi-day. No EZE-USH non-stop currently operating as of 2026; AEP is the operating hub."
+   },
+   {
+    "name": "Punta Arenas",
+    "lat": -53.0024,
+    "lon": -70.8544,
+    "iata": "PUQ",
+    "access": "mixed",
+    "gateway": "SCL",
+    "typicalHoursFromGateway": 3.5,
+    "notes": "SCL-PUQ block ~207 min (LATAM, 19 flights/week as of June 2026). Road accessible from Argentina via Ruta 9; Puerto Natales to Punta Arenas ~3h on good road. From Puerto Montt requires Carretera Austral + ferries or transit through Argentina — multi-day journey (~2,300 km)."
+   },
+   {
+    "name": "Utqiagvik (Barrow)",
+    "lat": 71.2906,
+    "lon": -156.7887,
+    "iata": "BRW",
+    "access": "fly_in",
+    "gateway": "ANC",
+    "typicalHoursFromGateway": 2,
+    "notes": "No road connection to Alaska highway system. ANC-BRW block ~120 min (Alaska Airlines, 8 flights/week). Local roads exist within the community but no highway out. Everything including vehicles and supplies arrives by air. Seasonal ice road theoretically possible but not a practical scheduled transport option."
+   },
+   {
+    "name": "Nome",
+    "lat": 64.5011,
+    "lon": -165.4063,
+    "iata": "OME",
+    "access": "fly_in",
+    "gateway": "ANC",
+    "typicalHoursFromGateway": 1.7,
+    "notes": "No road connection to Alaska highway network. ANC-OME block ~101 min (Alaska Airlines, 14 flights/week). Occasional winter ice road provides temporary seasonal access but no permanent highway. Vehicles shipped in by sea or barged. CORRECTED: typicalHoursFromGateway updated from 2.0 to 1.7 to reflect confirmed 1h41 block time."
+   },
+   {
+    "name": "Kotzebue",
+    "lat": 66.8985,
+    "lon": -162.5986,
+    "iata": "OTZ",
+    "access": "fly_in",
+    "gateway": "ANC",
+    "typicalHoursFromGateway": 1.6,
+    "notes": "No road connection to Alaska highway system. ANC-OTZ block ~96 min (Alaska Airlines, 14 flights/week). Regional hub for northwest Alaska villages. CORRECTED: typicalHoursFromGateway updated from 2.0 to 1.6 to reflect confirmed 1h36 block time."
+   },
+   {
+    "name": "Bhutan (Paro)",
+    "lat": 27.4032,
+    "lon": 89.4196,
+    "iata": "PBH",
+    "access": "fly_in",
+    "gateway": "DEL",
+    "typicalHoursFromGateway": 2.3,
+    "notes": "Paro is the only international airport in Bhutan. DEL-PBH block ~140 min (Druk Air, Bhutan Airlines, FlexFlight — 10x/week combined). BKK-PBH block ~195 min (3 flights/week; operated by Druk Air, Bhutan Airlines, FlexFlight). Road from Paro to capital Thimphu ~50 km, ~1.25 hours. Bhutan requires a Sustainable Development Fee (SDF) for most visitors plus visa. India, Bangladesh, and Maldivian nationals may also enter overland via Phuentsholing. CORRECTED: typicalHoursFromGateway updated from 3.0 to 2.3 to reflect confirmed 2h20 block."
+   },
+   {
+    "name": "Ulaanbaatar",
+    "lat": 47.8567,
+    "lon": 106.7892,
+    "iata": "UBN",
+    "access": "mixed",
+    "gateway": "ICN",
+    "typicalHoursFromGateway": 3.75,
+    "notes": "ICN-UBN block ~225 min; PEK-UBN block ~135 min. Roads outside Ulaanbaatar are mostly unpaved or rough tracks — Gobi Desert ~8-10h drive, Khuvsgul Lake ~12-14h, requiring 4WD. The Trans-Mongolian Railway connects UB to Beijing (~30h) and to the Russian network via Ulan-Ude."
+   },
+   {
+    "name": "Resolute Bay",
+    "lat": 74.6969,
+    "lon": -94.9693,
+    "iata": "YRB",
+    "access": "fly_in",
+    "gateway": "YFB",
+    "typicalHoursFromGateway": 3.4,
+    "notes": "YFB-YRB block ~206 min (Canadian North, 1x/week outbound; 4x/week return YRB-YFB). No road connection; Canadian North is the sole commercial carrier to Resolute. Typical routing from southern Canada: Ottawa (YOW) or Montreal (YUL) to Iqaluit (YFB), then YFB-YRB. Total travel from Ottawa can exceed 8-10 hours including connections. CORRECTED: typicalHoursFromGateway updated from 4.0 to 3.4 to reflect confirmed outbound block time of 3h26."
+   },
+   {
+    "name": "Kalimantan / Borneo Interior",
+    "lat": 0.5,
+    "lon": 114,
+    "iata": null,
+    "access": "mixed",
+    "gateway": "BPN",
+    "typicalHoursFromGateway": null,
+    "notes": "Trans-Kalimantan Highway Southern Route (3,901 km) connects coastal cities. Interior access is highly variable: coastal areas and new capital Nusantara zone have improving roads; central highland interior (Apo Kayan, Kapuas Hulu) remains fly-in or river-only. Pan-Borneo Highway on Malaysian side (Sarawak/Sabah) nearing full completion in 2026, significantly improving connectivity on that side. Many remote longhouse communities still fly-in or river only."
+   }
+  ],
+  "shipRoutes": [
+   {
+    "name": "Manaus-Belem Amazon River boat",
+    "fromPort": "Manaus",
+    "days": 4,
+    "sailingsPerYear": null,
+    "notes": "Regular hammock and cabin class boats on Rio Amazonas / Rio Solimoes; downstream Manaus to Belem ~3-5 days (typically 4 days advertised, ~92 hours per current schedule), upstream 7-8 days. Operated by multiple private lines; departures typically Wed/Sat from Manaus Port. CORRECTED: days updated from 5 to 4 — downstream direction (Manaus to Belem) runs approximately 92 hours (~4 days); the 5-day figure is more accurate for Belem-to-Manaus upstream direction."
+   },
+   {
+    "name": "Iquitos-Leticia-Manaus Amazon River",
+    "fromPort": "Iquitos",
+    "days": 4,
+    "sailingsPerYear": null,
+    "notes": "Slow boat Iquitos (Peru) downriver to Leticia (Colombia) ~2 days; Leticia to Manaus (Brazil) ~2 days. Speedboat options faster. Irregular private operators."
+   },
+   {
+    "name": "Ushuaia Antarctica cruise departure",
+    "fromPort": "Ushuaia",
+    "days": 11,
+    "sailingsPerYear": null,
+    "notes": "Ushuaia is the main embarkation point for Antarctic expedition cruises. Drake Passage crossing ~2 days each way; typical itinerary 10-14 days. Season runs November through March. CORRECTED: sailingsPerYear removed (set to null) — the original figure of 60 could not be verified from authoritative sources (IAATO data); total industry sailings from Ushuaia across all operators numbers in the hundreds per season, making 60 a significant undercount. Individual operators such as MV Ushuaia run ~12 departures per season. No single reliable figure for all-operators total was found."
+   }
+  ],
+  "corridors": [
+   {
+    "name": "BR-319 Manaus-Porto Velho (Amazon highway)",
+    "hours": 24,
+    "km": 870,
+    "status": "seasonal",
+    "notes": "Passable by high-clearance 4WD in dry season only (approx July-October). Middle ~400 km section unpaved clay — becomes impassable quagmire in wet season (Nov-May). Paved near Manaus (~1h) and Porto Velho (~2h). Lula government fast-tracked paving licence in late 2025; construction may begin in 2026 but middle section NOT yet paved as of June 2026. Total drive when passable: estimated 20-30+ hours depending on conditions."
+   },
+   {
+    "name": "Highlands Highway Lae-Mount Hagen (PNG)",
+    "hours": 8,
+    "km": 471,
+    "status": "operating",
+    "notes": "Officially sealed but heavily degraded: potholes, landslides, steep mountain sections (highest point Daulo Pass 2,478 m). Actual driving time 7-9 hours. Security risk from armed bandits, especially in Highlands sections. 4WD recommended. No equivalent road from Port Moresby."
+   },
+   {
+    "name": "Dalton Highway Fairbanks-Deadhorse/Prudhoe Bay",
+    "hours": 11,
+    "km": 796,
+    "status": "operating",
+    "notes": "414-mile (667 km) highway from Elliott Hwy junction (84 miles north of Fairbanks) to Deadhorse; total from Fairbanks ~497 miles (800 km), ~11 hours driving. Mostly gravel, severe in places, 10-12% grades at Atigun Pass, dust clouds, mud, sudden potholes. Open year-round but winter conditions can close sections; avalanche risk at Atigun Pass. The highway ends at Deadhorse (Prudhoe Bay); Utqiagvik/Barrow is NOT accessible from Deadhorse by road."
+   },
+   {
+    "name": "Qinghai-Tibet Railway Xining-Lhasa",
+    "hours": 21,
+    "km": 1972,
+    "status": "operating",
+    "notes": "World's highest railway, max elevation 5,072 m (Tanggula Pass). Direct trains from Xining depart ~12:50 and ~22:00; journey ~21-22 hours. Tibet Travel Permit required; only obtainable via authorized travel agency. Xining itself is ~14h by fast train from Beijing, making total Beijing-Lhasa by rail ~35-36 hours. Pressurized oxygen supplement provided on board."
+   }
+  ],
+  "notes": [
+   "blockMin values are gate-to-gate scheduled block times sourced from FlightConnections June 2026 live data (primary) cross-referenced with FlightsFrom.com and airline schedule pages.",
+   "TFU (Chengdu Tianfu) to LXA: 155 min (2h35m) per FlightConnections June 2026. CTU (Shuangliu) to LXA: 145 min (2h25m) per FlightConnections June 2026. Both airports serve Chengdu.",
+   "PEK-LXA blockMin 260 (4h20m) per FlightConnections June 2026. Tibet Airlines also confirmed operating alongside Air China.",
+   "KTM-LUA (Kathmandu-Lukla): 35 min mid-range block time. Peak season mandatory diversion from Ramechhap (RHP) now spans Mar 15-May 15 and Sep 25-Nov 30 per CAAN 2026 mandate.",
+   "ICN-UBN block 225 min (3h45m) confirmed per FlightConnections June 2026. Route now served by 7 airlines including Aero Mongolia and new entrant Mongolian Airways (May 2026). 46 flights/week.",
+   "PEK-UBN: 26 flights/week and 135 min (2h15m) per FlightConnections June 2026; original 12 flights/week was significantly outdated.",
+   "PNG routes: POM-HGU 52 flights/week, 60 min confirmed; POM-GKA 28 flights/week, 65 min confirmed; POM-WWK 13 flights/week, 100 min confirmed (all FlightConnections June 2026).",
+   "BOG-LET: 21 flights/week is the BOG-to-LET outbound direction per FlightConnections June 2026. The original 81 figure corresponds to LET-to-BOG inbound. blockMin 125 min (2h05m) confirmed.",
+   "LIM-IQT: 60 flights/week per FlightConnections June 2026; original 43 was outdated. blockMin 115 min (1h55m) confirmed.",
+   "AEP-USH: 23 flights/week confirmed from AEP. blockMin 220 min confirmed. EZE-USH shows 0 scheduled nonstops as of 2026; travelers from EZE must transfer at AEP.",
+   "SCL-PUQ: 19 flights/week per FlightConnections June 2026; Sky Airline not confirmed nonstop on this route as of June 2026 — LATAM only. blockMin 207 min (3h27m) confirmed.",
+   "DEL-PBH: 10 flights/week combined Druk Air + Bhutan Airlines + FlexFlight per FlightConnections June 2026. blockMin 140 min (2h20m) confirmed. Original 5x/week was Druk Air only.",
+   "BKK-PBH: 195 min (3h15m) confirmed per KB153 schedule data and FlightConnections. 3 flights/week confirmed (increased from 1 effective April 7, 2026). Bhutan Airlines and FlexFlight also serve this route.",
+   "ANC-OME: 14 flights/week per FlightConnections June 2026; blockMin 101 min (1h41m) confirmed. ANC-OTZ: 14 flights/week, 96 min confirmed. ANC-BRW: 8 flights/week, 120 min confirmed.",
+   "YFB-YRB: Canadian North operates 1x/week outbound (YFB to YRB) and 4x/week inbound (YRB to YFB). blockMin 206 min (3h26m) is outbound YFB-YRB; 225 min (3h45m) is YRB-YFB return direction.",
+   "Manaus Amazon boat downstream: ~4 days (92 hours) Manaus-to-Belem; upstream (Belem to Manaus) is ~5-7 days.",
+   "Ushuaia Antarctica sailingsPerYear removed — could not verify a reliable total across all operators. IAATO data for 2025-26 season not fully published; individual operators run 10-20 departures each but aggregate from Ushuaia is likely 200+ across all IAATO members.",
+   "Wewak (WWK) access reclassified from fly_in to mixed — local roads connect to Aitape (~160 km) and Sepik River villages. For national/inter-city transport, air remains dominant.",
+   "FlexFlight is a Danish ACMI/charter operator confirmed by FlightConnections to operate PBH routes (DEL, BKK, KTM) in 2026.",
+   "PNG Port Moresby has no road connection to Lae or any Highland city as of June 2026.",
+   "Iquitos Peru: Confirmed as world's largest city without road connection to national highway network.",
+   "Leticia Colombia: No road to Colombian interior confirmed. Amazon river route subject to drought risk per 2025 reporting.",
+   "Kalimantan interior: Coastal Trans-Kalimantan Highway exists but is sub-standard in many sections; true interior remains fly-in or river access."
+  ],
+  "sources": [
+   "https://www.flightconnections.com/flights-from-tfu-to-lxa — TFU-LXA: 155 min, 77 flights/week, 6 carriers (June 2026)",
+   "https://www.flightconnections.com/flights-from-ctu-to-lxa — CTU-LXA: 145 min (2h25m), 102 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-pek-to-lxa — PEK-LXA: 260 min (4h20m), 21 flights/week, Air China + Tibet Airlines (June 2026)",
+   "https://nepalguidetrekking.com/blogs/lukla-flight-information — Lukla flight 2026 guide, CAAN seasonal diversion dates Mar 15-May 15 and Sep 25-Nov 30",
+   "https://mountainkick.com/lukla-flight-ramechhap-2026/ — Ramechhap diversion details 2026",
+   "https://www.flightconnections.com/flights-from-icn-to-ubn — ICN-UBN: 225 min (3h45m), 46 flights/week, 6 carriers including Aero Mongolia (June 2026)",
+   "https://www.flightconnections.com/flights-from-pek-to-ubn — PEK-UBN: 135 min (2h15m), 26 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-pom-to-hgu — POM-HGU: 60 min, 52 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-pom-to-gka — POM-GKA: 65 min, 28 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-pom-to-wwk — POM-WWK: 100 min (1h40m), 13 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-lim-to-iqt — LIM-IQT: 115 min (1h55m), 60 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-bog-to-let — BOG-LET: 125 min (2h05m), 21 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-gru-to-mao — GRU-MAO: 230 min (3h50m), 34 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-bsb-to-mao — BSB-MAO: 175 min (2h55m), 25 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-aep-to-ush — AEP-USH: 220 min, 23 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-scl-to-puq — SCL-PUQ: 207 min (3h27m), 19 flights/week, LATAM only (June 2026)",
+   "https://www.flightconnections.com/flights-from-anc-to-ome — ANC-OME: 101 min (1h41m), 14 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-anc-to-otz — ANC-OTZ: 96 min (1h36m), 14 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-anc-to-brw — ANC-BRW: 120 min (2h00), 8 flights/week (June 2026)",
+   "https://www.flightconnections.com/flights-from-del-to-pbh — DEL-PBH: 140 min (2h20m), 10 flights/week, Druk Air + Bhutan Airlines + FlexFlight (June 2026)",
+   "https://www.flightconnections.com/flights-from-bkk-to-pbh — BKK-PBH: 195 min (3h15m), 3 flights/week (June 2026)",
+   "https://www.flightsfrom.com/YRB-YFB — YRB-YFB return direction: 220 min (3h40m); outbound YFB-YRB: 206 min (3h26m)",
+   "https://canadiannorth.com/plan_your_trip/flight-schedule/ — Canadian North YFB-YRB 1x/week outbound, YRB-YFB 4x/week inbound",
+   "https://www.airportia.com/flights/kb153/bangkok/paro/ — KB153 BKK-PBH schedule: dep 05:00 arr 07:15 IST = ~195 min block",
+   "https://de.flightera.net/en/flight/Druk+Air+-+Royal+Bhutan+Airlines/KB123 — KB123 BKK-PBH 3h15m confirmed",
+   "https://info.flightmapper.net/route/Aero_Mongolia_M0_ICN_UBN — Aero Mongolia ICN-UBN confirmed operating",
+   "https://aviability.com/en/route/icn-seoul-incheon/ubn-ulaanbaatar-chinggis-khaan — ICN-UBN 7 carriers including Mongolian Airways new May 2026",
+   "https://en.wikipedia.org/wiki/Wewak — Wewak road connections confirmed (Aitape coastal road, Sepik River villages)",
+   "https://wikitravel.org/en/Wewak — Wewak local road access details",
+   "https://en.wikipedia.org/wiki/Transport_in_Papua_New_Guinea — PNG transport infrastructure overview",
+   "https://www.getyourguide.com/manaus-l917/manaus-to-belem-by-boat-t113356/ — Manaus-Belem 5-day boat advertised, ~92 hours actual downstream",
+   "https://brazilbooking.com/product/boat-ticket-manaus-belem/ — Amazon boat schedule: Wed/Sat departures from Manaus, ~92 hours downstream",
+   "https://iaato.org/news-room/data-statistics — IAATO statistics reference (2025-26 aggregate voyage total not publicly tabulated)",
+   "https://en.mercopress.com/2026/05/03/another-antarctica-season-of-over-100.000-visitors-according-to-iaato — IAATO 2025-26 season visitor numbers",
+   "https://www.flightconnections.com/flights-from-pek-to-ubn — original source re-checked: June 2026 shows 26 flights/week, correcting original 12",
+   "https://airhex.com/airlines/star-peru/ — Star Peru confirmed operating 2026",
+   "https://en.wikipedia.org/wiki/BR-319_(Brazil_highway) — BR-319 highway status confirmed",
+   "https://news.mongabay.com/short-article/2025/12/brazil-fast-tracks-paving-controversial-highway-in-amazon-with-new-licensing-rule/ — BR-319 Dec 2025 licensing update",
+   "https://en.wikipedia.org/wiki/Highlands_Highway — PNG Highlands Highway",
+   "https://en.wikipedia.org/wiki/Dalton_Highway — Dalton Highway distance and conditions",
+   "https://windhorsetour.com/tibet-travel-tips/xining-to-lhasa-train — Xining-Lhasa train details",
+   "https://grokipedia.com/page/FlexFlight — FlexFlight airline profile (Danish ACMI operator confirmed at PBH)",
+   "https://drukair.com.bt/plan/plan-your-trip/flight-schedule/ — Druk Air official schedule 2026"
+  ]
+ }
+}

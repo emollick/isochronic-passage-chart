@@ -1,0 +1,44 @@
+{
+  "walk_kmh": 4.8,
+  "circuity": 1.25,
+  "country_kmh": {
+    "US": 95, "CA": 95, "MX": 80, "BR": 72, "AR": 75, "CL": 80, "PE": 60, "CO": 57, "VE": 65,
+    "GB": 85, "IE": 80, "FR": 100, "DE": 95, "ES": 95, "PT": 100, "IT": 88, "CH": 82, "AT": 90,
+    "NL": 82, "BE": 88, "SE": 90, "NO": 80, "FI": 80, "DK": 78, "PL": 88, "CZ": 92, "HU": 90,
+    "RO": 78, "GR": 88, "TR": 88, "RU": 76, "UA": 68, "KZ": 70, "CN": 90, "JP": 88, "KR": 88,
+    "TW": 80, "IN": 55, "PK": 78, "BD": 41, "LK": 50, "TH": 77, "VN": 51, "MY": 88, "SG": 85,
+    "ID": 55, "PH": 52, "MM": 65, "KH": 55, "LA": 60, "AU": 96, "NZ": 82, "ZA": 98, "NG": 55,
+    "KE": 57, "ET": 60, "TZ": 57, "EG": 80, "MA": 90, "DZ": 82, "TN": 78, "GH": 56, "SN": 71,
+    "CD": 55, "AO": 72, "SA": 100, "AE": 80, "QA": 82, "OM": 98, "IL": 82, "JO": 77, "IR": 88,
+    "IQ": 70, "MN": 56
+  },
+  "continent_default_kmh": { "NA": 88, "SA": 68, "EU": 88, "AF": 62, "AS": 68, "OC": 90 },
+  "offroad_kmh": 5,
+  "connection": { "dom_layover_min": 75, "intl_layover_min": 120 },
+  "arrival_overhead_min": {
+    "dom_nobag": 20, "dom_bag": 40, "intl_typical": 65,
+    "by_region_notes": "US CBP avg 18 min passport control (awt.cbp.gov); major hubs 24-32 min; +15 deplane +20 bags = 55-70 total. Schengen intra-zone ~20-30 total. Non-EU into Schengen 30-60, peaks 90+ under EES. Japan 30-60. Singapore eIACS 5-15, total 40-90. Gulf hubs 20-40. Gate-to-kerb, bags included."
+  },
+  "checkin_fallback_min": { "dom": 90, "intl": 150 },
+  "sources": [
+    "https://www.nature.com/articles/s41591-020-1059-1 - Weiss et al. 2020 Nature Medicine, friction surface; walking 5 km/h off-road",
+    "https://www.researchgate.net/publication/322368535 - Weiss et al. 2018 Nature, global travel time to cities, friction methodology",
+    "https://developers.google.com/earth-engine/datasets/catalog/Oxford_MAP_friction_surface_2019 - MAP/Oxford Global Friction Surface 2019",
+    "https://worldpopulationreview.com/country-rankings/road-quality-by-country - IMF WP/22/95 Mean Speed Score by country",
+    "https://www.imf.org/en/Publications/WP/Issues/2022/05/20/Road-Quality-and-Mean-Speed-Score-518200 - IMF WP/22/95, mean intercity speed via Google Maps, range 38-107 km/h, 160+ countries",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0965856401000441 - Ballou et al. 2002, circuity factors 1.12-2.10, US ~1.20",
+    "https://journals.sagepub.com/doi/10.1068/b130131p - Giacomin & Levinson 2015, road network circuity",
+    "https://www.oag.com/blog/minimum-connection-times-insiders-guide - OAG MCT guide; dom 30-45 min efficient hubs, intl 60-90 standard; plan 60-90 dom / 120 intl",
+    "https://awt.cbp.gov/ - US CBP Airport Wait Times portal",
+    "https://upgradedpoints.com/travel/airports/average-wait-times-at-immigration-and-customs/ - CBP AWT analysis",
+    "https://www.travelmath.com/driving-time/from/NYC/to/Washington,+DC - NYC-DC 362 km ~4h10 = 87 km/h",
+    "https://www.viamichelin.com - Paris-Lyon 463 km ~4h = 103-117 km/h",
+    "https://intercity.ng/blog/lagos-to-abuja-travel-safety-tips-distance-and-price-2022 - Lagos-Abuja 695-772 km 10-12h = 65-72 km/h",
+    "https://trans.info/en/new-motorway-between-moscow-and-st-petersburg-is-now-open-you-can-drive-720-km-in-6-5-hours-167270 - M11 ~110-120 km/h; blended RU ~76",
+    "https://www.stayvista.com/blog/how-to-travel-between-delhi-and-mumbai/ - Delhi-Mumbai 1418 km 24h traditional; expressway 12-14h",
+    "https://onemileatatime.com/guides/clearing-immigration-us-airport/ - US arrival process breakdown",
+    "https://www.changiairport.com/en/fly/arrival-guide/immigration.html - Changi arrival times",
+    "https://etias.com/articles/eu%E2%80%99s-entry-exit-system-is-causing-three-hour-delays - EES delays at Schengen 2025",
+    "https://www.nerdwallet.com/travel/learn/how-early-should-i-arrive-at-airport - standard arrival guidance"
+  ]
+}

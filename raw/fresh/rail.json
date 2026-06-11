@@ -1,0 +1,184 @@
+{
+  "cities": [
+    {
+      "city": "nyc",
+      "stations": [{"name": "Penn Station / Moynihan Train Hall", "access_min": 10}],
+      "routes": [
+        {"to": "Boston", "lat": 42.37, "lon": -71.06, "min": 210, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Providence", "lat": 41.82, "lon": -71.41, "min": 163, "service": "Acela / NE Regional", "transfer": false},
+        {"to": "New Haven", "lat": 41.30, "lon": -72.93, "min": 87, "service": "Acela / NE Regional", "transfer": false},
+        {"to": "Philadelphia", "lat": 39.95, "lon": -75.18, "min": 63, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Wilmington", "lat": 39.74, "lon": -75.55, "min": 85, "service": "Acela / NE Regional (est.)", "transfer": false},
+        {"to": "Baltimore", "lat": 39.29, "lon": -76.62, "min": 129, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Washington DC", "lat": 38.90, "lon": -77.01, "min": 165, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Albany", "lat": 42.65, "lon": -73.76, "min": 131, "service": "Empire Service, fastest", "transfer": false},
+        {"to": "Richmond", "lat": 37.54, "lon": -77.44, "min": 265, "service": "NE Regional via Washington (est.)", "transfer": true}
+      ]
+    },
+    {
+      "city": "phl",
+      "stations": [{"name": "William H. Gray III 30th Street Station", "access_min": 10}],
+      "routes": [
+        {"to": "New York", "lat": 40.75, "lon": -73.99, "min": 63, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Washington DC", "lat": 38.90, "lon": -77.01, "min": 98, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Baltimore", "lat": 39.29, "lon": -76.62, "min": 60, "service": "Acela / NE Regional (est.)", "transfer": false},
+        {"to": "Wilmington", "lat": 39.74, "lon": -75.55, "min": 25, "service": "Acela / NE Regional (est.)", "transfer": false},
+        {"to": "Boston", "lat": 42.37, "lon": -71.06, "min": 273, "service": "Acela, fastest scheduled", "transfer": false},
+        {"to": "Harrisburg", "lat": 40.27, "lon": -76.88, "min": 95, "service": "Keystone Service, fastest", "transfer": false},
+        {"to": "Pittsburgh", "lat": 40.44, "lon": -80.00, "min": 450, "service": "Pennsylvanian (1 daily)", "transfer": false}
+      ]
+    },
+    {
+      "city": "lon",
+      "stations": [{"name": "St Pancras Intl / Euston / King's Cross / Paddington", "access_min": 15}],
+      "routes": [
+        {"to": "Birmingham", "lat": 52.48, "lon": -1.90, "min": 76, "service": "Avanti West Coast, fastest", "transfer": false},
+        {"to": "Manchester", "lat": 53.48, "lon": -2.24, "min": 126, "service": "Avanti West Coast, fastest", "transfer": false},
+        {"to": "Liverpool", "lat": 53.41, "lon": -2.98, "min": 121, "service": "Avanti West Coast, fastest", "transfer": false},
+        {"to": "Leeds", "lat": 53.80, "lon": -1.55, "min": 120, "service": "LNER, fastest", "transfer": false},
+        {"to": "York", "lat": 53.96, "lon": -1.09, "min": 100, "service": "LNER, fastest (est.)", "transfer": false},
+        {"to": "Newcastle", "lat": 54.98, "lon": -1.61, "min": 157, "service": "LNER Azuma, fastest", "transfer": false},
+        {"to": "Edinburgh", "lat": 55.95, "lon": -3.19, "min": 248, "service": "LNER Azuma, fastest", "transfer": false},
+        {"to": "Glasgow", "lat": 55.86, "lon": -4.25, "min": 271, "service": "Avanti West Coast, fastest", "transfer": false},
+        {"to": "Bristol", "lat": 51.45, "lon": -2.59, "min": 79, "service": "GWR, fastest", "transfer": false},
+        {"to": "Cardiff", "lat": 51.48, "lon": -3.18, "min": 108, "service": "GWR, fastest", "transfer": false},
+        {"to": "Oxford", "lat": 51.75, "lon": -1.26, "min": 45, "service": "GWR, fastest", "transfer": false},
+        {"to": "Cambridge", "lat": 52.19, "lon": 0.13, "min": 49, "service": "Great Northern, fastest", "transfer": false},
+        {"to": "Paris", "lat": 48.88, "lon": 2.36, "min": 135, "service": "Eurostar, fastest", "transfer": false},
+        {"to": "Brussels", "lat": 50.84, "lon": 4.36, "min": 121, "service": "Eurostar, fastest", "transfer": false},
+        {"to": "Lille", "lat": 50.64, "lon": 3.07, "min": 81, "service": "Eurostar, fastest", "transfer": false},
+        {"to": "Amsterdam", "lat": 52.37, "lon": 4.90, "min": 232, "service": "Eurostar direct, fastest", "transfer": false},
+        {"to": "Rotterdam", "lat": 51.92, "lon": 4.48, "min": 192, "service": "Eurostar direct (est.)", "transfer": false},
+        {"to": "Lyon", "lat": 45.76, "lon": 4.84, "min": 300, "service": "Eurostar + TGV via Paris, incl. ~60 min station change", "transfer": true},
+        {"to": "Marseille", "lat": 43.30, "lon": 5.38, "min": 375, "service": "Eurostar + TGV via Paris, incl. ~60 min change", "transfer": true},
+        {"to": "Avignon", "lat": 43.95, "lon": 4.81, "min": 335, "service": "Eurostar + TGV via Paris, incl. ~60 min change", "transfer": true},
+        {"to": "Cologne", "lat": 50.94, "lon": 6.96, "min": 335, "service": "Eurostar via Brussels, ~20 min change", "transfer": true},
+        {"to": "Geneva", "lat": 46.21, "lon": 6.14, "min": 388, "service": "Eurostar + TGV Lyria via Paris", "transfer": true}
+      ]
+    },
+    {
+      "city": "par",
+      "stations": [{"name": "Gare de Lyon / Nord / Est / Montparnasse", "access_min": 15}],
+      "routes": [
+        {"to": "Lyon", "lat": 45.76, "lon": 4.84, "min": 113, "service": "TGV Inoui, fastest", "transfer": false},
+        {"to": "Marseille", "lat": 43.30, "lon": 5.38, "min": 182, "service": "TGV Inoui, fastest", "transfer": false},
+        {"to": "Avignon", "lat": 43.95, "lon": 4.81, "min": 154, "service": "TGV, fastest", "transfer": false},
+        {"to": "Montpellier", "lat": 43.61, "lon": 3.88, "min": 209, "service": "TGV, fastest", "transfer": false},
+        {"to": "Toulouse", "lat": 43.60, "lon": 1.44, "min": 246, "service": "TGV, fastest", "transfer": false},
+        {"to": "Bordeaux", "lat": 44.84, "lon": -0.58, "min": 124, "service": "TGV, fastest", "transfer": false},
+        {"to": "Nantes", "lat": 47.22, "lon": -1.55, "min": 120, "service": "TGV, fastest", "transfer": false},
+        {"to": "Rennes", "lat": 48.11, "lon": -1.68, "min": 85, "service": "TGV, fastest", "transfer": false},
+        {"to": "Lille", "lat": 50.64, "lon": 3.07, "min": 60, "service": "TGV, fastest", "transfer": false},
+        {"to": "Strasbourg", "lat": 48.58, "lon": 7.75, "min": 105, "service": "TGV Est, fastest", "transfer": false},
+        {"to": "Nancy", "lat": 48.69, "lon": 6.18, "min": 90, "service": "TGV Est (est.)", "transfer": false},
+        {"to": "Dijon", "lat": 47.32, "lon": 5.04, "min": 90, "service": "TGV (est.)", "transfer": false},
+        {"to": "Tours", "lat": 47.39, "lon": 0.69, "min": 71, "service": "TGV / Intercites", "transfer": false},
+        {"to": "London", "lat": 51.53, "lon": -0.12, "min": 140, "service": "Eurostar, fastest", "transfer": false},
+        {"to": "Brussels", "lat": 50.84, "lon": 4.36, "min": 85, "service": "Eurostar, fastest", "transfer": false},
+        {"to": "Amsterdam", "lat": 52.37, "lon": 4.90, "min": 199, "service": "Eurostar, fastest", "transfer": false},
+        {"to": "Cologne", "lat": 50.94, "lon": 6.96, "min": 210, "service": "Eurostar direct via Brussels", "transfer": false},
+        {"to": "Frankfurt", "lat": 50.11, "lon": 8.68, "min": 225, "service": "TGV/ICE direct, fastest", "transfer": false},
+        {"to": "Stuttgart", "lat": 48.78, "lon": 9.18, "min": 193, "service": "TGV/ICE direct, fastest", "transfer": false},
+        {"to": "Munich", "lat": 48.14, "lon": 11.58, "min": 320, "service": "via Stuttgart, 1 change (est.)", "transfer": true},
+        {"to": "Geneva", "lat": 46.21, "lon": 6.14, "min": 191, "service": "TGV Lyria direct", "transfer": false},
+        {"to": "Lausanne", "lat": 46.52, "lon": 6.63, "min": 221, "service": "TGV Lyria direct", "transfer": false},
+        {"to": "Zurich", "lat": 47.38, "lon": 8.54, "min": 244, "service": "TGV Lyria direct", "transfer": false},
+        {"to": "Basel", "lat": 47.55, "lon": 7.59, "min": 184, "service": "TGV Lyria direct", "transfer": false},
+        {"to": "Milan", "lat": 45.46, "lon": 9.19, "min": 397, "service": "TGV/Frecciarossa direct", "transfer": false},
+        {"to": "Turin", "lat": 45.07, "lon": 7.69, "min": 328, "service": "TGV/Frecciarossa direct", "transfer": false},
+        {"to": "Barcelona", "lat": 41.39, "lon": 2.16, "min": 375, "service": "TGV direct, fastest", "transfer": false},
+        {"to": "Luxembourg", "lat": 49.61, "lon": 6.13, "min": 131, "service": "TGV direct, fastest", "transfer": false}
+      ]
+    },
+    {
+      "city": "tyo",
+      "stations": [{"name": "Tokyo Station", "access_min": 10}],
+      "routes": [
+        {"to": "Nagoya", "lat": 35.17, "lon": 136.88, "min": 95, "service": "Nozomi Shinkansen", "transfer": false},
+        {"to": "Kyoto", "lat": 35.01, "lon": 135.76, "min": 139, "service": "Nozomi Shinkansen", "transfer": false},
+        {"to": "Shin-Osaka", "lat": 34.73, "lon": 135.50, "min": 141, "service": "Nozomi Shinkansen", "transfer": false},
+        {"to": "Okayama", "lat": 34.67, "lon": 133.92, "min": 195, "service": "Nozomi Shinkansen (est.)", "transfer": false},
+        {"to": "Hiroshima", "lat": 34.40, "lon": 132.47, "min": 230, "service": "Nozomi Shinkansen", "transfer": false},
+        {"to": "Hakata (Fukuoka)", "lat": 33.59, "lon": 130.42, "min": 285, "service": "Nozomi Shinkansen", "transfer": false},
+        {"to": "Shizuoka", "lat": 34.97, "lon": 138.39, "min": 75, "service": "Hikari Shinkansen", "transfer": false},
+        {"to": "Hamamatsu", "lat": 34.71, "lon": 137.73, "min": 85, "service": "Hikari Shinkansen", "transfer": false},
+        {"to": "Sendai", "lat": 38.27, "lon": 140.87, "min": 90, "service": "Hayabusa Shinkansen", "transfer": false},
+        {"to": "Morioka", "lat": 39.70, "lon": 141.15, "min": 140, "service": "Hayabusa Shinkansen (est.)", "transfer": false},
+        {"to": "Shin-Aomori", "lat": 40.82, "lon": 140.75, "min": 189, "service": "Hayabusa Shinkansen", "transfer": false},
+        {"to": "Shin-Hakodate-Hokuto", "lat": 41.90, "lon": 140.74, "min": 238, "service": "Hokkaido Shinkansen", "transfer": false},
+        {"to": "Kanazawa", "lat": 36.58, "lon": 136.65, "min": 148, "service": "Kagayaki Shinkansen", "transfer": false},
+        {"to": "Toyama", "lat": 36.70, "lon": 137.21, "min": 120, "service": "Kagayaki Shinkansen (est.)", "transfer": false},
+        {"to": "Niigata", "lat": 37.91, "lon": 139.04, "min": 89, "service": "Toki Shinkansen", "transfer": false},
+        {"to": "Nagano", "lat": 36.65, "lon": 138.19, "min": 82, "service": "Kagayaki/Asama Shinkansen", "transfer": false},
+        {"to": "Karuizawa", "lat": 36.35, "lon": 138.59, "min": 65, "service": "Asama Shinkansen (est.)", "transfer": false},
+        {"to": "Sapporo", "lat": 43.06, "lon": 141.35, "min": 360, "service": "Hayabusa + onward link (Shinkansen to Sapporo not open 2026)", "transfer": true}
+      ]
+    },
+    {
+      "city": "sin",
+      "stations": [{"name": "Woodlands Train Checkpoint", "access_min": 45}],
+      "routes": [
+        {"to": "Kuala Lumpur", "lat": 3.14, "lon": 101.69, "min": 270, "service": "KTM Shuttle Tebrau + ETS Platinum from JB Sentral (from Dec 2025), incl. border", "transfer": true}
+      ]
+    },
+    {
+      "city": "lax",
+      "stations": [{"name": "Union Station", "access_min": 15}],
+      "routes": [
+        {"to": "Anaheim", "lat": 33.84, "lon": -117.91, "min": 40, "service": "Pacific Surfliner (est.)", "transfer": false},
+        {"to": "Santa Ana", "lat": 33.75, "lon": -117.87, "min": 48, "service": "Pacific Surfliner (est.)", "transfer": false},
+        {"to": "Irvine", "lat": 33.68, "lon": -117.77, "min": 57, "service": "Pacific Surfliner (est.)", "transfer": false},
+        {"to": "Oceanside", "lat": 33.20, "lon": -117.38, "min": 100, "service": "Pacific Surfliner (est.)", "transfer": false},
+        {"to": "San Diego", "lat": 32.72, "lon": -117.16, "min": 159, "service": "Pacific Surfliner, fastest", "transfer": false},
+        {"to": "Oxnard", "lat": 34.20, "lon": -119.18, "min": 60, "service": "Pacific Surfliner (est.)", "transfer": false},
+        {"to": "Santa Barbara", "lat": 34.43, "lon": -119.70, "min": 100, "service": "Pacific Surfliner (est.)", "transfer": false},
+        {"to": "San Luis Obispo", "lat": 35.28, "lon": -120.66, "min": 253, "service": "Pacific Surfliner, fastest", "transfer": false}
+      ]
+    },
+    {
+      "city": "syd",
+      "stations": [{"name": "Sydney Central Station", "access_min": 10}],
+      "routes": [
+        {"to": "Newcastle", "lat": -32.93, "lon": 151.78, "min": 150, "service": "NSW TrainLink CCN line", "transfer": false},
+        {"to": "Wollongong", "lat": -34.43, "lon": 150.89, "min": 87, "service": "South Coast line", "transfer": false},
+        {"to": "Canberra", "lat": -35.31, "lon": 149.13, "min": 255, "service": "NSW TrainLink XPLORER", "transfer": false},
+        {"to": "Melbourne", "lat": -37.81, "lon": 144.96, "min": 650, "service": "NSW TrainLink XPT (10h50)", "transfer": false},
+        {"to": "Brisbane", "lat": -27.47, "lon": 153.03, "min": 846, "service": "NSW TrainLink XPT overnight (14h06)", "transfer": false}
+      ]
+    },
+    {
+      "city": "dxb",
+      "stations": [],
+      "routes": [],
+      "note": "Etihad Rail passenger service not yet operating as of June 2026 (freight active; Abu Dhabi 57 min projected once open)."
+    },
+    {
+      "city": "sao",
+      "stations": [],
+      "routes": [],
+      "note": "No intercity passenger rail; CPTM is metro-area commuter only."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Acela - NY-Boston 210, NY-Washington 165",
+    "https://en.wikipedia.org/wiki/Keystone_Service - PHL-Harrisburg 95",
+    "https://en.wikipedia.org/wiki/Pennsylvanian_(train) - PHL-Pittsburgh ~450",
+    "https://juckins.net/amtrak_timetables - Empire Service NY-Albany 131",
+    "https://www.seat61.com/trains-and-routes/london-to-paris-by-eurostar.htm - Eurostar 135 fastest",
+    "https://www.avantiwestcoast.co.uk - London-Manchester 126, Birmingham 76, Glasgow 271",
+    "https://www.lner.co.uk - London-Edinburgh 248, Newcastle 157",
+    "https://www.gwr.com - London-Bristol 79, Cardiff 108",
+    "https://www.seat61.com/international-trains/trains-from-Paris.htm - full Paris TGV times",
+    "https://www.tgv-lyria.com - Lyria Geneva 191, Zurich 244, Basel 184, Lausanne 221",
+    "https://en.wikipedia.org/wiki/Nozomi_(train) - Tokyo-Osaka 141, Hakata 285",
+    "https://en.wikipedia.org/wiki/Tohoku_Shinkansen - Shin-Aomori 189, Hakodate 238",
+    "https://www.kanazawastation.com/the-hokuriku-shinkansen - Kanazawa 148, Nagano 82",
+    "https://www.ktmb.com.my + seat61 Malaysia - SIN-KL via shuttle+ETS ~4.5h total",
+    "https://www.pacificsurfliner.com - LA-San Diego 159, LA-SLO 253",
+    "https://www.transportnsw.info - Sydney-Newcastle 150, Wollongong 87, Canberra 255",
+    "https://en.wikipedia.org/wiki/New_South_Wales_XPT - Melbourne 650, Brisbane 846",
+    "https://www.etihadrail.ae - passenger service not yet operational June 2026",
+    "https://www.eurostar.com/uk-en/train/london-to-cologne - London-Cologne ~335 via Brussels",
+    "https://www.seat61.com/France.htm - London-Lyon ~300, London-Marseille ~375 via Paris"
+  ]
+}
